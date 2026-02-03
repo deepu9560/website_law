@@ -1,0 +1,161 @@
+{
+  "id": "fa31255c",
+  "timestamp": "2025-11-05T12:09:34.679224",
+  "query": "murder by my mom \n",
+  "analysis": {
+    "summary": "murder by my mom \n",
+    "applicable_laws": [
+      {
+        "category": "criminal_law",
+        "name": "Indian Penal Code (IPC) 1860",
+        "sections": [
+          "Section 302 - Murder / हत्या (सजा: मृत्युदंड या आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 376 - Rape / बलात्कार (सजा: 7 साल से आजीवन कारावास) | जमानत: कठिन",
+          "Section 420 - Cheating / धोखाधड़ी (सजा: 7 साल तक कारावास + जुर्माना) | जमानत: मिल सकती है",
+          "Section 379 - Theft / चोरी (सजा: 3 साल तक कारावास + जुर्माना) | जमानत: आसानी से मिलती है",
+          "Section 380 - Theft in dwelling house / घर में चोरी (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 323 - Voluntarily causing hurt / जानबूझकर चोट (सजा: 1 साल तक + जुर्माना) | जमानत: तुरंत मिलती है",
+          "Section 325 - Grievous hurt / गंभीर चोट (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 506 - Criminal intimidation / आपराधिक धमकी (सजा: 2 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 354 - Assault on woman / महिला पर हमला (सजा: 2 साल तक कारावास) | जमानत: कठिन",
+          "Section 354A - Sexual harassment / यौन उत्पीड़न (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 498A - Cruelty by husband / पति द्वारा क्रूरता (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 406 - Criminal breach of trust / विश्वासघात (सजा: 3 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 417 - Cheating / छल-कपट (सजा: 1 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 504 - Intentional insult / जानबूझकर अपमान (सजा: 2 साल तक कारावास) | जमानत: तुरंत मिलती है",
+          "Section 509 - Word or gesture to insult woman / महिला का अपमान (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 363 - Kidnapping / अपहरण (सजा: 7 साल तक कारावास) | जमानत: कठिन",
+          "Section 366 - Kidnapping woman / महिला अपहरण (सजा: 10 साल तक कारावास) | जमानत: नहीं मिलती",
+          "Section 304B - Dowry death / दहेज हत्या (सजा: 7 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 307 - Attempt to murder / हत्या का प्रयास (सजा: 10 साल तक कारावास) | जमानत: कठिन",
+          "Section 395 - Dacoity / डकैती (सजा: 10 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 392 - Robbery / लूट (सजा: 10 साल तक कारावास) | जमानत: कठिन"
+        ],
+        "description": "Main criminal law of India / भारत का मुख्य आपराधिक कानून"
+      }
+    ],
+    "rights": [
+      "Right to file FIR",
+      "Right to fair trial and due process",
+      "Right to legal aid if unable to afford lawyer",
+      "Right to legal representation",
+      "Right to be heard and present evidence",
+      "Right to approach courts for justice (Article 32)"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Criminal",
+    "legal_concepts": [
+      "criminal"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 302",
+        "title": "Murder",
+        "punishment": "Death or Imprisonment for Life + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 302\nAccording to section 302 of Indian penal code, Whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine.\n\n\nIPC 302 in Simple Words\nSection 302 of the Indian Penal Code states that anyone who commits murder can be punished with the death penalty or life imprisonment, and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 303",
+        "title": "Murder by a person under Sentence of imprisonment for life",
+        "punishment": "Death",
+        "bail": "N/A",
+        "description": "Description of IPC Section 303\nAccording to section 303 of Indian penal code, Whoever, being under sentence of imprisonment for life, commits murder, shall be punished with death.\n\n\nIPC 303 in Simple Words\nSection 303 of the Indian Penal Code states that if a person, who is already serving a life imprisonment sentence, commits murder, they can be punished with the death penalty.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 304",
+        "title": "Culpable homicide not amounting to murder, If act by which the death is caused is done with intention of causing death, etc.",
+        "punishment": "Imprisonment for Life or 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 304\nAccording to section 304 of Indian penal code, Whoever commits culpable homicide not amounting to murder shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine, if the act by which the death is caused is done with the intention of causing death, or of causing such bodily injury as is likely to cause death;\nor with imprisonment of either description for a term which may extend to ten years, or with fine, or with both, if the act is done with the knowledge that it is likely to cause death, but without any intention to cause death, or to cause such bodily injury as is likely to cause death.\n\n\nIPC 304 in Simple Words\nSection 304 of the Indian Penal Code states that if someone commits culpable homicide (causing death without intending to commit murder), they can be punished with life imprisonment or imprisonment for up to ten years, and may also be fined, depending on whether the act was done with the intention to cause death or with the knowledge that it is likely to cause death.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 307",
+        "title": "Attempt to murder",
+        "punishment": "10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 307\nAccording to section 307 of Indian penal code, Whoever does any act with such intention or knowledge, and under such circumstances that, if he by that act caused death, he would be guilty of murder, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine; and, if hurt is caused to any person by such act, the offender shall be liable either to imprisonment for life, or to such punishment as is hereinbefore mentioned.\nAttempts by Life Convicts: When any person offending under this section is under sentence of imprisonment for life, he may, if hurt is caused, be punished with death.\n\n\nIPC 307 in Simple Words\nSection 307 of the Indian Penal Code states that if someone does an act with the intention or knowledge that, if it caused death, it would be considered murder, they can be punished with imprisonment for up to ten years, and may also be fined; if the act causes hurt to any person, the offender may be sentenced to life imprisonment or the punishment mentioned before, and if the offender is already serving life imprisonment, they can be punished with death if hurt is caused.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 364",
+        "title": "Kidnapping or abducting in order to murder",
+        "punishment": "Imprisonment for Life or Rigorous Imprisonment for 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 364\nAccording to section 364 of Indian penal code, Whoever kidnaps or abducts any person in order that such person may be murdered or may be so disposed of as to be put in danger of being murdered, shall be punished with imprisonment for life or rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 364 in Simple Words\nIn the Indian Penal Code, anyone who kidnaps or abducts a person with the intention of either murdering them or putting them in danger of being murdered can be punished with life imprisonment or rigorous imprisonment for up to ten years, along with a fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 396",
+        "title": "Murder in Dacoity",
+        "punishment": "Death, Imprisonment for Life, or Rigorous Imprisonment for 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 396\nAccording to section 396 of Indian penal code, If any one of five or more persons, who are conjointly committing dacoity, commits murder in so committing dacoity, every one of those persons shall be punished with death, or imprisonment for life, or rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 396 in Simple Words\nIf any one of five or more persons involved in dacoity commits murder during the act, all of them will be punished with death, life imprisonment, or rigorous imprisonment up to ten years, and may also face a fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 65.61999999999999,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "1-3 साल / 1-3 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [
+        "High-risk case type: murder",
+        "Criminal cases have lower success rates"
+      ],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true,
+    "enhanced": false
+  }
+}

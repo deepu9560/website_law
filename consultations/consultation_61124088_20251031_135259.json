@@ -1,0 +1,84 @@
+{
+  "id": "61124088",
+  "timestamp": "2025-10-31T13:52:59.588174",
+  "query": "defamation",
+  "analysis": {
+    "summary": "defamation",
+    "applicable_laws": [],
+    "rights": [
+      "Right to approach courts for justice (Article 32)",
+      "Right to be heard and present evidence",
+      "Right to legal representation",
+      "Right to file FIR",
+      "Right to fair trial and due process",
+      "Right to legal aid if unable to afford lawyer"
+    ],
+    "consequences": {
+      "positive": [
+        "Monetary compensation/damages",
+        "Specific performance of contracts",
+        "Legal resolution of disputes",
+        "Restoration of rights"
+      ],
+      "negative": [
+        "High litigation costs",
+        "Lengthy court procedures",
+        "Relationship damage with other party",
+        "Risk of counter-claims"
+      ]
+    },
+    "suggested_actions": [
+      "Send a legal notice to the other party",
+      "Gather all relevant documents and evidence",
+      "Consult a civil lawyer specializing in your issue",
+      "Attempt mediation or arbitration if possible",
+      "File a civil suit if other remedies fail"
+    ],
+    "case_type": "Civil",
+    "legal_concepts": [
+      "civil",
+      "criminal"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 500",
+        "title": "Defamation against the President or the Vice-president or the Governor of a State or Administrator of a Union Territory or a Minister in respect of his conduct in the discharge of his public functions when instituted upon a complaint made by the Public Prosecutor",
+        "punishment": "Simple Imprisonment for 2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 500\nAccording to section 500 of Indian penal code, Whoever defames another shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 500 in Simple Words\nIf someone defames another person, they can be punished with up to two years of simple imprisonment, a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 77.2,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "🎯 मजबूत मामला - तुरंत कानूनी कार्रवाई करें / Strong case - proceed with legal action",
+        "📋 सभी दस्तावेज व्यवस्थित करें / Organize all documents",
+        "⚖️ अनुभवी वकील से सलाह लें / Consult experienced lawyer"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "id": "7812d2e4",
+  "timestamp": "2025-06-27T10:08:41.196645",
+  "query": "husband kills his wife",
+  "analysis": {
+    "summary": "husband kills his wife",
+    "applicable_laws": [],
+    "rights": [
+      "Right to legal aid if unable to afford lawyer",
+      "Right to be heard and present evidence",
+      "Right to approach courts for justice (Article 32)"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 128",
+        "title": "Public servant voluntarily allowing prisoner of State or war in his custody to escape",
+        "punishment": "Imprisonment for Life or 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 128\nAccording to section 128 of Indian penal code, Whoever, being a public servant and having the custody of any State prisoner or prisoner of war, voluntarily allows such prisoner to escape from any place in which such prisoner is confined, shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 128 in Simple Words\nIf a public servant, responsible for the custody of a State prisoner or prisoner of war, intentionally allows the prisoner to escape from confinement, they can be punished with life imprisonment or imprisonment of up to ten years, and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 129",
+        "title": "Public servant negligently suffering prisoner of State or war in his custody to escape",
+        "punishment": "Simple Imprisonment 3 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 129\nAccording to section 129 of Indian penal code, Whoever, being a public servant and having the custody of any State prisoner or prisoner of war, negligently suffers such prisoner to escape from any place of confinement in which such prisoner is confined, shall be punished with simple imprisonment for a term which may extend to three years, and shall also be liable to fine.\n\n\nIPC 129 in Simple Words\nIf a public servant, responsible for the custody of a State prisoner or prisoner of war, carelessly allows the prisoner to escape from confinement, they can be punished with up to three years in jail and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 131",
+        "title": "Abetting mutiny, or attempting to seduce an officer, soldier sailor or airman from his allegiance or duty",
+        "punishment": "Imprisonment for Life or 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 131\nAccording to section 131 of Indian penal code, Whoever abets the committing of mutiny by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India or attempts to seduce any such officer, soldier, sailor or airman from his allegiance or his duty, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 131 in Simple Words\nIf someone encourages the commission of mutiny by an officer, soldier, sailor, or airman in the Indian Army, Navy, or Air Force or tries to lead them astray from their loyalty or duty, they can be punished with life imprisonment or imprisonment of up to ten years, and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 133",
+        "title": "Abetment of an assault by An officer, soldier, sailor Or airman on his superior officer, when in the execution of his office",
+        "punishment": "3 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 133\nAccording to section 133 of Indian penal code, Whoever abets an assault by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, on any superior officer being in the execution of his office, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.\n\n\nIPC 133 in Simple Words\nIf someone encourages an officer, soldier, sailor, or airman to assault a superior officer while the superior officer is performing their duties, the abettor can be punished with up to three years in jail and a fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 182",
+        "title": "Giving false information to a public servant in order to cause him to use his lawful power to the injury or annoyance of any person",
+        "punishment": "6 Months or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 182\nAccording to section 182 of Indian penal code, Whoever gives to any public servant any information which he knows or believes to be false, intending thereby to cause, or knowing it to be likely that he will thereby cause such public servant:\nto do or omit anything which such public servant ought not to do or omit if the true state of facts respecting which such information is given were known by him, or\nto use the lawful power of such public servant to the injury or annoyance of any person, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.\n\n\nIPC 182 in Simple Words\nIn simple words, Section 182 of the Indian Penal Code states that if someone knowingly gives false information to a public servant with the intention of causing them to do something they shouldn't or use their power to harm someone, they may be punished with imprisonment, fine, or both, for a maximum of six months.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 186",
+        "title": "Obstructing public servant in discharge of his public functions",
+        "punishment": "3 Months or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 186\nAccording to section 186 of Indian penal code, Whoever voluntarily obstructs any public servant in the discharge of his public functions, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five hundred rupees, or with both.\n\n\nIPC 186 in Simple Words\nIn simple words, Section 186 of the Indian Penal Code states that if someone intentionally obstructs a public servant from performing their duties, they may be punished with imprisonment, fine, or both, for a maximum of three months.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 224",
+        "title": "Resistance or obstruction by a person to his lawful apprehension",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 224\nAccording to section 224 of Indian penal code, Whoever intentionally offers any resistance or illegal obstruction to the lawful apprehension of himself for any offence with which he is charged or of which he has been convicted, or escapes or attempts to escape from any custody in which he is lawfully detained for any such offence, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 224 in Simple Words\nIn simple words, Section 224 of the Indian Penal Code states that if someone intentionally resists their lawful arrest for an offense they are charged with or have been convicted of, or tries to escape from lawful custody, they can be punished with imprisonment up to two years, or fined, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 282",
+        "title": "Conveying for hire any person by water, in a vessel in such a state, or so loaded, as to endanger his life",
+        "punishment": "6 Months or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 282\nAccording to section 282 of Indian penal code, Whoever knowingly or negligently conveys, or causes to be conveyed for hire, any person by water in any vessel, when that vessel is in such a state or so loaded as to endanger the life of that person, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.\n\n\nIPC 282 in Simple Words\nAccording to section 282 of the Indian Penal Code, if someone knowingly or negligently transports any person by water in a vessel that is in an unsafe state or overloaded, they can be punished with imprisonment for up to six months, or a fine of up to one thousand rupees, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 289",
+        "title": "A person omitting to take order with any animal in his possession, so as to guard against danger to human life, or of grievous hurt, from such animal",
+        "punishment": "6 Months or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 289\nAccording to section 289 of Indian penal code, Whoever knowingly or negligently omits to take such order with any animal in his possession as is sufficient to guard against any probable danger to human life, or any probable danger of grievous hurt from such animal, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.\n\n\nIPC 289 in Simple Words\nSection 289 of the Indian Penal Code states that if someone fails to take proper precautions with an animal in their possession, leading to potential danger to human life or grievous harm, they can be punished with imprisonment of up to six months, a fine of up to one thousand rupees, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 298",
+        "title": "Uttering any word or making any sound in the hearing or making any gesture, or placing any object in the sight of any person, with intention to wound his religious feelings",
+        "punishment": "1 Year or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 298\nAccording to section 298 of Indian penal code, Whoever, with the deliberate intention of wounding the religious feelings of any person, utters any word or makes any sound in the hearing of that person or makes any gesture in the sight of that person or places any object in the sight of that person, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.\n\n\nIPC 298 in Simple Words\nSection 298 of the Indian Penal Code states that intentionally hurting someone's religious feelings by words, sounds, gestures, or objects can lead to imprisonment for up to one year, or a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 332",
+        "title": "Voluntarily causing hurt to deter public servant from his duty",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 332\nAccording to section 332 of Indian penal code, Whoever voluntarily causes hurt to any person being a public servant in the discharge of his duty as such public servant, or with intent to prevent or deter that person or any other public servant from discharging his duty as such public servant, or in consequence of anything done or attempted to be done by that person in the lawful discharge of his duty as such public servant, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.\n\n\nIPC 332 in Simple Words\nSection 332 of the Indian Penal Code states that if someone voluntarily causes hurt to a public servant while they are performing their duty, or with the intent to prevent or deter them or any other public servant from performing their duty, or as a consequence of their lawful actions as a public servant, they can be punished with imprisonment for up to three years, or a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 333",
+        "title": "Voluntarily causing grievous hurt to deter public servant from his duty",
+        "punishment": "10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 333\nAccording to section 333 of Indian penal code, Whoever voluntarily causes grievous hurt to any person being a public servant in the discharge of his duty as such public servant, or with intent to prevent or deter that person or any other public servant from discharging his duty as such public servant, or in consequence of anything done or attempted to be done by that person in the lawful discharge of his duty as such public servant, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 333 in Simple Words\nSection 333 of the Indian Penal Code states that if someone intentionally causes severe injuries to a public servant while they are performing their duty, or with the intent to prevent them or any other public servant from performing their duty, or as a consequence of their lawful actions as a public servant, they can be punished with imprisonment for up to ten years and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 345",
+        "title": "Keeping any person in wrongful confinement, knowing that a writ has been issued for his liberation",
+        "punishment": "2 Years in addition to imprisonment under any other section",
+        "bail": "N/A",
+        "description": "Description of IPC Section 345\nAccording to section 345 of Indian penal code, Whoever keeps any person in wrongful confinement, knowing that a writ for the liberation of that person has been duly issued, shall be punished with imprisonment of either description for a term which may extend to two years in addition to any term of imprisonment to which he may be liable under any other section of this Chapter.\n\n\nIPC 345 in Simple Words\nSection 345 of the Indian Penal Code states that if someone wrongfully keeps a person in confinement, knowing that a writ for their release has been issued, they can be punished with imprisonment for up to two years, in addition to any other punishment they may receive under different sections of this Chapter.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 353",
+        "title": "Assault or use of criminal force to deter a public servant from discharge of his duty",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 353\nAccording to section 353 of Indian penal code, Whoever assaults or uses criminal force to any person being a public servant in the execution of his duty as such public servant, or with intent to prevent or deter that person from discharging his duty as such public servant, or in consequence of anything done or attempted to be done by such person to the lawful discharge of his duty as such public servant, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 353 in Simple Words\nSection 353 of the Indian Penal Code states that if someone assaults or uses criminal force against a public servant while they are performing their duty, or with the intent to prevent or deter them from doing so, or as a consequence of their lawful actions as a public servant, they can be punished with imprisonment for up to two years, or a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 376B",
+        "title": "Sexual intercourse by husband upon his wife during separation",
+        "punishment": "2 to 7 years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 376B\nAccording to section 376B of Indian penal code, Whoever has sexual intercourse with his own wife, who is living separately, whether under a decree of separation or otherwise, without her consent, shall be punished with imprisonment of either description for a term which shall not be less than two years but which may extend to seven years, and shall also be liable to fine.\n\n\nExplanations\nIn this section, “sexual intercourse” shall mean any of the acts mentioned in clauses (a) to (d) of section 375.\n\n\nIPC 376B in Simple Words\nAccording to section 376B of the Indian Penal Code, if a man has sexual intercourse with his own wife who is living separately, without her consent, he can be punished with imprisonment for a term of two to seven years and may also be liable to pay a fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 404",
+        "title": "Dishonest misappropriation of property, knowing that it was in possession of a deceased person at his death, and that it has not since been in the possession of any person legally entitled to it",
+        "punishment": "3 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 404\nAccording to section 404 of Indian penal code, Whoever dishonestly misappropriates or converts to his own use property, knowing that such property was in the possession of a deceased person at the time of that person’s decease, and has not since been in the possession of any person legally entitled to such possession, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine, and if the offender at the time of such person’s decease was employed by him as a clerk or servant, the imprisonment may extend to seven years.\n\n\nIPC 404 in Simple Words\nIf someone dishonestly takes and uses the property of a deceased person, knowing that it was left behind and not rightfully claimed by anyone else, they can be punished with imprisonment for up to three years and may also be fined; if they were employed by the deceased person, the imprisonment can be extended to seven years.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 422",
+        "title": "Fraudulently preventing from being made available for his creditors a debt or demand due to the offender",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 422\nAccording to section 422 of Indian penal code, Whoever dishonestly or fraudulently prevents any debt or demand due to himself or to any other person from being made available according to law for payment of his debts or the debts of such other person, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 422 in Simple Words\nIf someone dishonestly prevents a debt or demand from being available for payment, either for themselves or someone else, they can be punished with imprisonment up to two years, or fined, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 500",
+        "title": "Defamation against the President or the Vice-president or the Governor of a State or Administrator of a Union Territory or a Minister in respect of his conduct in the discharge of his public functions when instituted upon a complaint made by the Public Prosecutor",
+        "punishment": "Simple Imprisonment for 2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 500\nAccording to section 500 of Indian penal code, Whoever defames another shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 500 in Simple Words\nIf someone defames another person, they can be punished with up to two years of simple imprisonment, a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 501",
+        "title": "Printing or engraving matter knowing it to be defamatory against the President or the Vice-President or the Governor of a State or Administrator of a Union territory or a Minister in respect of his conduct in the discharge of his public functions when instituted upon a complaint made by the Public Prosecutor",
+        "punishment": "Simple Imprisonment for 2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 501\nAccording to section 501 of Indian penal code, Whoever prints or engraves any matter, knowing or having good reason to believe that such matter is defamatory of any person, shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 501 in Simple Words\nIf someone prints or engraves any content, knowing or having good reason to believe that it is defamatory about a person, they can be punished with up to two years of simple imprisonment, a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 502",
+        "title": "Sale of printed or engraved substance containing defamatory matter, knowing it to contain such matter against the President or the Vice-President or the Governor of a State or Administrator of a Union territory or a Minister in respect of his conduct in the discharge of his public functions when instituted upon a complaint made by the Public Prosecutor",
+        "punishment": "Simple Imprisonment for 2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 502\nAccording to section 502 of Indian penal code, Whoever sells or offers for sale any printed or engraved substance containing defamatory matter, knowing that it contains such matter, shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 502 in Simple Words\nIf someone knowingly sells or offers for sale any printed or engraved material containing defamatory content, they can be punished with up to two years of simple imprisonment, a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 494",
+        "title": "Marrying again during the life-time of a husband or wife",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 494\nAccording to section 494 of Indian penal code, Whoever, having a husband or wife living, marries in any case in which such marriage is void by reason of its taking place during the life of such husband or wife, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 494 in Simple Words\nIf someone marries again while their previous husband or wife is still alive, and such a marriage is considered void, they can be punished with imprisonment for up to seven years and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.97,
+      "probabilities": {
+        "Favorable": 0.97,
+        "Partial": 0.01,
+        "Unfavorable": 0.02
+      },
+      "success_rate": 70.2,
+      "cluster_id": 6,
+      "similar_cases": [
+        "Fraud and cheating cases",
+        "Financial crimes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "🎯 मजबूत मामला - तुरंत कानूनी कार्रवाई करें / Strong case - proceed with legal action",
+        "📋 सभी दस्तावेज व्यवस्थित करें / Organize all documents",
+        "⚖️ अनुभवी वकील से सलाह लें / Consult experienced lawyer"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

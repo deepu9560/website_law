@@ -1,0 +1,128 @@
+{
+  "id": "2fd3416f",
+  "timestamp": "2025-11-03T15:01:18.881275",
+  "query": "contract  disputes",
+  "analysis": {
+    "summary": "contract  disputes",
+    "applicable_laws": [
+      {
+        "category": "civil_law",
+        "name": "Indian Contract Act 1872",
+        "sections": [
+          "Section 10 - What agreements are contracts",
+          "Section 73 - Compensation for loss or damage",
+          "Section 124 - Contract of indemnity",
+          "Section 148 - Bailment defined"
+        ],
+        "description": "Law governing contracts in India"
+      }
+    ],
+    "rights": [
+      "Right to approach courts for justice (Article 32)",
+      "Right to be heard and present evidence",
+      "Right to legal aid if unable to afford lawyer"
+    ],
+    "consequences": {
+      "positive": [
+        "Monetary compensation/damages",
+        "Specific performance of contracts",
+        "Legal resolution of disputes",
+        "Restoration of rights"
+      ],
+      "negative": [
+        "High litigation costs",
+        "Lengthy court procedures",
+        "Relationship damage with other party",
+        "Risk of counter-claims"
+      ]
+    },
+    "suggested_actions": [
+      "Send a legal notice to the other party",
+      "Gather all relevant documents and evidence",
+      "Consult a civil lawyer specializing in your issue",
+      "Attempt mediation or arbitration if possible",
+      "File a civil suit if other remedies fail"
+    ],
+    "case_type": "Civil",
+    "legal_concepts": [
+      "civil"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 418",
+        "title": "Cheating a person whose interest the offender was bound, either by law or by legal contract, to protect",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 418\nAccording to section 418 of Indian penal code, Whoever cheats with the knowledge that he is likely thereby to cause wrongful loss to a person whose interest in the transaction to which the cheating relates, he was bound either by law, or by legal contract, to protect, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.\n\n\nIPC 418 in Simple Words\nIf someone cheats and knows that it will cause harm to someone they were legally obligated to protect in that transaction, they can be punished with imprisonment up to three years, a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 2",
+        "title": "Interpretation-clause",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Defines key terms such as proposal, promise, promisor, promisee, agreement, contract, void, voidable contract, etc.",
+        "fir_type": "Preliminary",
+        "law_name": "Indian Contract Act"
+      },
+      {
+        "section": "Section 10",
+        "title": "What agreements are contracts",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Outlines the essential elements for an agreement to be considered a contract.",
+        "fir_type": "Of Contracts, Voidable Contracts and Void Agreements",
+        "law_name": "Indian Contract Act"
+      },
+      {
+        "section": "Section 11",
+        "title": "Who are competent to contract",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Defines who is legally capable to enter into a contract.",
+        "fir_type": "Of Contracts, Voidable Contracts and Void Agreements",
+        "law_name": "Indian Contract Act"
+      },
+      {
+        "section": "Section 12",
+        "title": "What is a sound mind for the purposes of contracting",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Defines 'sound mind' for the purpose of making a contract.",
+        "fir_type": "Of Contracts, Voidable Contracts and Void Agreements",
+        "law_name": "Indian Contract Act"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 77.2,
+      "cluster_id": 2,
+      "similar_cases": [
+        "Theft and burglary cases",
+        "Property crimes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "🎯 मजबूत मामला - तुरंत कानूनी कार्रवाई करें / Strong case - proceed with legal action",
+        "📋 सभी दस्तावेज व्यवस्थित करें / Organize all documents",
+        "⚖️ अनुभवी वकील से सलाह लें / Consult experienced lawyer"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

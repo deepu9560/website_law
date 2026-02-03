@@ -1,0 +1,202 @@
+{
+  "id": "de3b539e",
+  "timestamp": "2025-06-26T13:18:52.501073",
+  "query": " Child custody case",
+  "analysis": {
+    "summary": " Child custody case",
+    "applicable_laws": [
+      {
+        "category": "family_law",
+        "name": "Hindu Marriage Act 1955",
+        "sections": [
+          "Section 13 - Divorce",
+          "Section 24 - Maintenance pendente lite",
+          "Section 25 - Permanent alimony"
+        ],
+        "description": "Marriage and divorce laws for Hindus"
+      }
+    ],
+    "rights": [
+      "Right to approach courts for justice (Article 32)",
+      "Right to fair division of assets",
+      "Right to legal aid if unable to afford lawyer",
+      "Right to be heard and present evidence",
+      "Right to custody of children (best interest principle)",
+      "Right to maintenance and support"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [
+      "family"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 128",
+        "title": "Public servant voluntarily allowing prisoner of State or war in his custody to escape",
+        "punishment": "Imprisonment for Life or 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 128\nAccording to section 128 of Indian penal code, Whoever, being a public servant and having the custody of any State prisoner or prisoner of war, voluntarily allows such prisoner to escape from any place in which such prisoner is confined, shall be punished with imprisonment for life, or imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 128 in Simple Words\nIf a public servant, responsible for the custody of a State prisoner or prisoner of war, intentionally allows the prisoner to escape from confinement, they can be punished with life imprisonment or imprisonment of up to ten years, and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 129",
+        "title": "Public servant negligently suffering prisoner of State or war in his custody to escape",
+        "punishment": "Simple Imprisonment 3 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 129\nAccording to section 129 of Indian penal code, Whoever, being a public servant and having the custody of any State prisoner or prisoner of war, negligently suffers such prisoner to escape from any place of confinement in which such prisoner is confined, shall be punished with simple imprisonment for a term which may extend to three years, and shall also be liable to fine.\n\n\nIPC 129 in Simple Words\nIf a public servant, responsible for the custody of a State prisoner or prisoner of war, carelessly allows the prisoner to escape from confinement, they can be punished with up to three years in jail and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 225",
+        "title": "Resistance or obstruction to the lawful apprehension of any person, or, rescuing him from lawful custody",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 225\nAccording to section 225 of Indian penal code, Whoever intentionally offers any resistance or illegal obstruction to the lawful apprehension of any other person for an offence, or rescues or attempts to rescue any other person from any custody in which that person is lawfully detained for an offence, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both;\nor, if the person to be apprehended, or the person rescued or attempted to be rescued, is charged with or liable to be apprehended for an offence punishable with imprisonment for life or imprisonment for a term which may extend to ten years, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine;\nor, if the person to be apprehended or rescued, or attempted to be rescued, is charged with or liable to be apprehended for an offence punishable with death, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;\nor, if the person to be apprehended or rescued, or attempted to be rescued, is liable under the sentence of a Court of Justice, or by virtue of a commutation of such a sentence, to imprisonment for life, or imprisonment, for a term of ten years or upwards, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;\nor, if the person to be apprehended or rescued, or attempted to be rescued, is under sentence of death, shall be punished with 1imprisonment for life or imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine.\n\n\nIPC 225 in Simple Words\nIn simple words, Section 225 of the Indian Penal Code states that anyone who intentionally resists the lawful arrest of another person or tries to rescue someone lawfully detained for an offense can face imprisonment up to two years, and if the offense involved carries more severe punishment, the imprisonment can be up to three to seven years, along with a fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 216",
+        "title": "Harbouring an offender who has escaped from custody, or whose apprehension has been ordered, If the offence be capital",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 216\nAccording to section 216 of Indian penal code, Whenever any person convicted of or charged with an offence, being in lawful custody for that offence, escapes from such custody, or whenever a public servant, in the exercise of the lawful powers of such public servant, orders a certain person to be apprehended for an offence, whoever, knowing of such escape or order for apprehension, harbours or conceals that person with the intention of preventing him from being apprehended, shall be punished in the manner following, that is to say:\nif a capital offence — if the offence for which the person was in custody or is ordered to be apprehended is punishable with death, he shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;\nif punishable with imprisonment for life, or with imprisonment — if the offence is punishable with imprisonment for life or imprisonment for ten years, he shall be punished with imprisonment of either description for a term which may extend to three years, with or without fine;\nand if the offence is punishable with imprisonment which may extend to one year and not to ten years, he shall be punished with imprisonment of the description provided for the offence for a term which may extend to one-fourth part of the longest term of the imprisonment provided for such offence or with fine, or with both.\n“Offence” in this section includes also any act or omission of which a person is alleged to have been guilty out of India, which, if he had been guilty of it in India, would have been punishable as an offence, and for which he is, under any law relating to extradition, or otherwise liable to be apprehended or detained in custody in India, and every such act or omission shall, for the purposes of this section, be deemed to be punishable as if the accused person had been guilty of it in India.\n\n\nIPC 216 in Simple Words\nIn simple words, Section 216 of the Indian Penal Code states that if someone helps a person, who is in custody for a serious offense or ordered to be apprehended, to escape or hides them with the intention of preventing their arrest, they can face different punishments based on the severity of the offense, ranging from up to seven years of imprisonment and fine for capital offenses to up to three years of imprisonment with or without fine for offenses punishable with life imprisonment or ten years, and one-fourth part of the longest term of imprisonment provided for less serious offenses or fine, or both. This section also includes acts or omissions committed outside India that would be punishable as offenses in India, and the punishment will be as if the accused person committed those acts or omissions in India.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 363A",
+        "title": "Kidnapping or obtaining the custody of a minor in order that such minor may be employed or used for purposes of begging",
+        "punishment": "10 Years + Fine.",
+        "bail": "N/A",
+        "description": "Description of IPC Section 363A\nAccording to section 363A of Indian penal code,\nWhoever kidnaps any minor or, not being the lawful guardian of a minor, obtains the custody of the minor, in order that such minor may be employed or used for the purposes of begging shall be punishable with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\nWhoever maims any minor in order that such minor may be employed or used for the purposes of begging shall be punishable with imprisonment for life, and shall also be liable to fine.\nWhere any person, not being the lawful guardian of a minor, employs or uses such minor for the purposes of begging, it shall be presumed, unless the contrary is proved, that he kidnapped or otherwise obtained the custody of that minor in order that the minor might be employed or used for the purposes of begging.\nIn this section\n“begging” means:\nsoliciting or receiving alms in a public place, whether under the pretence of singing, dancing, fortunetelling, performing tricks or selling articles or otherwise;\nentering on any private premises for the purpose of soliciting or receiving alms;\nexposing or exhibiting, with the object of obtaining or extorting alms, any sore, wound, injury, deformity or disease, whether of himself or of any other person or of an animal;\nusing a minor as an exhibit for the purpose of soliciting or receiving alms;\n“minor” means:\nin the case of a male, a person under sixteen years of age; and\nin the case of a female, a person under eighteen years of age.\n\n\nIPC 363A in Simple Words\nAccording to section 363A of the Indian Penal Code, anyone who kidnaps a minor or obtains custody of a minor (not being the lawful guardian) to use the minor for begging purposes can be imprisoned for up to ten years and fined. If someone maims a minor for the same purpose, they can face life imprisonment and a fine. If a person uses a minor for begging, it is presumed that they obtained custody of the minor for begging purposes, unless proven otherwise.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 225A",
+        "title": "Omission to apprehend, or sufferance of escape on part of public servant, in cases not otherwise provided for, In case of intentional omission or sufferance",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 225A\nAccording to section 225A of Indian penal code, Whoever, being a public servant legally bound as such public servant to apprehend, or to keep in confinement, any person in any case not provided for in section 221, section 222 or section 223, or in any other law for the time being in force, omits to apprehend that person or suffers him to escape from confinement, shall be punished:\nif he does so intentionally, with imprisonment of either description for a term which may extend to three years, or with fine or with both; and\nif he does so negligently, with simple imprisonment for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 225A in Simple Words\nSection 225A of the Indian Penal Code states that if a public servant fails to apprehend or keep someone in confinement when legally bound to do so, they can be punished with imprisonment up to three years (if intentional) or up to two years (if negligent), or with a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 435",
+        "title": "Mischief by fire or explosive substance with intent to cause damage to an amount of 100 rupees or upwards, or, in case of agricultural produce, 10 rupees or upwards",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 435\nAccording to section 435 of Indian penal code, Whoever commits mischief by fire or any explosive substance intending to cause, or knowing it to be likely that he will thereby cause, damage to any property to the amount of one hundred rupees or upwards or (where the property is agricultural produce) ten rupees or upwards, shall be punished with imprisonment of either description for a term which may extend to seven years and shall also be liable to fine.\n\n\nIPC 435 in Simple Words\nIf someone intentionally causes damage to property using fire or explosive substances, and the value of the damage is 100 rupees or more (or 10 rupees or more in the case of agricultural produce), they may be punished with imprisonment for up to seven years and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 305",
+        "title": "Abetment of suicide committed by child or insane or delirious person or an idiot, or a person intoxicated",
+        "punishment": "Death or Imprisonment for Life or 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 305\nAccording to section 305 of Indian penal code, If any person under eighteen years of age, any insane person, any delirious person, any idiot, or any person in a state of intoxication commits suicide, whoever abets the commission of such suicide, shall be punished with death or imprisonment for life, or imprisonment for a term not exceeding ten years, and shall also be liable to fine.\n\n\nIPC 305 in Simple Words\nSection 305 of the Indian Penal Code states that if a person under eighteen years of age, an insane person, a delirious person, an idiot, or a person in a state of intoxication commits suicide, anyone who encourages or aids in the act can be punished with death, or life imprisonment, or imprisonment for up to ten years, and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 315",
+        "title": "Act done with intent to prevent a child being born alive, or to cause it to die after its birth",
+        "punishment": "10 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 315\nAccording to section 315 of Indian penal code, Whoever before the birth of any child does any act with the intention of thereby preventing that child from being born alive or causing it to die after its birth, and does by such act prevent that child from being born alive, or causes it to die after its birth, shall, if such act be not caused in good faith for the purpose of saving the life of the mother, be punished with imprisonment of either description for a term which may extend to ten years, or with fine, or with both.\n\n\nIPC 315 in Simple Words\nSection 315 of the Indian Penal Code states that anyone who, with the intention of preventing a child from being born alive or causing its death after birth, does an act that leads to the child not being born alive or dying after birth, can be punished with imprisonment for up to ten years, or a fine, or both, unless the act was done in good faith to save the life of the mother.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 316",
+        "title": "Causing death of a quick unborn child by an act amounting to culpable homicide",
+        "punishment": "10 Years and Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 316\nAccording to section 316 of Indian penal code, Whoever does any act under such circumstances, that if he thereby caused death he would be guilty of culpable homicide, and does by such act cause the death of a quick unborn child, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 316 in Simple Words\nSection 316 of the Indian Penal Code states that anyone who does an act that, if it caused death, would be considered culpable homicide, and as a result, causes the death of a quick unborn child, can be punished with imprisonment for up to ten years and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 317",
+        "title": "Exposure of a child under 12 Years of age by parent or person having care of it with intention of wholly abandoning it",
+        "punishment": "7 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 317\nAccording to section 317 of Indian penal code, Whoever being the father or mother of a child under the age of twelve years, or having the care of such child, shall expose or leave such child in any place with the intention of wholly abandoning such child, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both.\n\n\nIPC 317 in Simple Words\nSection 317 of the Indian Penal Code states that anyone who is the parent or caretaker of a child under twelve years and intentionally leaves the child in a place with the intention of completely abandoning them can be punished with imprisonment for up to seven years, or a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 369",
+        "title": "Kidnapping or abducting a child with intent to take property from the person of such child",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 369\nAccording to section 369 of Indian penal code, Whoever kidnaps or abducts any child under the age of ten years with the intention of taking dishonestly any movable property from the person of such child, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 369 in Simple Words\nIn the Indian Penal Code, anyone who kidnaps a child under ten years of age with the intention of dishonestly taking their property can be punished with imprisonment for up to seven years and fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 370A",
+        "title": "Exploitation of a trafficked child",
+        "punishment": "5 to 7 years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 370A\nAccording to section 370A of Indian penal code,\nWhoever, knowingly or having reason to believe that a minor has been trafficked, engages such minor for sexual exploitation in any manner, shall be punished with rigorous imprisonment for a term which shall not be less than five years, but which may extend to seven years, and shall also be liable to fine.\nWhoever, knowingly by or having reason to believe that a person has been trafficked, engages such person for sexual exploitation in any manner, shall be punished With rigorous imprisonment for a term which shall not be less than three years, but which may extend to five years, and shall also be liable to fine.\n\n\nIPC 370A in Simple Words\nAccording to section 370A of the Indian Penal Code, engaging in sexual exploitation of a trafficked minor is punishable with rigorous imprisonment for 5-7 years, and engaging in sexual exploitation of a trafficked person (adult) is punishable with rigorous imprisonment for 3-5 years.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.98,
+      "probabilities": {
+        "Favorable": 0.98,
+        "Partial": 0.01,
+        "Unfavorable": 0.01
+      },
+      "success_rate": 70.92,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "🎯 मजबूत मामला - तुरंत कानूनी कार्रवाई करें / Strong case - proceed with legal action",
+        "📋 सभी दस्तावेज व्यवस्थित करें / Organize all documents",
+        "⚖️ अनुभवी वकील से सलाह लें / Consult experienced lawyer"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

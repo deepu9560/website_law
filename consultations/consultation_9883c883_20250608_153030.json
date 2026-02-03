@@ -1,0 +1,37 @@
+{
+  "id": "9883c883",
+  "timestamp": "2025-06-08T15:30:30.046816",
+  "query": "it rule\n",
+  "analysis": {
+    "summary": "it rule\n",
+    "applicable_laws": [],
+    "rights": [
+      "Right to legal aid if unable to afford lawyer",
+      "Right to be heard and present evidence",
+      "Right to approach courts for justice (Article 32)"
+    ],
+    "consequences": {
+      "positive": [
+        "Monetary compensation/damages",
+        "Specific performance of contracts",
+        "Legal resolution of disputes",
+        "Restoration of rights"
+      ],
+      "negative": [
+        "High litigation costs",
+        "Lengthy court procedures",
+        "Relationship damage with other party",
+        "Risk of counter-claims"
+      ]
+    },
+    "suggested_actions": [
+      "Send a legal notice to the other party",
+      "Gather all relevant documents and evidence",
+      "Consult a civil lawyer specializing in your issue",
+      "Attempt mediation or arbitration if possible",
+      "File a civil suit if other remedies fail"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": []
+  }
+}

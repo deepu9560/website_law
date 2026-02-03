@@ -1,0 +1,26 @@
+Section_No,Section_Title,Chapter_Name,Description
+1,"Short title, extent, commencement and application",Chapter I - Preliminary,"Specifies the title, territorial extent, commencement date, and applicability of the Act."
+2,Definitions,Chapter I - Preliminary,"Provides definitions of key terms used in the Act such as 'access', 'computer', and 'electronic record'."
+3,Authentication of electronic records,Chapter II - Digital Signature and Electronic Signature,Allows a subscriber to authenticate electronic records using digital signatures.
+3A,Electronic signature,Chapter II - Digital Signature and Electronic Signature,Introduces electronic signatures as an alternative authentication method to digital signatures.
+4,Legal recognition of electronic records,Chapter III - Electronic Governance,Grants legal validity to electronic records equivalent to written or printed documents.
+5,Legal recognition of electronic signatures,Chapter III - Electronic Governance,Grants legal validity to electronic signatures equivalent to handwritten signatures.
+6,Use of electronic records and electronic signatures in Government and its agencies,Chapter III - Electronic Governance,"Permits use of electronic methods for filing applications, licenses, and payments with the government."
+6A,Delivery of services by service provider,Chapter III - Electronic Governance,Allows the government to authorize service providers for digital delivery of services.
+7,Retention of electronic records,Chapter III - Electronic Governance,Specifies conditions under which electronic records can be retained.
+7A,"Audit of documents, etc., maintained in electronic form",Chapter III - Electronic Governance,Allows for auditing of documents maintained electronically under existing laws.
+8,"Publication of rule, regulation, etc., in Electronic Gazette",Chapter III - Electronic Governance,Permits publication of official documents in an electronic format.
+9,"Sections 6, 7 and 8 not to confer right to insist document should be accepted in electronic form",Chapter III - Electronic Governance,Clarifies that electronic format is not mandatory unless agreed upon.
+10,Power to make rules by Central Government in respect of electronic signature,Chapter III - Electronic Governance,Empowers the government to prescribe rules for electronic signatures.
+10A,Validity of contracts formed through electronic means,Chapter III - Electronic Governance,States that electronic contracts are valid and enforceable.
+11,Attribution of electronic records,"Chapter IV - Attribution, Acknowledgement and Despatch",Describes when an electronic record is deemed to be sent by the originator.
+12,Acknowledgment of receipt,"Chapter IV - Attribution, Acknowledgement and Despatch",Specifies how receipt of an electronic record can be acknowledged.
+13,Time and place of despatch and receipt of electronic record,"Chapter IV - Attribution, Acknowledgement and Despatch",Defines when and where electronic records are considered sent and received.
+14,Secure electronic record,Chapter V - Secure Electronic Records and Signatures,Defines conditions under which an electronic record is considered secure.
+15,Secure electronic signature,Chapter V - Secure Electronic Records and Signatures,Specifies criteria for electronic signatures to be deemed secure.
+16,Security procedures and practices,Chapter V - Secure Electronic Records and Signatures,Empowers government to prescribe security practices for secure electronic records.
+17,Appointment of Controller and other officers,Chapter VI - Regulation of Certifying Authorities,Provides for appointment of Controller and officers to oversee certifying authorities.
+18,Functions of Controller,Chapter VI - Regulation of Certifying Authorities,Lists functions such as regulating certifying authorities and prescribing standards.
+19,Recognition of foreign Certifying Authorities,Chapter VI - Regulation of Certifying Authorities,Allows the Controller to recognize foreign certifying authorities.
+21,Licence to issue electronic signature Certificates,Chapter VI - Regulation of Certifying Authorities,Specifies conditions for issuing licenses to certifying authorities.
+22,Application for licence,Chapter VI - Regulation of Certifying Authorities,Outlines application process and requirements for obtaining a license.

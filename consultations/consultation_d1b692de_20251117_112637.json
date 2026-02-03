@@ -1,0 +1,123 @@
+{
+  "id": "d1b692de",
+  "timestamp": "2025-11-17T11:26:37.811509",
+  "query": "het and run\n",
+  "analysis": {
+    "summary": "het and run\n",
+    "applicable_laws": [],
+    "rights": [
+      "Right to legal aid if unable to afford lawyer",
+      "Right to approach courts for justice (Article 32)",
+      "Right to be heard and present evidence"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 1",
+        "title": "Short title, Extent, Commencement, Saving",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "This section provides the name, extent, enforcement date, and saving clause of the Act.",
+        "fir_type": "Preliminary",
+        "law_name": "Indian Contract Act"
+      },
+      {
+        "section": "Section 3",
+        "title": "Communication, acceptance and revocation of proposals",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Explains how proposals, acceptances, and revocations are communicated.",
+        "fir_type": "Of the Communication, Acceptance and Revocation of Proposals",
+        "law_name": "Indian Contract Act"
+      },
+      {
+        "section": "Section 4",
+        "title": "Communication when complete",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Specifies when communication of proposal, acceptance, and revocation is complete.",
+        "fir_type": "Of the Communication, Acceptance and Revocation of Proposals",
+        "law_name": "Indian Contract Act"
+      },
+      {
+        "section": "Section 5",
+        "title": "Revocation of proposals and acceptances",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Describes when and how proposals and acceptances can be revoked.",
+        "fir_type": "Of the Communication, Acceptance and Revocation of Proposals",
+        "law_name": "Indian Contract Act"
+      },
+      {
+        "section": "Section 7",
+        "title": "Acceptance must be absolute",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "States that acceptance must be absolute and unqualified.",
+        "fir_type": "Of the Communication, Acceptance and Revocation of Proposals",
+        "law_name": "Indian Contract Act"
+      },
+      {
+        "section": "Section 9",
+        "title": "Promises, express and implied",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Defines express and implied promises.",
+        "fir_type": "Of the Communication, Acceptance and Revocation of Proposals",
+        "law_name": "Indian Contract Act"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 69.48,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

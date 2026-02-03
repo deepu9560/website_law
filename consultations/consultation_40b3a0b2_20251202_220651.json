@@ -1,0 +1,74 @@
+{
+  "id": "40b3a0b2",
+  "timestamp": "2025-12-02T22:06:51.677489",
+  "query": "mera gar par chori hui h ",
+  "analysis": {
+    "summary": "The query pertains to a theft that occurred at the individual's residence, raising both civil and criminal legal issues. The primary legal problems involve the criminal act of theft under the Indian Penal Code (IPC), specifically Section 378, which defines theft, and the need to report the incident to the police for criminal investigation. Additionally, there may be civil implications regarding the recovery of stolen property and potential insurance claims if applicable. This situation necessitates an understanding of both criminal law, as it seeks to penalize the offender, and civil law, which may deal with restitution or compensation for the victim's loss. It is advisable for the individual to file a First Information Report (FIR) with the police and consult a legal professional for further guidance on pursuing any civil claims.",
+    "applicable_laws": [],
+    "rights": [
+      "I'm sorry to hear about the situation you're facing. Here’s a comprehensive list of specific legal rights you have under Indian law in case your house has been burgled:",
+      "*Right to File an FIR**: Under Section 154 of the Code of Criminal Procedure (CrPC), you have the right to file a First Information Report (FIR) at your local police station regarding the burglary. The police are obligated to register your complaint and investigate the matter.",
+      "*Right to Seek Compensation**: Under the Consumer Protection Act, 2019, you can seek compensation for the loss suffered due to the burglary if it involves a service or product that was not provided according to the standards.",
+      "*Right to Privacy**: Article 21 of the Constitution guarantees the right to life and personal liberty, which includes the right to privacy. If any personal data or belongings were violated or misused during the burglary, you may have grounds to pursue a legal case.",
+      "*Right to Legal Representation**: Under Article 22(1) of the Constitution, you have the right to consult and be defended by a legal practitioner of your choice. This is crucial if you decide to take legal action against the perpetrators.",
+      "*Right to Approach the High Court**: Article 226 of the Constitution allows you to approach the High Court for a writ if you believe your legal rights are being violated or if the police are not taking appropriate action on your FIR.",
+      "*Right to a Fair Investigation**: Under Section 157 of the CrPC, the police must conduct a fair investigation into your complaint. You have the right to request updates on the progress of the investigation."
+    ],
+    "consequences": {
+      "positive": [
+        "**Insurance Claim:** If you have home insurance that covers theft, you may be able to file a claim and receive compensation for your lost items. This can help mitigate financial losses.",
+        "**Criminal Prosecution of Offenders:** If the police apprehend the thief, they can be prosecuted under the Indian Penal Code (IPC) Section 378 (theft) and Section 379 (punishment for theft). This can bring justice and may deter future criminal behavior.",
+        "**Community Vigilance:** Such incidents often lead to increased community awareness and vigilance, fostering a safer neighborhood environment where residents look out for each other."
+      ],
+      "negative": [
+        "**Emotional Distress:** The experience of having your home violated can lead to significant emotional distress and anxiety, impacting your sense of security and well-being.",
+        "**Time-Consuming Legal Process:** Navigating through the criminal justice system can be lengthy and complicated. You may need to spend considerable time dealing with police reports, court hearings, and possible legal proceedings.",
+        "**Financial Losses:** Even with insurance, you might face immediate financial burdens due to deductibles or items that may not be fully covered by your policy.",
+        "**Potential for Unresolved Cases:** If the police are unable to find the thief or if there is insufficient evidence, your case may remain unresolved, leaving you feeling frustrated and vulnerable."
+      ]
+    },
+    "suggested_actions": [
+      "I understand your situation regarding the theft at your home. Here’s a detailed action plan that you can follow:",
+      "### Action Plan for Theft at Home",
+      "*Immediate Actions (within 24-48 hours)**:",
+      "**Report the Incident**: Go to the nearest police station to file an FIR (First Information Report) under Section 154 of the Code of Criminal Procedure (CrPC). If you're in a remote area, you can also report it via helpline numbers or online platforms where available.",
+      "**Secure the Premises**: Ensure that your home is secured to prevent further incidents. This may involve fixing broken locks or hiring a security service temporarily.",
+      "*Documentation and Evidence Collection**:",
+      "**List the Stolen Items**: Write down a detailed list of all stolen items, including their estimated value, purchase receipts, and any serial numbers or identifiable marks."
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [],
+    "is_hindi": false,
+    "ipc_sections": [],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 69.48,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true,
+    "chatgpt_enabled": true
+  }
+}

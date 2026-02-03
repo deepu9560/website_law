@@ -1,0 +1,68 @@
+{
+  "id": "2be5b9c7",
+  "timestamp": "2025-06-08T16:09:38.478387",
+  "query": "\nchori ho gyi\n",
+  "analysis": {
+    "summary": "\nchori ho gyi\n",
+    "applicable_laws": [],
+    "rights": [
+      "Right to be heard and present evidence",
+      "Right to legal aid if unable to afford lawyer",
+      "Right to approach courts for justice (Article 32)"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [],
+    "is_hindi": false,
+    "ipc_sections": [],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 76.80000000000001,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "🎯 मजबूत मामला - तुरंत कानूनी कार्रवाई करें / Strong case - proceed with legal action",
+        "📋 सभी दस्तावेज व्यवस्थित करें / Organize all documents",
+        "⚖️ अनुभवी वकील से सलाह लें / Consult experienced lawyer"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "2f90f23b",
+  "timestamp": "2025-06-25T21:14:22.558224",
+  "query": "Poor service by a telecom company\n\n\n ",
+  "analysis": {
+    "summary": "Poor service by a telecom company\n\n\n ",
+    "applicable_laws": [
+      {
+        "category": "consumer_law",
+        "name": "Consumer Protection Act 2019",
+        "sections": [
+          "Section 2(7) - Consumer defined",
+          "Section 35 - Jurisdiction of District Commission",
+          "Section 84 - Unfair trade practices"
+        ],
+        "description": "Protection of consumer rights"
+      }
+    ],
+    "rights": [
+      "Right to seek compensation for defective products",
+      "Right to be heard and present evidence",
+      "Right to file consumer complaints",
+      "Right to approach courts for justice (Article 32)",
+      "Right to quality goods and services",
+      "Right to legal aid if unable to afford lawyer"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress",
+      "File complaint with Consumer Forum",
+      "Contact company's customer service first",
+      "Keep all bills, receipts, and warranty documents"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [
+      "consumer"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.83,
+      "probabilities": {
+        "Favorable": 0.83,
+        "Partial": 0.14,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 64.8,
+      "cluster_id": 4,
+      "similar_cases": [
+        "Consumer complaints",
+        "Service deficiency"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

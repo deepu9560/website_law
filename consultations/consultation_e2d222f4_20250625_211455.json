@@ -1,0 +1,68 @@
+{
+  "id": "e2d222f4",
+  "timestamp": "2025-06-25T21:14:55.900546",
+  "query": " Insurance claim rejection without reason\n\n\n ",
+  "analysis": {
+    "summary": " Insurance claim rejection without reason\n\n\n ",
+    "applicable_laws": [],
+    "rights": [
+      "Right to be heard and present evidence",
+      "Right to legal aid if unable to afford lawyer",
+      "Right to approach courts for justice (Article 32)"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [],
+    "is_hindi": false,
+    "ipc_sections": [],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.72,
+      "probabilities": {
+        "Favorable": 0.72,
+        "Partial": 0.27,
+        "Unfavorable": 0.01
+      },
+      "success_rate": 61.56,
+      "cluster_id": 4,
+      "similar_cases": [
+        "Consumer complaints",
+        "Service deficiency"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "मध्यम विश्वास / Medium Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

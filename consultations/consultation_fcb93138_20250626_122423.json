@@ -1,0 +1,87 @@
+{
+  "id": "fcb93138",
+  "timestamp": "2025-06-26T12:24:23.616629",
+  "query": " Recovery\n of money suit ",
+  "analysis": {
+    "summary": " Recovery\n of money suit ",
+    "applicable_laws": [],
+    "rights": [
+      "Right to approach courts for justice (Article 32)",
+      "Right to be heard and present evidence",
+      "Right to legal aid if unable to afford lawyer"
+    ],
+    "consequences": {
+      "positive": [
+        "Monetary compensation/damages",
+        "Specific performance of contracts",
+        "Legal resolution of disputes",
+        "Restoration of rights"
+      ],
+      "negative": [
+        "High litigation costs",
+        "Lengthy court procedures",
+        "Relationship damage with other party",
+        "Risk of counter-claims"
+      ]
+    },
+    "suggested_actions": [
+      "Send a legal notice to the other party",
+      "Gather all relevant documents and evidence",
+      "Consult a civil lawyer specializing in your issue",
+      "Attempt mediation or arbitration if possible",
+      "File a civil suit if other remedies fail"
+    ],
+    "case_type": "Civil",
+    "legal_concepts": [
+      "banking"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 205",
+        "title": "False personation for the purpose of any act or proceeding in a suit or criminal prosecution, or for becoming bail or security",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 205\nAccording to section 205 of Indian penal code, Whoever falsely personates another, and in such assumed character makes any admission or statement, or confesses judgment, or causes any process to be issued or becomes bail or security, or does any other act in any suit or criminal prosecution, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.\n\n\nIPC 205 in Simple Words\nIn simple words, Section 205 of the Indian Penal Code states that if someone falsely pretends to be another person and makes statements or takes actions in legal matters, they can be punished with imprisonment up to three years, or fined, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 467",
+        "title": "Forgery of a valuable security, will or authority to make or transfer any valuable security, or to receive any money, etc.",
+        "punishment": "Imprisonment for Life or 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 467\nAccording to section 467 of Indian penal code, Whoever forges a document which purports to be a valuable security or a will, or an authority to adopt a son, or which purports to give authority to any person to make or transfer any valuable security, or to receive the principal, interest or dividends thereon, or to receive or deliver any money, movable property, or valuable security, or any document purporting to be an acquittance or receipt acknowledging the payment of money, or an acquittance or receipt for the delivery of any movable property or valuable security, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 467 in Simple Words\nIf someone forges a document that pretends to be a valuable security, will, adoption authority, or any authorization for financial transactions or property exchanges, they can be punished with life imprisonment or imprisonment for up to ten years, and may also be fined.",
+        "fir_type": "Cognizable"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.76,
+      "probabilities": {
+        "Favorable": 0.76,
+        "Partial": 0.13,
+        "Unfavorable": 0.11
+      },
+      "success_rate": 66.0,
+      "cluster_id": 5,
+      "similar_cases": [
+        "Contract breaches",
+        "Business disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "मध्यम विश्वास / Medium Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

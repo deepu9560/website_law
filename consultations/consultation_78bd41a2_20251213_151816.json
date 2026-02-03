@@ -1,0 +1,350 @@
+{
+  "id": "78bd41a2",
+  "timestamp": "2025-12-13T15:18:16.461601",
+  "query": "MURDER",
+  "analysis": {
+    "summary": "The legal issue in this murder case involves determining the culpability of the accused under the Indian Penal Code (IPC), particularly Section 302, which deals with punishment for murder. Key problems may include establishing intent, the presence of premeditation, and the sufficiency of evidence to support the prosecution's case. Additionally, defenses such as self-defense or lack of intention may complicate the proceedings.",
+    "applicable_laws": [
+      {
+        "category": "criminal_law",
+        "name": "Indian Penal Code (IPC) 1860",
+        "sections": [
+          "Section 302 - Murder / हत्या (सजा: मृत्युदंड या आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 376 - Rape / बलात्कार (सजा: 7 साल से आजीवन कारावास) | जमानत: कठिन",
+          "Section 420 - Cheating / धोखाधड़ी (सजा: 7 साल तक कारावास + जुर्माना) | जमानत: मिल सकती है",
+          "Section 379 - Theft / चोरी (सजा: 3 साल तक कारावास + जुर्माना) | जमानत: आसानी से मिलती है",
+          "Section 380 - Theft in dwelling house / घर में चोरी (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 323 - Voluntarily causing hurt / जानबूझकर चोट (सजा: 1 साल तक + जुर्माना) | जमानत: तुरंत मिलती है",
+          "Section 325 - Grievous hurt / गंभीर चोट (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 506 - Criminal intimidation / आपराधिक धमकी (सजा: 2 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 354 - Assault on woman / महिला पर हमला (सजा: 2 साल तक कारावास) | जमानत: कठिन",
+          "Section 354A - Sexual harassment / यौन उत्पीड़न (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 498A - Cruelty by husband / पति द्वारा क्रूरता (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 406 - Criminal breach of trust / विश्वासघात (सजा: 3 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 417 - Cheating / छल-कपट (सजा: 1 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 504 - Intentional insult / जानबूझकर अपमान (सजा: 2 साल तक कारावास) | जमानत: तुरंत मिलती है",
+          "Section 509 - Word or gesture to insult woman / महिला का अपमान (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 363 - Kidnapping / अपहरण (सजा: 7 साल तक कारावास) | जमानत: कठिन",
+          "Section 366 - Kidnapping woman / महिला अपहरण (सजा: 10 साल तक कारावास) | जमानत: नहीं मिलती",
+          "Section 304B - Dowry death / दहेज हत्या (सजा: 7 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 307 - Attempt to murder / हत्या का प्रयास (सजा: 10 साल तक कारावास) | जमानत: कठिन",
+          "Section 395 - Dacoity / डकैती (सजा: 10 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 392 - Robbery / लूट (सजा: 10 साल तक कारावास) | जमानत: कठिन"
+        ],
+        "description": "Main criminal law of India / भारत का मुख्य आपराधिक कानून"
+      }
+    ],
+    "rights": [
+      "*Right to Life and Personal Liberty**: Under Article 21 of the Constitution of India, every individual has the right to life and personal liberty, which cannot be deprived except according to the procedure established by law.",
+      "*Right to a Fair Trial**: Article 21 also ensures the right to a fair trial, which includes the right to be heard, the right to counsel, and the right to a public trial.",
+      "*Right to Legal Representation**: Under Section 303 of the CrPC, an accused has the right to be defended by a legal practitioner of their choice during the trial for murder.",
+      "*Presumption of Innocence**: As per Section  presumption of innocence until proven guilty. The burden of proof lies on the prosecution to establish guilt beyond a reasonable doubt.",
+      "*Right Against Self-Incrimination**: Article 20(3) of the Constitution provides that no person accused of any offense shall be compelled to be a witness against themselves, protecting the accused from self-incrimination.",
+      "*Right to Appeal**: Under Section 374 of the CrPC, a convicted person has the right to appeal to a higher court against the conviction and sentence imposed by a lower court."
+    ],
+    "consequences": {
+      "positive": [
+        ". **Conviction and Sentencing**: If the prosecution successfully proves the case beyond a reasonable doubt, the accused may be convicted and sentenced to life imprisonment or, in certain cases, the death penalty, depending on the severity and circumstances of the murder.",
+        ". **Victim’s Family Restitution**: A conviction can lead to compensation for the victim’s family, which may include financial restitution or support services for the bereaved family, helping them cope with their loss.",
+        ". **Deterrent Effect**: A successful prosecution and conviction can serve as a deterrent to potential offenders, reinforcing the message that murder is a serious crime with severe consequences."
+      ],
+      "negative": [
+        ". **Prolonged Legal Proceedings**: Murder cases often involve lengthy trials, which can take years to resolve, causing emotional and financial strain on all parties involved, including the accused, victims' families, and witnesses.",
+        ". **Risk of Acquittal**: If the defense presents a strong case or reasonable doubt regarding the prosecution’s evidence, the accused may be acquitted, which can be frustrating for the victim’s family and may lead to a sense of injustice.",
+        ". **Public and Media Scrutiny**: High-profile murder cases attract significant media attention, which can affect the fairness of the trial due to public opinion, potentially influencing jurors and creating a charged atmosphere around the proceedings."
+      ]
+    },
+    "suggested_actions": [
+      "Here are 5-6 actionable steps for handling a murder case under the Indian Penal Code (IPC) 1860:",
+      "*Register FIR**: Ensure that the First Information Report (FIR) is registered with the police immediately after the incident. This is crucial for the initiation of the investigation.",
+      "*Gather Evidence**: Collect all possible evidence related to the case. This includes eyewitness statements, forensic evidence, photographs of the crime scene, and any available CCTV footage.",
+      "*Obtain Legal Representation**: Hire a qualified criminal lawyer with experience in murder cases. They will guide you through the legal process and represent you in court.",
+      "*File Applications for Bail (if applicable)**: If you are the accused, your lawyer should file a bail application in the appropriate court as soon as possible to secure your release during the trial.",
+      "*Prepare for Trial**: Work with your lawyer to prepare a robust defense. This involves reviewing evidence, preparing witnesses, and formulating legal arguments.",
+      "*Attend Court Hearings**: Ensure that all parties involved, including witnesses and the accused, attend scheduled court hearings. Non-appearance can hinder the progress of the case."
+    ],
+    "case_type": "Criminal",
+    "legal_concepts": [
+      "criminal"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 103(1)",
+        "title": "Murder",
+        "punishment": "Under Section 103(1) of the Bharatiya Nyaya Sanhita (BNS) 2023, the punishment for murder is either death or life imprisonment. Additionally, a fine may be imposed, although the specific amount of the fine is not stipulated in the provision. The minimum punishment is life imprisonment, while the maximum is death penalty.",
+        "bail": "This offense is non-bailable as it falls under the category of cognizable offenses. Since murder is a serious crime, bail is not typically granted unless in exceptional circumstances, such as a strong case showing self-defense or other compelling reasons that may warrant bail.",
+        "description": "Murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "103(1)",
+        "offense": "Murder",
+        "comment": "If facing a murder charge, it is crucial to engage a competent legal counsel immediately to navigate the complexities of the legal system and explore possible defenses."
+      },
+      {
+        "section": "Section 103(2)",
+        "title": "Murder by life-convict",
+        "punishment": "Under Section 103(2) of the Bharatiya Nyaya Sanhita (BNS) 2023, a life-convict who commits murder is subject to severe penalties, which can include either the death penalty or life imprisonment. The law does not specify a minimum term for life imprisonment but indicates that the maximum punishment can be capital punishment (death penalty), depending on the circumstances of the case and the discretion of the court.",
+        "bail": "The offense under Section 103(2) is classified as non-bailable, meaning that bail cannot be granted as a matter of right. The accused must apply for bail, and it will be granted only under exceptional circumstances, typically requiring a strong justification and consideration of the gravity of the offense.",
+        "description": "Murder by life-convict",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "103(2)",
+        "offense": "Murder by life-convict",
+        "comment": "If charged under this section, it is crucial to seek immediate legal representation due to the severity of the charges and potential penalties involved."
+      },
+      {
+        "section": "Section 109(1)",
+        "title": "Attempt to murder",
+        "punishment": "Punishment for an attempt to murder under Section 109(1) of the Bharatiya Nyaya Sanhita (BNS) 2023 may include imprisonment for a term that may extend up to 10 years, along with a fine. The law does not specify a minimum term, meaning that the sentence could potentially be less than 10 years depending on the circumstances of the case and the discretion of the court.",
+        "bail": "The offense of attempt to murder is classified as non-bailable under the BNS 2023, meaning that bail is not a right and will typically require the accused to apply to the court for bail. The court may grant bail based on various factors, including the severity of the offense, the likelihood of the accused fleeing, and any previous criminal record.",
+        "description": "Attempt to murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "109(1)",
+        "offense": "Attempt to murder",
+        "comment": "If you are facing a charge of attempt to murder, it is crucial to seek legal representation immediately to navigate the complexities of the law and to explore the possibility of bail or other"
+      },
+      {
+        "section": "Section 109(2)",
+        "title": "Attempt to murder (hurt)",
+        "punishment": "Life imprisonment + fine",
+        "bail": "N/A",
+        "description": "Attempt to murder causing hurt",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "109(2)",
+        "offense": "Attempt to murder (hurt)"
+      },
+      {
+        "section": "Section 308(5)",
+        "title": "Dacoity with murder",
+        "punishment": "Death or life + fine",
+        "bail": "N/A",
+        "description": "Dacoity with murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "308(5)",
+        "offense": "Dacoity with murder"
+      },
+      {
+        "section": "Section 137",
+        "title": "Kidnapping for murder",
+        "punishment": "Life or ?7 years + fine",
+        "bail": "N/A",
+        "description": "Kidnapping for murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "137",
+        "offense": "Kidnapping for murder"
+      },
+      {
+        "section": "Section 105",
+        "title": "Culpable homicide",
+        "punishment": "5 years to life + fine",
+        "bail": "N/A",
+        "description": "Culpable homicide not amounting to murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "105",
+        "offense": "Culpable homicide"
+      },
+      {
+        "section": "Section 111(1)",
+        "title": "Terrorism (death)",
+        "punishment": "Death or life + fine ?5 lakh",
+        "bail": "N/A",
+        "description": "Terrorist act causing death",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "111(1)",
+        "offense": "Terrorism (death)"
+      },
+      {
+        "section": "Section 111(3)",
+        "title": "Organised crime (death)",
+        "punishment": "Death or life + fine ?10 lakh",
+        "bail": "N/A",
+        "description": "Organised crime causing death",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "111(3)",
+        "offense": "Organised crime (death)"
+      },
+      {
+        "section": "Section 106(1)",
+        "title": "Death by negligence",
+        "punishment": "Up to 5 years + fine",
+        "bail": "N/A",
+        "description": "Causing death by negligence",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "106(1)",
+        "offense": "Death by negligence"
+      },
+      {
+        "section": "Section 106(2)",
+        "title": "Death by negligence (fleeing)",
+        "punishment": "Up to 10 years + fine",
+        "bail": "N/A",
+        "description": "Death by negligence + fleeing",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "106(2)",
+        "offense": "Death by negligence (fleeing)"
+      },
+      {
+        "section": "Section 110",
+        "title": "Attempt culpable homicide",
+        "punishment": "Up to 7 years + fine",
+        "bail": "N/A",
+        "description": "Attempt to culpable homicide",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "110",
+        "offense": "Attempt culpable homicide"
+      },
+      {
+        "section": "Section 80",
+        "title": "Dowry death",
+        "punishment": "7 years to life imprisonment",
+        "bail": "N/A",
+        "description": "Dowry death",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "80",
+        "offense": "Dowry death"
+      },
+      {
+        "section": "Section 88",
+        "title": "Death of unborn child",
+        "punishment": "Up to 10 years + fine",
+        "bail": "N/A",
+        "description": "Death of quick unborn child",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "88",
+        "offense": "Death of unborn child"
+      },
+      {
+        "section": "Section 351(2)",
+        "title": "Death threat intimidation",
+        "punishment": "Up to 7 years + fine",
+        "bail": "N/A",
+        "description": "Criminal intimidation by death threat",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "351(2)",
+        "offense": "Death threat intimidation"
+      },
+      {
+        "section": "Section 276C(1)(i)",
+        "title": "Attempt to evade tax",
+        "punishment": "Rigorous imprisonment 6 months to 7 years + fine",
+        "bail": "N/A",
+        "description": "Wilful tax evasion > ?25 lakh",
+        "fir_type": "Non-Cognizable",
+        "law_name": "Income Tax Act, 1961",
+        "chapter": "Income Tax",
+        "section_num": "276C(1)(i)",
+        "offense": "Attempt to evade tax"
+      },
+      {
+        "section": "Section 276C(1)(ii)",
+        "title": "Attempt to evade tax",
+        "punishment": "Rigorous imprisonment 3 months to 2 years + fine",
+        "bail": "N/A",
+        "description": "Wilful tax evasion ? ?25 lakh",
+        "fir_type": "Non-Cognizable",
+        "law_name": "Income Tax Act, 1961",
+        "chapter": "Income Tax",
+        "section_num": "276C(1)(ii)",
+        "offense": "Attempt to evade tax"
+      },
+      {
+        "section": "Section 111(2)",
+        "title": "Terrorism",
+        "punishment": "?5 years (may extend to life) + fine",
+        "bail": "N/A",
+        "description": "Terrorist act not causing death",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "111(2)",
+        "offense": "Terrorism"
+      },
+      {
+        "section": "Section 111(4)",
+        "title": "Organised crime",
+        "punishment": "?5 years (may extend to life) + fine ?5 lakh",
+        "bail": "N/A",
+        "description": "Organised crime not causing death",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "111(4)",
+        "offense": "Organised crime"
+      },
+      {
+        "section": "Section Order 22",
+        "title": "Legal representative",
+        "punishment": "No criminal punishment (procedural)",
+        "bail": "N/A",
+        "description": "Death of judgment-debtor",
+        "fir_type": "Non-Cognizable",
+        "law_name": "Code of Civil Procedure (CPC), 1908",
+        "chapter": "Civil Procedure",
+        "section_num": "Order 22",
+        "offense": "Legal representative"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 65.61999999999999,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "1-3 साल / 1-3 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [
+        "High-risk case type: murder",
+        "Criminal cases have lower success rates"
+      ],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true,
+    "chatgpt_enabled": true
+  }
+}

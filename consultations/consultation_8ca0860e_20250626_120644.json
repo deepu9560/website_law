@@ -1,0 +1,321 @@
+{
+  "id": "8ca0860e",
+  "timestamp": "2025-06-26T12:06:44.397344",
+  "query": " Assault\n under Section ",
+  "analysis": {
+    "summary": " Assault\n under Section ",
+    "applicable_laws": [
+      {
+        "category": "criminal_law",
+        "name": "Indian Penal Code (IPC) 1860",
+        "sections": [
+          "Section 302 - Murder / हत्या (सजा: मृत्युदंड या आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 376 - Rape / बलात्कार (सजा: 7 साल से आजीवन कारावास) | जमानत: कठिन",
+          "Section 420 - Cheating / धोखाधड़ी (सजा: 7 साल तक कारावास + जुर्माना) | जमानत: मिल सकती है",
+          "Section 379 - Theft / चोरी (सजा: 3 साल तक कारावास + जुर्माना) | जमानत: आसानी से मिलती है",
+          "Section 380 - Theft in dwelling house / घर में चोरी (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 323 - Voluntarily causing hurt / जानबूझकर चोट (सजा: 1 साल तक + जुर्माना) | जमानत: तुरंत मिलती है",
+          "Section 325 - Grievous hurt / गंभीर चोट (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 506 - Criminal intimidation / आपराधिक धमकी (सजा: 2 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 354 - Assault on woman / महिला पर हमला (सजा: 2 साल तक कारावास) | जमानत: कठिन",
+          "Section 354A - Sexual harassment / यौन उत्पीड़न (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 498A - Cruelty by husband / पति द्वारा क्रूरता (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 406 - Criminal breach of trust / विश्वासघात (सजा: 3 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 417 - Cheating / छल-कपट (सजा: 1 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 504 - Intentional insult / जानबूझकर अपमान (सजा: 2 साल तक कारावास) | जमानत: तुरंत मिलती है",
+          "Section 509 - Word or gesture to insult woman / महिला का अपमान (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 363 - Kidnapping / अपहरण (सजा: 7 साल तक कारावास) | जमानत: कठिन",
+          "Section 366 - Kidnapping woman / महिला अपहरण (सजा: 10 साल तक कारावास) | जमानत: नहीं मिलती",
+          "Section 304B - Dowry death / दहेज हत्या (सजा: 7 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 307 - Attempt to murder / हत्या का प्रयास (सजा: 10 साल तक कारावास) | जमानत: कठिन",
+          "Section 395 - Dacoity / डकैती (सजा: 10 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 392 - Robbery / लूट (सजा: 10 साल तक कारावास) | जमानत: कठिन"
+        ],
+        "description": "Main criminal law of India / भारत का मुख्य आपराधिक कानून"
+      }
+    ],
+    "rights": [
+      "Right to approach courts for justice (Article 32)",
+      "Right to fair trial and due process",
+      "Right to legal aid if unable to afford lawyer",
+      "Right to be heard and present evidence",
+      "Right to file FIR",
+      "Right to legal representation"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Criminal",
+    "legal_concepts": [
+      "criminal"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 165A",
+        "title": "Punishment for abetment of offences punishable under section 161 or section 165",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 165A\nAccording to section 165A of Indian penal code, Repealed by the Prevention of Corruption Act, 1988\n\n\nIPC 165A in Simple Words\nSection 165A of the Indian Penal Code was repealed by the Prevention of Corruption Act, 1988.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 166A",
+        "title": "Public servant disobeying direction under law",
+        "punishment": "6 months to 2 years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 166A\nAccording to section 166A of Indian penal code, \"[Whoever, being a public servant,â€” (a) knowingly disobeys any direction of the law which prohibits him from requiring the attendance at any place of any person for the purpose of investigation into an offence or any other matter, or (b) knowingly disobeys, to the prejudice of any person, any other direction of the law regulating the manner in which he shall conduct such investigation, or (c) fails to record any information given to him under sub-section (1) of section 154 of the Code of Criminal Procedure, 1973 (2 of 1974), in relation to cognizable offence punishable under section 326A, section 326B, section 354, section 354B, section 370, section 370A, section 376, section 376A, 2[section 376AB, section 376B, section 376C, section 376D, section 376DA, section 376DB], section 376E or section 509, shall be punished with rigorous imprisonment for a term which shall not be less than six months but which may extend to two years, and shall also be liable to fine.\"",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 174A",
+        "title": "Failure to appear at specified place and specified time as required by a proclamation published under Sub-Section 1 of section 82 of this Code",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 174A\nAccording to section 174A of Indian penal code, Whoever fails to appear at the specified place and the specified time as required by a proclamation published under sub? section (1) of section 82 of the Code of Criminal Procedure, 1973, shall be punished with imprisonment for a term which may extend to three years or with fine or with both, and where a declaration has been made under sub? section (4) of that section pronouncing him as a proclaimed offender, he shall be punished with imprisonment for a term which may extend to seven years and shall also be liable to fine.\n\n\nIPC 174A in Simple Words\nIf someone doesn't appear at the specified place and time as required by a proclamation published under section 82 of the Code of Criminal Procedure, they can be punished with up to three years of imprisonment, a fine, or both; if declared a proclaimed offender, the punishment can be up to seven years of imprisonment and a fine.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 185",
+        "title": "Bidding, by a person under a legal incapacity to purchase it, for property at a lawfully authorized Sale, or bidding without intending to perform the obligations incurred thereby",
+        "punishment": "1 Month or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 185\nAccording to section 185 of Indian penal code, Whoever, at any sale of property held by the lawful authority of a public servant, as such, purchases or bids for any property on account of any person, whether himself or any other, whom he knows to be under a legal incapacity to purchase that property at that sale, or bids for such property not intending to perform the obligations under which he lays himself by such bidding, shall be punished with imprisonment of either description for a term which may extend to one month, or with fine which may extend to two hundred rupees, or with both.\n\n\nIPC 185 in Simple Words\nIn simple words, Section 185 of the Indian Penal Code states that if someone purchases or bids for property at a public sale on behalf of a person who is legally not allowed to do so or bids without intending to fulfill the obligations, they may be punished with imprisonment, fine, or both, for a maximum of one month.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 206",
+        "title": "Fraudulent removal or concealment, etc., of property to prevent its seizure as a forfeiture, or in satisfaction of a Fine under sentence, or in execution of a decree",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 206\nAccording to section 206 of Indian penal code, Whoever fraudulently removes, conceals, transfers or delivers to any person any property or any interest therein, intending thereby to prevent that property or interest therein from being taken as a forfeiture or in satisfaction of a fine, under a sentence which has been pronounced, or which he knows to be likely to be pronounced, by a Court of Justice or other competent authority, or from being taken in execution of a decree or order which has been made, or which he knows to be likely to be made by a Court of Justice in a civil suit, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 206 in Simple Words\nIn simple words, Section 206 of the Indian Penal Code states that if someone fraudulently removes, conceals, transfers, or delivers property to prevent it from being taken as forfeiture or in satisfaction of a fine or court order, they can be punished with imprisonment up to two years, or fined, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 207",
+        "title": "Claiming property without right, or practicing deception touching any right to it, to prevent its being taken as a forfeiture or in satisfaction of a Fine under sentence, or in execution of a decree",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 207\nAccording to section 207 of Indian penal code, Whoever fraudulently accepts, receives or claims any property or any interest therein, knowing that he has no right or rightful claim to such property or interest, or practices any deception touching any right to any property or any interest therein, intending thereby to prevent that property or interest therein from being taken as a forfeiture or in satisfaction of a fine, under a sentence which has been pronounced, or which he knows to be likely to be pronounced by a Court of Justice or other competent authority, or from being taken in execution of a decree or order which has been made, or which he knows to be likely to be made by a Court of Justice in a civil suit, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 207 in Simple Words\nIn simple words, Section 207 of the Indian Penal Code states that if someone fraudulently accepts, receives, or claims property that they have no right to, with the intention of preventing it from being taken as forfeiture or in satisfaction of a fine or court order, they can be punished with imprisonment up to two years, or fined, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 222",
+        "title": "Intentional omission to apprehend on the part of A public servant bound by law to apprehend person under sentence of a court of Justice, If under sentence of death",
+        "punishment": "Imprisonment for Life or 14 Years with or without Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 222\nAccording to section 222 of Indian penal code, Whoever, being a public servant, legally bound as such public servant to apprehend or to keep in confinement any person under sentence of a Court of Justice for any offence or lawfully committed to custody, intentionally omits to apprehend such person, or intentionally suffers such person to escape or intentionally aids such person in escaping or attempting to escape from such confinement, shall be punished as follows, that is to say:\nwith imprisonment for life or with imprisonment of either description for a term which may extend to fourteen years, with or without fine, if the person in confinement, or who ought to have been apprehended, is under sentence of death; or\nwith imprisonment of either description for a term which may extend to seven years, with or without fine, if the person in confinement, or who, ought to have been apprehended, is subject, by a sentence of a Court of Justice, or by virtue of a commutation of such sentence, to imprisonment for life or imprisonment for a term of ten years or upwards; or\nwith imprisonment of either description for a term which may extend to three years, or with fine, or with both, if the person in confinement, or who ought to have been apprehended is subject, by a sentence of a Court of Justice, to imprisonment for a term not extending to ten years or if the person was lawfully committed to custody.\n\n\nIPC 222 in Simple Words\nIn simple words, Section 222 of the Indian Penal Code states that if a public servant, who is responsible for apprehending or keeping someone in custody, intentionally fails to do so or aids their escape, they can face different punishments based on the seriousness of the offense, ranging from imprisonment for life to imprisonment for up to three years, or with fine, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 303",
+        "title": "Murder by a person under Sentence of imprisonment for life",
+        "punishment": "Death",
+        "bail": "N/A",
+        "description": "Description of IPC Section 303\nAccording to section 303 of Indian penal code, Whoever, being under sentence of imprisonment for life, commits murder, shall be punished with death.\n\n\nIPC 303 in Simple Words\nSection 303 of the Indian Penal Code states that if a person, who is already serving a life imprisonment sentence, commits murder, they can be punished with the death penalty.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 317",
+        "title": "Exposure of a child under 12 Years of age by parent or person having care of it with intention of wholly abandoning it",
+        "punishment": "7 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 317\nAccording to section 317 of Indian penal code, Whoever being the father or mother of a child under the age of twelve years, or having the care of such child, shall expose or leave such child in any place with the intention of wholly abandoning such child, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both.\n\n\nIPC 317 in Simple Words\nSection 317 of the Indian Penal Code states that anyone who is the parent or caretaker of a child under twelve years and intentionally leaves the child in a place with the intention of completely abandoning them can be punished with imprisonment for up to seven years, or a fine, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 472",
+        "title": "Making or counterfeiting a seal, plate, etc., with intent to commit a forgery punishable under section 467 of the Indian Penal Code, or possessing with like intent any such seal, plate, etc. knowing the same to be counterfeit",
+        "punishment": "Imprisonment for Life or 7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 472\nAccording to section 472 of Indian penal code, Whoever makes or counterfeits any seal, plate or other instrument for making an impression, intending that the same shall be used for the purpose of committing any forgery which would be punishable under section 467 of this Code, or, with such intent, has in his possession any such seal, plate or other instrument, knowing the same to be counterfeit, shall be punishable with imprisonment for life, or with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 472 in Simple Words\nIf someone makes or counterfeits a seal, plate, or other instrument to commit forgery punishable under section 467, or possesses such a counterfeit instrument knowing its purpose, they can be punished with life imprisonment or imprisonment for up to seven years, and may also be fined.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 473",
+        "title": "Making or counterfeiting a seal, plate, etc., with intent to commit a forgery punishable otherwise than under section 467 of the Indian Penal Code, or possessing with like intent any such seal plate, etc., knowing the same to be counterfeit",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 473\nAccording to section 473 of Indian penal code, Whoever makes or counterfeits any seal, plate or other instrument for making an impression, intending that the same shall be used for the purpose of committing any forgery which would be punishable under any section of this Chapter other than section 467, or, with such intent, has in his possession any such seal, plate or other instrument, knowing the same to be counterfeit, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 473 in Simple Words\nIf someone makes or counterfeits a seal, plate, or other instrument to commit forgery (punishable under any section of this Chapter except section 467), or possesses such a counterfeit instrument knowing its purpose, they can be punished with imprisonment for up to seven years and may also be fined.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 133",
+        "title": "Abetment of an assault by An officer, soldier, sailor Or airman on his superior officer, when in the execution of his office",
+        "punishment": "3 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 133\nAccording to section 133 of Indian penal code, Whoever abets an assault by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, on any superior officer being in the execution of his office, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.\n\n\nIPC 133 in Simple Words\nIf someone encourages an officer, soldier, sailor, or airman to assault a superior officer while the superior officer is performing their duties, the abettor can be punished with up to three years in jail and a fine.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 134",
+        "title": "Abetment of such assault, if the assault is committed",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 134\nAccording to section 134 of Indian penal code, Whoever abets an assault by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India, on any superior officer being in the execution of his office, shall, if such assault be committed in consequence of that abetment be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 134 in Simple Words\nIf someone encourages an officer, soldier, sailor, or airman to assault a superior officer while the superior officer is performing their duties, and the assault occurs as a result, the abettor can be punished with up to seven years in jail and a fine.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 352",
+        "title": "Assault or use of criminal force otherwise than on grave provocation",
+        "punishment": "3 Months or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 352\nAccording to section 352 of Indian penal code, Whoever assaults or uses criminal force to any person otherwise than on grave and sudden provocation given by that person, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to five hundred rupees, or with both.\n\n\nIPC 352 in Simple Words\nSection 352 of the Indian Penal Code states that if someone assaults or uses criminal force against another person without any serious and sudden provocation, they can be punished with imprisonment for up to three months, or a fine of up to five hundred rupees, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 353",
+        "title": "Assault or use of criminal force to deter a public servant from discharge of his duty",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 353\nAccording to section 353 of Indian penal code, Whoever assaults or uses criminal force to any person being a public servant in the execution of his duty as such public servant, or with intent to prevent or deter that person from discharging his duty as such public servant, or in consequence of anything done or attempted to be done by such person to the lawful discharge of his duty as such public servant, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 353 in Simple Words\nSection 353 of the Indian Penal Code states that if someone assaults or uses criminal force against a public servant while they are performing their duty, or with the intent to prevent or deter them from doing so, or as a consequence of their lawful actions as a public servant, they can be punished with imprisonment for up to two years, or a fine, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 354",
+        "title": "Assault or use of criminal force to woman with intent to outrage her modesty",
+        "punishment": "1 to 5 years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 354\nAccording to section 354 of Indian penal code, Whoever assaults or uses criminal force to any woman, intending to outrage or knowing it to be likely that he will there by outrage her modesty, shall be punished with imprisonment of either description for a term which shall not be less than one year but which may extend to five years, and shall also be liable to fine.\n\n\nIPC 354 in Simple Words\nSection 354 of the Indian Penal Code states that anyone who assaults or uses criminal force against a woman with the intention of outraging her modesty, or knowing that such an act is likely to outrage her modesty, can be punished with imprisonment ranging from one to five years and may also be fined.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 355",
+        "title": "Assault or criminal force with intent to dishonour a person, otherwise than on grave and sudden provocation",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 355\nAccording to section 355 of Indian penal code, Whoever assaults or uses criminal force to any person, intending thereby to dishonour that person, otherwise than on grave and sudden provocation given by that person, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 355 in Simple Words\nSection 355 of the Indian Penal Code states that if someone intentionally assaults or uses criminal force against another person to dishonor them, except in cases of serious and sudden provocation from that person, they can be punished with imprisonment for up to two years, or a fine, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 356",
+        "title": "Assault or criminal force in attempt to commit theft of property worn or carried by a person",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 356\nAccording to section 356 of Indian penal code, Whoever assaults or uses criminal force to any person, in attempting to commit theft on any property which that person is then wearing or carrying shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 356 in Simple Words\nSection 356 of the Indian Penal Code states that if someone assaults or uses criminal force against another person while attempting to steal something that person is wearing or carrying, they can be punished with imprisonment for up to two years, or a fine, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 357",
+        "title": "Assault or use of criminal Force in attempt wrongfully to confine a person",
+        "punishment": "1 Year or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 357\nAccording to section 357 of Indian penal code, Whoever assaults or uses criminal force to any person, in attempting wrongfully to confine that person, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may extend to one thousand rupees, or with both.\n\n\nIPC 357 in Simple Words\nSection 357 of the Indian Penal Code states that if someone assaults or uses criminal force against another person while trying to wrongfully confine them, they can be punished with imprisonment for up to one year, or a fine of up to one thousand rupees, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 358",
+        "title": "Assault or use of criminal force on grave and sudden provocation",
+        "punishment": "Simple Imprisonment for 1 Month or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 358\nAccording to section 358 of Indian penal code, Whoever assaults or uses criminal force to any person on grave and sudden provocation given by that person, shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to two hundred rupees, or with both.\n\n\nIPC 358 in Simple Words\nSection 358 of the Indian Penal Code states that if someone assaults or uses criminal force against another person due to a serious and sudden provocation, they can be punished with imprisonment for up to one month or a fine of up to two hundred rupees, or both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 452",
+        "title": "House-trespass, having made preparation for causing hurt, assault, etc.",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 452\nAccording to section 452 of Indian penal code, Whoever commits house-trespass, having made preparation for causing hurt to any person or for assaulting any person, or for wrongfully restraining any person, or for putting and person in fear of hurt, or of assault, or of wrongful restraint, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 452 in Simple Words\nIf someone commits house-trespass and prepares to cause harm, assault, restrain, or instill fear in any person, they can be punished with imprisonment for up to seven years and may also be fined.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 455",
+        "title": "Lurking house-trespass or house-breaking after preparation made for causing hurt, assault, etc.",
+        "punishment": "10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 455\nAccording to section 455 of Indian penal code, Whoever commits lurking house-trespass, or house-breaking, having made preparation for causing hurt to any person, or for assaulting any person, or for wrongfully restraining any person, or for putting any person in fear of hurt or of assault or of wrongful restraint, shall be punished with imprisonment of either description or a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 455 in Simple Words\nIf someone commits lurking house-trespass or house-breaking, with prior preparation to cause harm, assault, wrongfully restrain, or threaten anyone, they can be punished with imprisonment for up to ten years, and may also be fined.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 166B",
+        "title": " anyone overseeing a hospital, whether public or private, and breaching the provisions of Section 357C of the Code of Criminal Procedure.",
+        "punishment": "1 Year or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 166B\nAccording to section 166B of Indian penal code, Whoever, being in charge of a hospital, public or private, whether run by the Central Government, the State Government, local bodies or any other person, contravenes the provisions of section1 357C of the Code of Criminal Procedure, 1973, shall be punished with imprisonment for a term which may extend to one year or with fine or with both.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 438",
+        "title": "The mischief described in the last section when committed by fire or any explosive substance",
+        "punishment": "Imprisonment for Life or 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 438\nAccording to section 438 of Indian penal code, Whoever commits, or attempts to commit, by fire or any explosive substance, such mischief as is described in the last preceding section. shall be punished with imprisonment for life. or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 438 in Simple Words\nIf someone commits or tries to commit mischief using fire or explosive substances, they shall be punished with either life imprisonment or imprisonment of up to ten years, and may also be fined.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 474",
+        "title": "Having possession of a document, knowing it to be forged, with intent to use it as genuine; If the document is one of the description mentioned in section 466 of the Indian Penal Code",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 474\nAccording to section 474 of Indian penal code, Whoever has in his possession any document, knowing the same to be forged, and intending that the same shall fraudulently or dishonestly be used as genuine, shall, if the document is one of the description mentioned in section 466 of this Code, be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;\nand if the document is one of the description mentioned in section 467, shall be punished with imprisonment for life, or with imprisonment of either description, for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 474 in Simple Words\nIf someone possesses a forged document, knowing it is fake, and intends to use it fraudulently as if it were genuine, they can be punished with imprisonment for up to seven years and a fine if the document falls under section 466; if the document falls under section 467, they can be punished with life imprisonment or imprisonment for up to seven years, and a fine.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 475",
+        "title": "Counterfeiting a device or mark used for authenticating documents described in section 467 of the Indian Penal Code, or possessing counterfeit marked material",
+        "punishment": "Imprisonment for Life or 7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 475\nAccording to section 475 of Indian penal code, Whoever counterfeits upon, or in the substance of, any material, any device or mark used for the purpose of authenticating any document described in section 467 of this Code, intending that such device or mark shall be used for the purpose of giving the appearance of authenticity to any document then forged or thereafter to be forged on such material, or who, with such intent, has in his possession any material upon or in the substance of which any such device or mark has been counterfeited, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 475 in Simple Words\nIf someone counterfeits a device or mark used to authenticate documents described in section 467 of the Code, intending to make forged documents appear authentic, or possesses such material with that intent, they can be punished with life imprisonment or imprisonment for up to seven years, and may also be fined.",
+        "fir_type": "Cognizable"
+      },
+      {
+        "section": "Section 476",
+        "title": "Counterfeiting a device or mark used for authenticating documents other than those described in section 467 of the Indian Penal Code, or possessing counterfeit marked material",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 476\nAccording to section 476 of Indian penal code, Whoever counterfeits upon, or in the substance of, any material, any device or mark used for the purpose of authenticating any document other than the documents described in section 467 of this Code, intending that such device or mark shall be used for the purpose of giving the appearance of authenticity to any document then forged or thereafter to be forged on such material, or who with such intent, has in his possession any material upon or in the substance of which any such device or mark has been counterfeited, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 476 in Simple Words\nIf someone counterfeits a device or mark used to authenticate any document (other than those described in section 467) with the intention of making forged documents appear authentic, or possesses such material, they can be punished with imprisonment for up to seven years and may also be fined.",
+        "fir_type": "Cognizable"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.97,
+      "probabilities": {
+        "Favorable": 0.97,
+        "Partial": 0.0,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 65.96000000000001,
+      "cluster_id": 6,
+      "similar_cases": [
+        "Fraud and cheating cases",
+        "Financial crimes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "1-3 साल / 1-3 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [
+        "Criminal cases have lower success rates"
+      ],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

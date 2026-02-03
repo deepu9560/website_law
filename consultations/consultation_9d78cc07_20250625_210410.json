@@ -1,0 +1,86 @@
+{
+  "id": "9d78cc07",
+  "timestamp": "2025-06-25T21:04:10.695188",
+  "query": "Provident Fund dispute \n\n ",
+  "analysis": {
+    "summary": "Provident Fund dispute \n\n ",
+    "applicable_laws": [
+      {
+        "category": "labor_law",
+        "name": "Employees Provident Fund Act 1952",
+        "sections": [
+          "Section 7A - Employees pension scheme",
+          "Section 14 - Penalties"
+        ],
+        "description": "Social security for employees"
+      }
+    ],
+    "rights": [
+      "Right to safe working conditions",
+      "Right to be heard and present evidence",
+      "Right to file complaints against unfair dismissal",
+      "Right to fair wages and timely payment",
+      "Right to approach courts for justice (Article 32)",
+      "Right to legal aid if unable to afford lawyer"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress",
+      "File complaint with Labor Commissioner",
+      "Approach Industrial Tribunal if applicable",
+      "Document all workplace incidents"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [
+      "employment"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.76,
+      "probabilities": {
+        "Favorable": 0.76,
+        "Partial": 0.22,
+        "Unfavorable": 0.02
+      },
+      "success_rate": 62.64,
+      "cluster_id": 2,
+      "similar_cases": [
+        "Theft and burglary cases",
+        "Property crimes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "मध्यम विश्वास / Medium Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "id": "85a51712",
+  "timestamp": "2025-12-02T22:27:01.102883",
+  "query": "theft\n",
+  "analysis": {
+    "summary": "The legal issue revolves around the crime of theft, which is defined under Section 378 of the Indian Penal Code (IPC) as the act of dishonestly taking someone else's property without consent. Key problems in such cases often include proving the intent to permanently deprive the owner of the property, establishing the value of the stolen goods, and gathering sufficient evidence to support the prosecution's claims. Additionally, defenses may arise regarding the ownership of the property or the circumstances surrounding the alleged theft.",
+    "applicable_laws": [
+      {
+        "category": "criminal_law",
+        "name": "Indian Penal Code (IPC) 1860",
+        "sections": [
+          "Section 302 - Murder / हत्या (सजा: मृत्युदंड या आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 376 - Rape / बलात्कार (सजा: 7 साल से आजीवन कारावास) | जमानत: कठिन",
+          "Section 420 - Cheating / धोखाधड़ी (सजा: 7 साल तक कारावास + जुर्माना) | जमानत: मिल सकती है",
+          "Section 379 - Theft / चोरी (सजा: 3 साल तक कारावास + जुर्माना) | जमानत: आसानी से मिलती है",
+          "Section 380 - Theft in dwelling house / घर में चोरी (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 323 - Voluntarily causing hurt / जानबूझकर चोट (सजा: 1 साल तक + जुर्माना) | जमानत: तुरंत मिलती है",
+          "Section 325 - Grievous hurt / गंभीर चोट (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 506 - Criminal intimidation / आपराधिक धमकी (सजा: 2 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 354 - Assault on woman / महिला पर हमला (सजा: 2 साल तक कारावास) | जमानत: कठिन",
+          "Section 354A - Sexual harassment / यौन उत्पीड़न (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 498A - Cruelty by husband / पति द्वारा क्रूरता (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 406 - Criminal breach of trust / विश्वासघात (सजा: 3 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 417 - Cheating / छल-कपट (सजा: 1 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 504 - Intentional insult / जानबूझकर अपमान (सजा: 2 साल तक कारावास) | जमानत: तुरंत मिलती है",
+          "Section 509 - Word or gesture to insult woman / महिला का अपमान (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 363 - Kidnapping / अपहरण (सजा: 7 साल तक कारावास) | जमानत: कठिन",
+          "Section 366 - Kidnapping woman / महिला अपहरण (सजा: 10 साल तक कारावास) | जमानत: नहीं मिलती",
+          "Section 304B - Dowry death / दहेज हत्या (सजा: 7 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 307 - Attempt to murder / हत्या का प्रयास (सजा: 10 साल तक कारावास) | जमानत: कठिन",
+          "Section 395 - Dacoity / डकैती (सजा: 10 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 392 - Robbery / लूट (सजा: 10 साल तक कारावास) | जमानत: कठिन"
+        ],
+        "description": "Main criminal law of India / भारत का मुख्य आपराधिक कानून"
+      }
+    ],
+    "rights": [
+      "Here are specific legal rights related to a theft case under the Indian Penal Code (IPC) 1860, along with constitutional and statutory rights:",
+      "*Right to File an FIR**: Victims of theft have the right to file a First Information Report (FIR) with the police under Section 154 of the Code of Criminal Procedure (CrPC).",
+      "*Right to a Fair Investigation**: The victim has the right to a fair and unbiased investigation by law enforcement authorities as mandated under Article 21 of the Constitution of India, which guarantees the right to life and personal liberty.",
+      "*Right to Legal Representation**: Both the victim and the accused have the right to seek legal counsel during the investigation and trial process, as per Article 22(1) of the Constitution.",
+      "*Right to Compensation**: Victims of theft may seek compensation for their losses under Section 357 of the CrPC, which allows for the award of compensation to victims by the court.",
+      "*Right to be Informed**: Victims have the right to be informed about the progress of the investigation and trial, ensuring transparency in the legal process.",
+      "*Right to Appeal**: If the victim is not satisfied with the outcome of the case, they have the right to appeal against the decision in a higher court as per the provisions outlined in the CrPC."
+    ],
+    "consequences": {
+      "positive": [
+        ". **Restitution**: If the accused is found guilty, the court may order restitution, requiring the offender to return the stolen property or compensate the victim for its value.",
+        ". **Probation**: Depending on the severity of the theft and the offender's criminal history, the court may impose probation instead of imprisonment, allowing the individual to reintegrate into society while complying with specific conditions."
+      ],
+      "negative": [
+        ". **Criminal Record**: A conviction for theft will result in a permanent criminal record, which can adversely affect future employment opportunities, travel, and other aspects of life.",
+        ". **Imprisonment**: If convicted, the offender may face significant prison time, especially for serious theft offenses, leading to a disruption in personal and professional life.",
+        ". **Social Stigma**: The accused may face social stigma and loss of reputation within the community, which can impact personal relationships and future social interactions."
+      ]
+    },
+    "suggested_actions": [
+      "Here are 5-6 actionable steps for handling a theft case under the Indian Penal Code (IPC) 1860:",
+      "*Immediate Reporting**: If you are a victim of theft, report the incident to the nearest police station as soon as possible. Provide all relevant details, including the time, location, and items stolen.",
+      "*Filing an FIR**: Request the police to file a First Information Report (FIR) under Section 378 (theft) of the IPC. Ensure that you receive a copy of the FIR for your records.",
+      "*Collect Evidence**: Gather and preserve any evidence related to the theft, such as photographs of the scene, video footage, witness statements, and receipts or documents for stolen items.",
+      "*Follow-Up with Police**: Maintain regular contact with the investigating officer to track the progress of the investigation. Provide any additional information or evidence that may assist in solving the case.",
+      "*Legal Consultation**: Consult with a criminal lawyer who specializes in theft cases to understand your rights and the legal procedures involved. They can guide you on how to proceed if the police do not take appropriate action.",
+      "*Prepare for Court Proceedings**: If the case progresses to trial, work with your lawyer to prepare necessary documents, including witness lists and evidence submissions, and be ready to testify regarding the theft and its impact on you."
+    ],
+    "case_type": "Criminal",
+    "legal_concepts": [
+      "criminal"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 301",
+        "title": "Theft",
+        "punishment": "The punishment for theft under Section 301 of the Bharatiya Nyaya Sanhita (BNS) 2023 can extend up to 3 years of imprisonment, or a fine, or both. The exact duration of imprisonment can vary based on the severity of the offense and the discretion of the court, with a minimum of no specific minimum imprisonment prescribed, allowing for a flexible approach in sentencing.",
+        "bail": "This offense is classified as cognizable, which means that it is non-bailable. In such cases, bail may only be granted by a higher court, and typically requires the accused to demonstrate compelling reasons or mitigating circumstances for consideration.",
+        "description": "Theft",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "301",
+        "offense": "Theft",
+        "comment": "If facing a charge of theft, it is crucial to seek legal representation to navigate the complexities of the case and explore any potential defenses or mitigating factors that may influence the outcome."
+      },
+      {
+        "section": "Section 305",
+        "title": "Robbery",
+        "punishment": "Punishment for robbery under Section 305 of the Bharatiya Nyaya Sanhita (BNS) 2023 is imprisonment for a term that shall not be less than 7 years but may extend to 14 years, along with a fine. The exact duration of imprisonment and the amount of the fine are determined by the court based on the severity of the offense and the circumstances surrounding it.",
+        "bail": "The offense of robbery under Section 305 is non-bailable, meaning that bail cannot be granted as a matter of right. The accused may only be released on bail in exceptional circumstances, typically requiring a strong justification and judicial approval.",
+        "description": "Robbery",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "305",
+        "offense": "Robbery",
+        "comment": "If facing a charge of robbery, it is crucial to seek legal representation immediately to understand your rights and options, as the consequences can be severe."
+      },
+      {
+        "section": "Section 308",
+        "title": "Dacoity",
+        "punishment": "Punishment for dacoity under Section 308 of the Bharatiya Nyaya Sanhita (BNS) 2023 is imprisonment for a term that may extend from 7 years to life, along with a fine. The minimum sentence is 7 years, while the maximum can be life imprisonment, reflecting the severity of the crime.",
+        "bail": "Dacoity is classified as a non-bailable offense under Section 308 of the BNS 2023. This means that bail is not readily available, and the accused must apply to the court for bail, which may be granted only under special circumstances, such as lack of evidence or other compelling reasons.",
+        "description": "Dacoity",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "308",
+        "offense": "Dacoity",
+        "comment": "If you are facing a charge of dacoity, it is crucial to engage a competent legal counsel to navigate the complexities of your case and explore all legal options for your defense."
+      },
+      {
+        "section": "Section 308(5)",
+        "title": "Dacoity with murder",
+        "punishment": "Death or life + fine",
+        "bail": "N/A",
+        "description": "Dacoity with murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "308(5)",
+        "offense": "Dacoity with murder"
+      },
+      {
+        "section": "Section 304",
+        "title": "Buying stolen property",
+        "punishment": "Up to 7 years + fine",
+        "bail": "N/A",
+        "description": "Buying stolen property",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "304",
+        "offense": "Buying stolen property"
+      },
+      {
+        "section": "Section 303",
+        "title": "Receiving stolen property",
+        "punishment": "Up to 7 years + fine",
+        "bail": "N/A",
+        "description": "Dishonestly receiving stolen property",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "303",
+        "offense": "Receiving stolen property"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 65.61999999999999,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "1-3 साल / 1-3 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [
+        "Criminal cases have lower success rates"
+      ],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true,
+    "chatgpt_enabled": true
+  }
+}

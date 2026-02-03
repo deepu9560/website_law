@@ -1,0 +1,84 @@
+{
+  "id": "e02a4d06",
+  "timestamp": "2025-06-25T22:37:32.236509",
+  "query": " Divorce under Hindu Marriage Act\n",
+  "analysis": {
+    "summary": " Divorce under Hindu Marriage Act\n",
+    "applicable_laws": [
+      {
+        "category": "family_law",
+        "name": "Hindu Marriage Act 1955",
+        "sections": [
+          "Section 13 - Divorce",
+          "Section 24 - Maintenance pendente lite",
+          "Section 25 - Permanent alimony"
+        ],
+        "description": "Marriage and divorce laws for Hindus"
+      }
+    ],
+    "rights": [
+      "Right to custody of children (best interest principle)",
+      "Right to be heard and present evidence",
+      "Right to approach courts for justice (Article 32)",
+      "Right to fair division of assets",
+      "Right to maintenance and support",
+      "Right to legal aid if unable to afford lawyer"
+    ],
+    "consequences": {
+      "positive": [
+        "Monetary compensation/damages",
+        "Specific performance of contracts",
+        "Legal resolution of disputes",
+        "Restoration of rights"
+      ],
+      "negative": [
+        "High litigation costs",
+        "Lengthy court procedures",
+        "Relationship damage with other party",
+        "Risk of counter-claims"
+      ]
+    },
+    "suggested_actions": [
+      "Send a legal notice to the other party",
+      "Gather all relevant documents and evidence",
+      "Consult a civil lawyer specializing in your issue",
+      "Attempt mediation or arbitration if possible",
+      "File a civil suit if other remedies fail"
+    ],
+    "case_type": "Civil",
+    "legal_concepts": [
+      "family"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 77.2,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "🎯 मजबूत मामला - तुरंत कानूनी कार्रवाई करें / Strong case - proceed with legal action",
+        "📋 सभी दस्तावेज व्यवस्थित करें / Organize all documents",
+        "⚖️ अनुभवी वकील से सलाह लें / Consult experienced lawyer"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

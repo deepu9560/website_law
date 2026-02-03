@@ -1,0 +1,39 @@
+{
+  "id": "b75d967d",
+  "timestamp": "2025-06-08T15:56:34.388137",
+  "query": "meri famly mujhe gar nhi de rha h me kya karu mujhe batya me kya karu kesa garu luu unsa me \n\n",
+  "analysis": {
+    "summary": "meri famly mujhe gar nhi de rha h me kya karu mujhe batya me kya karu kesa garu luu unsa me \n\n",
+    "applicable_laws": [],
+    "rights": [
+      "Right to be heard and present evidence",
+      "Right to legal aid if unable to afford lawyer",
+      "Right to approach courts for justice (Article 32)"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [],
+    "is_hindi": false,
+    "ipc_sections": []
+  }
+}

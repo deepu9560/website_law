@@ -1,0 +1,123 @@
+{
+  "id": "6276fb26",
+  "timestamp": "2025-10-31T14:10:45.885856",
+  "query": "Unnatural Offences",
+  "analysis": {
+    "summary": "Unnatural Offences",
+    "applicable_laws": [],
+    "rights": [
+      "Right to approach courts for justice (Article 32)",
+      "Right to be heard and present evidence",
+      "Right to legal aid if unable to afford lawyer"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 121A",
+        "title": "Conspiring to commit certain offences against the State",
+        "punishment": "Imprisonment for Life or 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 121A\nAccording to section 121A of Indian penal code, Whoever within or without India conspires to commit any of the offences punishable by section 121, or conspires to overawe, by means of criminal force or the show of criminal force, the Central Government or any State Government, shall be punished with imprisonment for life, or with imprisonment of either description which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 121A in Simple Words\nSection 121A of the Indian Penal Code states that anyone who conspires to commit certain serious offences or intends to use criminal force against the Central Government or any State Government may face punishment of life imprisonment or imprisonment up to ten years, along with a possible fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 164",
+        "title": "Abetment by public servant of the offences defined in the last two preceding clauses with reference to himself",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 164\nAccording to section 164 of Indian penal code, Repealed by the Prevention of Corruption Act, 1988\n\n\nIPC 164 in Simple Words\nSection 164 of the Indian Penal Code was removed from the law by the Prevention of Corruption Act, 1988.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 165A",
+        "title": "Punishment for abetment of offences punishable under section 161 or section 165",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 165A\nAccording to section 165A of Indian penal code, Repealed by the Prevention of Corruption Act, 1988\n\n\nIPC 165A in Simple Words\nSection 165A of the Indian Penal Code was repealed by the Prevention of Corruption Act, 1988.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 228A",
+        "title": "Disclosure of identity of the victim of certain offences, etc.",
+        "punishment": "2 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 228A\nAccording to section 228A of Indian penal code,\nWhoever prints or publishes the name or any matter which may make known the identity of any person against whom an offence under section 376, section 376A, section 376B, section 376C, section 376D or section 376E1 is alleged or found to have been committed (hereafter in this section referred to as the victim) shall be punished with imprisonment of either description for a term which may extend to two years and shall also be liable to fine.\nNothing in sub-section (1) extends to any printing or publication of the name or any matter which may make known the identity of the victim if such printing or publication is\nby or under the order in writing of the officer-in-charge of the police station or the police officer making the investigation into such offence acting in good faith for the purposes of such investigation;or\nby, or with the authorisation in writing of, the victim; or\nwhere the victim is dead or minor or of unsound mind, by, or with the authorisation in writing of, the next-of-kin of the victim:\n\n\nIPC 228A in Simple Words\nSection 228A of the Indian Penal Code states that anyone who prints or publishes the name or any information that may reveal the identity of a victim in cases of certain sexual offences can be punished with imprisonment of up to two years and fined, unless such printing or publication is authorized by the police, the victim, or the victim's next-of-kin in certain circumstances.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 377",
+        "title": "Unnatural offences",
+        "punishment": "Imprisonment for Life or 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 377\nAccording to section 377 of Indian penal code, Whoever voluntarily has carnal intercourse against the order of nature with any man, woman or animal, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 377 in Simple Words\nIn the Indian Penal Code, engaging in unnatural sexual intercourse with a man, woman, or animal, voluntarily, can result in imprisonment for life or a term of up to ten years, along with a fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 511",
+        "title": "Attempting to commit offences punishable with imprisonment for life, or imprisonment, and in such attempt doing any act towards the commission of the offence",
+        "punishment": "Imprisonment for Life or Imprisonment not exceeding, half of the longest term provided for the Offence, or Fine, or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 511\nAccording to section 511 of Indian penal code, Whoever attempts to commit an offence punishable by this Code with imprisonment for life or imprisonment, or to cause such an offence to be committed, and in such attempt does any act towards the commission of the offence, shall, where no express provision is made by this Code for the punishment of such attempt, be punished with imprisonment of any description provided for the offence, for a term which may extend to one-half of the imprisonment for life or, as the case may be, one-half of the longest term of imprisonment provided for that offence, or with such fine as is provided for the offence, or with both.\n\nIPC 511 in Simple Words\nWhoever tries to commit a crime punishable by imprisonment or causes someone else to commit it, but fails, can be punished with imprisonment up to half the maximum term or a fine, as specified for that offense.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 69.48,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

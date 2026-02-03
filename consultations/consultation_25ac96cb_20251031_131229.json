@@ -1,0 +1,68 @@
+{
+  "id": "25ac96cb",
+  "timestamp": "2025-10-31T13:12:29.908428",
+  "query": "न्यूनतम मजदूरी\n",
+  "analysis": {
+    "summary": "न्यूनतम मजदूरी\n",
+    "applicable_laws": [],
+    "rights": [
+      "कानूनी सहायता का अधिकार / Right to legal aid",
+      "सुनवाई और सबूत पेश करने का अधिकार / Right to be heard and present evidence",
+      "न्याय के लिए अदालत में जाने का अधिकार (अनुच्छेद 32) / Right to approach courts (Article 32)"
+    ],
+    "consequences": {
+      "positive": [
+        "उचित कानूनी माध्यमों से न्याय / Justice through proper legal channels",
+        "मुआवजा/क्षतिपूर्ति (यदि लागू हो) / Compensation/restitution if applicable",
+        "भविष्य के अपराधों की रोकथाम / Prevention of future crimes",
+        "समान मामलों के लिए कानूनी मिसाल / Legal precedent for similar cases"
+      ],
+      "negative": [
+        "समय लेने वाली कानूनी प्रक्रिया / Time-consuming legal process",
+        "कार्यवाही के दौरान भावनात्मक तनाव / Emotional stress during proceedings",
+        "कानूनी प्रतिनिधित्व की संभावित लागत / Potential costs for legal representation",
+        "सबूतों पर निर्भर अनिश्चित परिणाम / Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "तुरंत निकटतम पुलिस स्टेशन में एफआईआर दर्ज करें / File FIR at nearest police station immediately",
+      "सभी सबूत इकट्ठे करें और संरक्षित करें (दस्तावेज, फोटो, गवाह) / Gather and preserve all evidence",
+      "कानूनी प्रतिनिधित्व के लिए आपराधिक वकील से सलाह लें / Consult a criminal lawyer",
+      "सभी दस्तावेजों और पत्राचार की प्रतियां रखें / Keep copies of all documents",
+      "मामले की प्रगति पर नियमित रूप से फॉलो अप करें / Follow up regularly on case progress"
+    ],
+    "case_type": "दीवानी/आपराधिक (मिश्रित)",
+    "legal_concepts": [],
+    "is_hindi": true,
+    "ipc_sections": [],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 69.48,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "6 महीने - 2 साल / 6 months - 2 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true
+  }
+}

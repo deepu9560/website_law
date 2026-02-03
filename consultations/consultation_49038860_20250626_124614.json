@@ -1,0 +1,387 @@
+{
+  "id": "49038860",
+  "timestamp": "2025-06-26T12:46:14.799395",
+  "query": "Data theft from a company",
+  "analysis": {
+    "summary": "Data theft from a company",
+    "applicable_laws": [
+      {
+        "category": "criminal_law",
+        "name": "Indian Penal Code (IPC) 1860",
+        "sections": [
+          "Section 302 - Murder / हत्या (सजा: मृत्युदंड या आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 376 - Rape / बलात्कार (सजा: 7 साल से आजीवन कारावास) | जमानत: कठिन",
+          "Section 420 - Cheating / धोखाधड़ी (सजा: 7 साल तक कारावास + जुर्माना) | जमानत: मिल सकती है",
+          "Section 379 - Theft / चोरी (सजा: 3 साल तक कारावास + जुर्माना) | जमानत: आसानी से मिलती है",
+          "Section 380 - Theft in dwelling house / घर में चोरी (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 323 - Voluntarily causing hurt / जानबूझकर चोट (सजा: 1 साल तक + जुर्माना) | जमानत: तुरंत मिलती है",
+          "Section 325 - Grievous hurt / गंभीर चोट (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 506 - Criminal intimidation / आपराधिक धमकी (सजा: 2 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 354 - Assault on woman / महिला पर हमला (सजा: 2 साल तक कारावास) | जमानत: कठिन",
+          "Section 354A - Sexual harassment / यौन उत्पीड़न (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 498A - Cruelty by husband / पति द्वारा क्रूरता (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 406 - Criminal breach of trust / विश्वासघात (सजा: 3 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 417 - Cheating / छल-कपट (सजा: 1 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 504 - Intentional insult / जानबूझकर अपमान (सजा: 2 साल तक कारावास) | जमानत: तुरंत मिलती है",
+          "Section 509 - Word or gesture to insult woman / महिला का अपमान (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 363 - Kidnapping / अपहरण (सजा: 7 साल तक कारावास) | जमानत: कठिन",
+          "Section 366 - Kidnapping woman / महिला अपहरण (सजा: 10 साल तक कारावास) | जमानत: नहीं मिलती",
+          "Section 304B - Dowry death / दहेज हत्या (सजा: 7 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 307 - Attempt to murder / हत्या का प्रयास (सजा: 10 साल तक कारावास) | जमानत: कठिन",
+          "Section 395 - Dacoity / डकैती (सजा: 10 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 392 - Robbery / लूट (सजा: 10 साल तक कारावास) | जमानत: कठिन"
+        ],
+        "description": "Main criminal law of India / भारत का मुख्य आपराधिक कानून"
+      },
+      {
+        "category": "cyber_law",
+        "name": "Information Technology Act 2000",
+        "sections": [
+          "Section 43 - Penalty for damage to computer",
+          "Section 66 - Computer related offenses",
+          "Section 67 - Publishing obscene information",
+          "Section 72 - Breach of confidentiality"
+        ],
+        "description": "Law relating to cyber crimes and electronic commerce"
+      }
+    ],
+    "rights": [
+      "Right to approach courts for justice (Article 32)",
+      "Right to legal aid if unable to afford lawyer",
+      "Right to be heard and present evidence",
+      "Right to legal representation",
+      "Right to file FIR",
+      "Right to fair trial and due process"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Criminal",
+    "legal_concepts": [
+      "criminal",
+      "cyber"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 131",
+        "title": "Abetting mutiny, or attempting to seduce an officer, soldier sailor or airman from his allegiance or duty",
+        "punishment": "Imprisonment for Life or 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 131\nAccording to section 131 of Indian penal code, Whoever abets the committing of mutiny by an officer, soldier, sailor or airman, in the Army, Navy or Air Force of the Government of India or attempts to seduce any such officer, soldier, sailor or airman from his allegiance or his duty, shall be punished with imprisonment for life, or with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 131 in Simple Words\nIf someone encourages the commission of mutiny by an officer, soldier, sailor, or airman in the Indian Army, Navy, or Air Force or tries to lead them astray from their loyalty or duty, they can be punished with life imprisonment or imprisonment of up to ten years, and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 165",
+        "title": "Public servant obtaining any valuable thing, without consideration, From a person concerned in any proceeding or business transacted by Such public servant",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 165\nAccording to section 165 of Indian penal code, Repealed by the Prevention of Corruption Act, 1988\n\n\nIPC 165 in Simple Words\nSection 165 of the Indian Penal Code was removed from the law by the Prevention of Corruption Act, 1988.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 172",
+        "title": "Absconding to avoid service of summons or other proceeding from a public servant",
+        "punishment": "Simple Imprisonment for 1 Month or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 172\nAccording to section 172 of Indian penal code, Whoever absconds in order to avoid being served with a summons, notice or order proceeding from any public servant legally competent, as such public servant, to issue such summons, notice or order, shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five hundred rupees, or with both; or, if the summons or notice or order is to attend in person or by agent, or to produce a document in a Court of Justice, with simple imprisonment for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.\n\n\nIPC 172 in Simple Words\nIf someone runs away to avoid receiving a summons, notice, or order from a public servant, they can be punished with up to one month in jail, a fine of up to five hundred rupees, or both; and if the requirement is to appear in a Court of Justice or produce a document, the punishment can be up to six months in jail, a fine of up to one thousand rupees, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 190",
+        "title": "Threatening any person to induce him to refrain From making a legal application for protection From injury",
+        "punishment": "1 Year or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 190\nAccording to section 190 of Indian penal code, Whoever holds out any threat of injury to any person for the purpose of inducing that person to refrain or desist from making a legal application for protection against any injury to any public servant legally empowered as such to give such protection, or to cause such protection to be given, shall be punished with imprisonment of either description for a term which may extend to one year, or with fine, or with both.\n\n\nIPC 190 in Simple Words\nIn simple words, Section 190 of the Indian Penal Code states that anyone who threatens to harm someone to prevent them from seeking legal protection against a public servant will be punished with imprisonment or fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 225",
+        "title": "Resistance or obstruction to the lawful apprehension of any person, or, rescuing him from lawful custody",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 225\nAccording to section 225 of Indian penal code, Whoever intentionally offers any resistance or illegal obstruction to the lawful apprehension of any other person for an offence, or rescues or attempts to rescue any other person from any custody in which that person is lawfully detained for an offence, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both;\nor, if the person to be apprehended, or the person rescued or attempted to be rescued, is charged with or liable to be apprehended for an offence punishable with imprisonment for life or imprisonment for a term which may extend to ten years, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine;\nor, if the person to be apprehended or rescued, or attempted to be rescued, is charged with or liable to be apprehended for an offence punishable with death, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;\nor, if the person to be apprehended or rescued, or attempted to be rescued, is liable under the sentence of a Court of Justice, or by virtue of a commutation of such a sentence, to imprisonment for life, or imprisonment, for a term of ten years or upwards, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;\nor, if the person to be apprehended or rescued, or attempted to be rescued, is under sentence of death, shall be punished with 1imprisonment for life or imprisonment of either description for a term not exceeding ten years, and shall also be liable to fine.\n\n\nIPC 225 in Simple Words\nIn simple words, Section 225 of the Indian Penal Code states that anyone who intentionally resists the lawful arrest of another person or tries to rescue someone lawfully detained for an offense can face imprisonment up to two years, and if the offense involved carries more severe punishment, the imprisonment can be up to three to seven years, along with a fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 213",
+        "title": "Taking gift, etc., to screen an offender from punishment, If the offence be capital",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 213\nAccording to section 213 of Indian penal code, Whoever accepts or attempts to obtain, or agrees to accept, any gratification for himself or any other person, or any restitution of property to himself or any other person, in consideration of his concealing an offence or of his screening any person from legal punishment for any offence, or of his not proceeding against any person for the purpose of bringing him to legal punishment;\nif a capital offence — shall, if the offence is punishable with death, be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;\nif punishable with imprisonment for life, or with imprisonment — and if the offence is punishable with imprisonment for life, or with imprisonment which may extend to ten years, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine;\nand if the offence is punishable with imprisonment not extending to ten years, shall be punished with imprisonment of the description provided for the offence for a term which may extend to one fourth part of the longest term of imprisonment provided for the offence, or with fine, or with both.\n\n\nIPC 213 in Simple Words\nIn simple words, Section 213 of the Indian Penal Code states that if someone accepts a bribe or obtains property in exchange for concealing an offense, protecting someone from legal punishment, or not taking legal action against them, they can face different punishments based on the severity of the offense, ranging from up to seven years of imprisonment and fine for capital offenses to up to three years of imprisonment with or without fine for offenses punishable with life imprisonment or ten years, and one-fourth part of the longest term of imprisonment provided for less serious offenses or fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 216",
+        "title": "Harbouring an offender who has escaped from custody, or whose apprehension has been ordered, If the offence be capital",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 216\nAccording to section 216 of Indian penal code, Whenever any person convicted of or charged with an offence, being in lawful custody for that offence, escapes from such custody, or whenever a public servant, in the exercise of the lawful powers of such public servant, orders a certain person to be apprehended for an offence, whoever, knowing of such escape or order for apprehension, harbours or conceals that person with the intention of preventing him from being apprehended, shall be punished in the manner following, that is to say:\nif a capital offence — if the offence for which the person was in custody or is ordered to be apprehended is punishable with death, he shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine;\nif punishable with imprisonment for life, or with imprisonment — if the offence is punishable with imprisonment for life or imprisonment for ten years, he shall be punished with imprisonment of either description for a term which may extend to three years, with or without fine;\nand if the offence is punishable with imprisonment which may extend to one year and not to ten years, he shall be punished with imprisonment of the description provided for the offence for a term which may extend to one-fourth part of the longest term of the imprisonment provided for such offence or with fine, or with both.\n“Offence” in this section includes also any act or omission of which a person is alleged to have been guilty out of India, which, if he had been guilty of it in India, would have been punishable as an offence, and for which he is, under any law relating to extradition, or otherwise liable to be apprehended or detained in custody in India, and every such act or omission shall, for the purposes of this section, be deemed to be punishable as if the accused person had been guilty of it in India.\n\n\nIPC 216 in Simple Words\nIn simple words, Section 216 of the Indian Penal Code states that if someone helps a person, who is in custody for a serious offense or ordered to be apprehended, to escape or hides them with the intention of preventing their arrest, they can face different punishments based on the severity of the offense, ranging from up to seven years of imprisonment and fine for capital offenses to up to three years of imprisonment with or without fine for offenses punishable with life imprisonment or ten years, and one-fourth part of the longest term of imprisonment provided for less serious offenses or fine, or both. This section also includes acts or omissions committed outside India that would be punishable as offenses in India, and the punishment will be as if the accused person committed those acts or omissions in India.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 217",
+        "title": "Public servant disobeying a direction of law with intent to save person from punishment, or property from forfeiture",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 217\nAccording to section 217 of Indian penal code, Whoever, being a public servant, knowingly disobeys any direction of the law as to the way in which he is to conduct himself as such public servant, intending thereby to save, or knowing it to be likely that he will thereby save, any person from legal punishment, or subject him to a less punishment than that to which he is liable, or with intent to save, or knowing that he is likely thereby to save, any property from forfeiture or any charge to which it is liable by law, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 217 in Simple Words\nIn simple words, Section 217 of the Indian Penal Code states that if a public servant knowingly disobeys the law to save someone from legal punishment or subject them to a lesser punishment, or to save property from forfeiture, they can be punished with imprisonment up to two years, or fined, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 218",
+        "title": "Public servant framing an incorrect record or writing with intent to save person from punishment, or property from forfeiture",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 218\nAccording to section 218 of Indian penal code, Whoever, being a public servant, and being as such public servant, charged with the preparation of any record or other writing, frames that record or writing in a manner which he knows to be incorrect, with intent to cause, or knowing it to be likely that he will thereby cause, loss or injury to the public or to any person, or with intent thereby to save, or knowing it to be likely that he will thereby save, any person from legal punishment, or with intent to save, or knowing that he is likely thereby to save, any property from forfeiture or other charge to which it is liable by law, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.\n\n\nIPC 218 in Simple Words\nIn simple words, Section 218 of the Indian Penal Code states that if a public servant, responsible for preparing records or writings, deliberately frames them incorrectly to cause loss, injury, or save someone from legal punishment or property from forfeiture, they can be punished with imprisonment up to three years, or fined, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 223",
+        "title": "Escape from confinement negligently suffered by a public servant",
+        "punishment": "Simple Imprisonment for 2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 223\nAccording to section 223 of Indian penal code, Whoever, being a public servant legally bound as such public servant to keep in confinement any person charged with or convicted of any offence or lawfully committed to custody, negligently suffers such person to escape from confinement, shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 223 in Simple Words\nIn simple words, Section 223 of the Indian Penal Code states that if a public servant, who is responsible for keeping someone in custody, negligently allows that person to escape, they can be punished with up to two years of simple imprisonment, or fined, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 244",
+        "title": "Person employed in a Mint causing coin to be of a different weight or composition from that fixed by law",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 244\nAccording to section 244 of Indian penal code, Whoever, being employed in any mint lawfully established in India, does any act, or omits what he is legally bound to do, with the intention of causing any coin issued from that mint to be of a different weight or composition from the weight or composition fixed by law, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 244 in Simple Words\nIn simple words, Section 244 of the Indian Penal Code states that if an employee of a legally established mint in India intentionally alters the weight or composition of coins issued from that mint, they can be imprisoned for up to seven years and fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 245",
+        "title": "Unlawfully taking from a Mint any coining instrument",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 245\nAccording to section 245 of Indian penal code, Whoever, without lawful authority, takes out of any mint, lawfully established in India, any coining tool or instrument, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 245 in Simple Words\nIn simple words, Section 245 of the Indian Penal Code states that if someone unlawfully takes coining tools or instruments from a legally established mint in India, they can be imprisoned for up to seven years and fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 261",
+        "title": "Effacing any writing from a substance bearing a Government stamp, or removing from a document a stamp used for it, with intent to cause a loss to Government",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 261\nAccording to section 261 of Indian penal code, Whoever, fraudulently or with intent to cause loss to the Government, removes or effaces from any substance, bearing any stamp issued by Government for the purpose of revenue, any writing or document for which such stamp has been used, or removes from any writing or document a stamp which has been used for such writing or document, in order that such stamp may be used for a different writing or document, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.\n\n\nIPC 261 in Simple Words\nAccording to section 261 of the Indian Penal Code, if someone fraudulently removes or erases a revenue stamp from any substance or document, with the intention to cause loss to the government, they can be punished with imprisonment up to three years, or with a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 275",
+        "title": "Offering for sale or issuing from a dispensary any drug or medical preparation known to have been adulterated",
+        "punishment": "6 Months or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 275\nAccording to section 275 of Indian penal code, Whoever, knowing any drug or medical preparation to have been adulterated in such a manner as to lessen its efficacy, to change its operation, or to render it noxious, sells the same, or offers or exposes it for sale, or issues it from any dispensary for medicinal purposes as unadulterated, or causes it to be used for medicinal purposes by any person not knowing of the adulteration, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.\n\n\nIPC 275 in Simple Words\nAccording to section 275 of the Indian Penal Code, if anyone knowingly sells or offers adulterated drugs or medical preparations as unadulterated, they can be punished with imprisonment for up to six months, or a fine of up to one thousand rupees, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 276",
+        "title": "Knowingly selling or issuing from a dispensary any drug or medical preparation as a different drug or medical preparation",
+        "punishment": "6 Months or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 276\nAccording to section 276 of Indian penal code, Whoever knowingly sells, or offers or exposes for sale, or issues from a dispensary for medicinal purposes, any drug or medical preparation, as a different drug or medical preparation, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.\n\n\nIPC 276 in Simple Words\nAccording to section 276 of the Indian Penal Code, if anyone knowingly sells or offers a drug or medical preparation as a different one, they can be punished with imprisonment for up to six months, or a fine of up to one thousand rupees, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 289",
+        "title": "A person omitting to take order with any animal in his possession, so as to guard against danger to human life, or of grievous hurt, from such animal",
+        "punishment": "6 Months or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 289\nAccording to section 289 of Indian penal code, Whoever knowingly or negligently omits to take such order with any animal in his possession as is sufficient to guard against any probable danger to human life, or any probable danger of grievous hurt from such animal, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.\n\n\nIPC 289 in Simple Words\nSection 289 of the Indian Penal Code states that if someone fails to take proper precautions with an animal in their possession, leading to potential danger to human life or grievous harm, they can be punished with imprisonment of up to six months, a fine of up to one thousand rupees, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 332",
+        "title": "Voluntarily causing hurt to deter public servant from his duty",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 332\nAccording to section 332 of Indian penal code, Whoever voluntarily causes hurt to any person being a public servant in the discharge of his duty as such public servant, or with intent to prevent or deter that person or any other public servant from discharging his duty as such public servant, or in consequence of anything done or attempted to be done by that person in the lawful discharge of his duty as such public servant, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.\n\n\nIPC 332 in Simple Words\nSection 332 of the Indian Penal Code states that if someone voluntarily causes hurt to a public servant while they are performing their duty, or with the intent to prevent or deter them or any other public servant from performing their duty, or as a consequence of their lawful actions as a public servant, they can be punished with imprisonment for up to three years, or a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 333",
+        "title": "Voluntarily causing grievous hurt to deter public servant from his duty",
+        "punishment": "10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 333\nAccording to section 333 of Indian penal code, Whoever voluntarily causes grievous hurt to any person being a public servant in the discharge of his duty as such public servant, or with intent to prevent or deter that person or any other public servant from discharging his duty as such public servant, or in consequence of anything done or attempted to be done by that person in the lawful discharge of his duty as such public servant, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 333 in Simple Words\nSection 333 of the Indian Penal Code states that if someone intentionally causes severe injuries to a public servant while they are performing their duty, or with the intent to prevent them or any other public servant from performing their duty, or as a consequence of their lawful actions as a public servant, they can be punished with imprisonment for up to ten years and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 353",
+        "title": "Assault or use of criminal force to deter a public servant from discharge of his duty",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 353\nAccording to section 353 of Indian penal code, Whoever assaults or uses criminal force to any person being a public servant in the execution of his duty as such public servant, or with intent to prevent or deter that person from discharging his duty as such public servant, or in consequence of anything done or attempted to be done by such person to the lawful discharge of his duty as such public servant, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 353 in Simple Words\nSection 353 of the Indian Penal Code states that if someone assaults or uses criminal force against a public servant while they are performing their duty, or with the intent to prevent or deter them from doing so, or as a consequence of their lawful actions as a public servant, they can be punished with imprisonment for up to two years, or a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 366B",
+        "title": "Importation of girl from foreign country",
+        "punishment": "10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 366B\nAccording to section 366B of Indian penal code, Whoever imports into India from any country outside India or from the State of Jammu and Kashmir any girl under the age of twenty-one years with intent that she may be, or knowing it to be likely that she will be, forced or seduced to illicit intercourse with another person, shall be punishable with imprisonment which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 366B in Simple Words\nAccording to section 366B of the Indian Penal Code, anyone who brings a girl under 21 years of age into India or from the State of Jammu and Kashmir from any foreign country with the intent or knowledge that she may be forced into illicit intercourse with another person can be punished with up to ten years of imprisonment and a fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 369",
+        "title": "Kidnapping or abducting a child with intent to take property from the person of such child",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 369\nAccording to section 369 of Indian penal code, Whoever kidnaps or abducts any child under the age of ten years with the intention of taking dishonestly any movable property from the person of such child, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 369 in Simple Words\nIn the Indian Penal Code, anyone who kidnaps a child under ten years of age with the intention of dishonestly taking their property can be punished with imprisonment for up to seven years and fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 422",
+        "title": "Fraudulently preventing from being made available for his creditors a debt or demand due to the offender",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 422\nAccording to section 422 of Indian penal code, Whoever dishonestly or fraudulently prevents any debt or demand due to himself or to any other person from being made available according to law for payment of his debts or the debts of such other person, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 422 in Simple Words\nIf someone dishonestly prevents a debt or demand from being available for payment, either for themselves or someone else, they can be punished with imprisonment up to two years, or fined, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 491",
+        "title": "Being bound to attend on or supply the wants of a person who is helpless from youth, unsoundness of mind or disease, and voluntarily omitting to do so",
+        "punishment": "3 Months or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 491\nAccording to section 491 of Indian penal code, Whoever, being bound by a lawful contract to attend on or to supply the wants of any person who, by reason of youth, or of unsoundness of mind, or of a disease or bodily weakness, is helpless or incapable of providing for his own safety or of supplying his own wants, voluntarily omits so to do, shall be punished with imprisonment of either description for a term which may extend to three months, or with fine which may extend to two hundred rupees, or with both.\n\n\nIPC 491 in Simple Words\nIf someone is legally obligated to take care of or provide for a person who is helpless due to youth, unsoundness of mind, disease, or bodily weakness, but they willingly fail to do so, they can be punished with imprisonment for up to three months, a fine of up to two hundred rupees, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 495",
+        "title": "Same offence with concealment of the former marriage from the person with whom subsequent marriage is contracted",
+        "punishment": "10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 495\nAccording to section 495 of Indian penal code, Whoever commits the offence defined in the last preceding section having concealed from the person with whom the subsequent marriage is contracted, the fact of the former marriage, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 495 in Simple Words\nIf someone commits the offense of marrying again without disclosing their previous marriage to the new spouse, they can be punished with imprisonment for up to ten years and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 356",
+        "title": "Assault or criminal force in attempt to commit theft of property worn or carried by a person",
+        "punishment": "2 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 356\nAccording to section 356 of Indian penal code, Whoever assaults or uses criminal force to any person, in attempting to commit theft on any property which that person is then wearing or carrying shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.\n\n\nIPC 356 in Simple Words\nSection 356 of the Indian Penal Code states that if someone assaults or uses criminal force against another person while attempting to steal something that person is wearing or carrying, they can be punished with imprisonment for up to two years, or a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 379",
+        "title": "Theft",
+        "punishment": "3 Years or Fine or Both",
+        "bail": "N/A",
+        "description": "Description of IPC Section 379\nAccording to section 379 of Indian penal code, Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.\n\n\nIPC 379 in Simple Words\nIn the Indian Penal Code, anyone who commits theft can be punished with imprisonment for up to three years, a fine, or both.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 380",
+        "title": "Theft in a building, tent or vessel",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 380\nAccording to section 380 of Indian penal code, Whoever commits theft in any building, tent or vessel, which building, tent or vessel is used as a human dwelling, or used for the custody of property, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 380 in Simple Words\nIn the Indian Penal Code, if someone steals from a building, tent, or vessel used as a home or for keeping the property, they can be imprisoned for up to seven years and fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 381",
+        "title": "Theft by clerk or servant of property in possession of master or employer",
+        "punishment": "7 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 381\nAccording to section 381 of Indian penal code, Whoever, being a clerk or servant, or being employed in the capacity of a clerk or servant, commits theft in respect of any property in the possession of his master or employer, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.\n\n\nIPC 381 in Simple Words\nAccording to section 381 of the Indian Penal Code, if a clerk or servant steals any property that belongs to their employer, they can be punished with imprisonment for up to seven years and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 382",
+        "title": "Theft, after preparation having been made for causing death, or hurt, or restraint or fear of death, or of hurt or of restraint, in order to the committing of such theft, or to retiring after committing it, or to retaining property taken by it",
+        "punishment": "Rigorous Imprisonment for 10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 382\nAccording to section 382 of Indian penal code, Whoever commits theft, having made preparation for causing death, or hurt, or restraint, or fear of death, or of hurt, or of restraint, to any person, in order to the committing of such theft, or in order to the effecting of his escape after the committing of such theft or in order to the retaining of property taken by such theft, shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 382 in Simple Words\nAccording to section 382 of the Indian Penal Code, if a person commits theft and prepares to cause harm or fear to someone to facilitate the theft or escape afterward, they shall be punished with rigorous imprisonment for up to ten years, and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      },
+      {
+        "section": "Section 439",
+        "title": "Running vessel ashore with intent to commit theft, etc.",
+        "punishment": "10 Years + Fine",
+        "bail": "N/A",
+        "description": "Description of IPC Section 439\nAccording to section 439 of Indian penal code, Whoever intentionally runs any vessel aground or ashore, intending to commit theft of any property contained therein or to dishonestly misappropriate any such property, or with intent that such theft or misappropriation of property may be committed, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.\n\n\nIPC 439 in Simple Words\nIf someone deliberately grounds a vessel with the intention of stealing or dishonestly taking property from it, or with the intent to facilitate such theft or misappropriation, they shall be punished with imprisonment for up to ten years and may also be fined.",
+        "fir_type": "Cognizable",
+        "law_name": "Indian Penal Code (IPC)"
+      }
+    ],
+    "ml_prediction": {
+      "predicted_outcome": "Favorable",
+      "confidence": 0.96,
+      "probabilities": {
+        "Favorable": 0.96,
+        "Partial": 0.01,
+        "Unfavorable": 0.03
+      },
+      "success_rate": 65.61999999999999,
+      "cluster_id": 3,
+      "similar_cases": [
+        "Domestic violence cases",
+        "Family disputes"
+      ],
+      "prediction_details": {
+        "outcome_explanation": "आपके मामले में सफलता की अच्छी संभावना है / High probability of favorable outcome",
+        "confidence_level": "उच्च विश्वास / High Confidence",
+        "timeline_estimate": "1-3 साल / 1-3 years",
+        "cost_estimate": "₹50,000 - ₹5,00,000 (मामले की जटिलता के आधार पर)",
+        "success_factors": []
+      },
+      "risk_factors": [
+        "Criminal cases have lower success rates"
+      ],
+      "recommendations": [
+        "⚠️ मामला चुनौतीपूर्ण है - सावधानी से आगे बढ़ें / Challenging case - proceed carefully",
+        "🔍 कानूनी विकल्पों की गहरी समीक्षा करें / Deep review of legal options",
+        "💰 लागत-लाभ विश्लेषण करें / Cost-benefit analysis required"
+      ]
+    },
+    "ml_enabled": true
+  }
+}
