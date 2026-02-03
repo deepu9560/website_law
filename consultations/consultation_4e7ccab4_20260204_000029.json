@@ -1,0 +1,283 @@
+{
+  "id": "4e7ccab4",
+  "timestamp": "2026-02-04T00:00:29.700015",
+  "query": "kill",
+  "analysis": {
+    "summary": "kill",
+    "applicable_laws": [],
+    "rights": [
+      "Right to legal aid if unable to afford lawyer",
+      "Right to be heard and present evidence",
+      "Right to approach courts for justice (Article 32)"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 100",
+        "title": "or with the intention of causing such bodily injury as is likely to cause death, or with the",
+        "punishment": "See description for details",
+        "bail": "N/A",
+        "description": "or with the intention of causing such bodily injury as is likely to cause death, or with the\nknowledge that he is likely by such act to cause death, commits the offence of culpable\nhomicide.\nIllustrations.\n(a)A lays sticks and turf over a pit, with the intention of thereby causing death, or with\nthe knowledge that death is likely to be thereby caused. Z, believing the ground to be firm,\ntreads on it, falls in and is killed. A has committed the offence of culpable homicide.\n(b) A knows Z to be behind a bush. B does not know it. A, intending to cause, or\nknowing it to be likely to cause Z’s death, induces B to fire at the bush. B fires and kills Z.\nHere B may be guilty of no offence; but A has committed the offence of culpable homicide.\n(c)A, by shooting at a fowl with intent to kill and steal it, kills B, who is behind a bush;\nA not knowing that he was there. Here, although A was doing an unlawful act, he was not\nguilty of culpable homicide, as he did not intend to kill B, or to cause death by doing an act\nthat he knew was likely to cause death.\nExplanation",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "100",
+        "offense": "or with the intention of causing such bodily injury as is li"
+      },
+      {
+        "section": "Section 101",
+        "title": "(a) if the act by which the death is caused is done with the intention of causing",
+        "punishment": "See description for details",
+        "bail": "N/A",
+        "description": "(a) if the act by which the death is caused is done with the intention of causing\ndeath; or\n(b) if the act by which the death is caused is done with the intention of causing\nsuch bodily injury as the offender knows to be likely to cause the death of the person\nto whom the harm is caused; or\n(c) if the act by which the death is caused is done with the intention of causing\nbodily injury to any person and the bodily injury intended to be inflicted is sufficient\nin the ordinary course of nature to cause death; or\n(d) if the person committing the act by which the death is caused, knows that it\nis so imminently dangerous that it must, in all probability, cause death, or such bodily\ninjury as is likely to cause death, and commits such act without any excuse for incurring\nthe risk of causing death or such injury as aforesaid.\nIllustrations.\n(a) A shoots Z with the intention of killing him. Z dies in consequence. A commits\nmurder.\n(b) A, knowing that Z is labouring under such a disease that a blow is likely to cause\nhis death, strikes him with the intention of causing bodily injury. Z dies in consequence of\nthe blow. A is guilty of murder, although the blow might not have been sufficient in the\nordinary course of nature to cause the death of a person in a sound state of health. But if A,\nnot knowing that Z is labouring under any disease, gives him such a blow as would not in the\nordinary course of nature kill a person in a sound state of health, here A, although he may\nintend to cause bodily injury, is not guilty of murder, if he did not intend to cause death, or\nsuch bodily injury as in the ordinary course of nature would cause death.\n(c) A intentionally gives Z a sword-cut or club-wound sufficient to cause the death of\na man in the ordinary course of nature. Z dies in consequence. Here A is guilty of murder,\nalthough he may not have intended to cause Z’s death.\n(d) A without any excuse fires a loaded cannon into a crowd of persons and kills one\nof them.Ais guilty of murder, although he may not have had a premeditated design to kill any\nparticular individual.\nException",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "101",
+        "offense": "(a) if the act by which the death is caused is done with the"
+      },
+      {
+        "section": "Section 354",
+        "title": "which that person is not legally bound to do, or to omit to do anything which he is legally",
+        "punishment": "with imprisonment of either description for a term which may extend to one year, or with fine, or with both. Illustrations. (a) A sits dharna at Z’s door with the intention of causing it to be believed that, by so sitting, he renders Z an object of Divine displeasure. A has committed the offence defined in this section. (b) A threatens Z that, unless Z performs a certain act, A will kill one of A’s own children, under such circumstances that the killing would be believed to render Z an object of Divine displeasure. A has committed the offence defined in this section.",
+        "bail": "N/A",
+        "description": "which that person is not legally bound to do, or to omit to do anything which he is legally\nentitled to do, by inducing or attempting to induce that person to believe that he or any\nperson in whom he is interested will become or will be rendered by some act of the offender\nan object of Divine displeasure if he does not do the thing which it is the object of the\noffender to cause him to do, or if he does the thing which it is the object of the offender to\ncause him to omit, shall be punished with imprisonment of either description for a term which\nmay extend to one year, or with fine, or with both.\nIllustrations.\n(a) A sits dharna at Z’s door with the intention of causing it to be believed that, by so\nsitting, he renders Z an object of Divine displeasure. A has committed the offence defined in\nthis section.\n(b) A threatens Z that, unless Z performs a certain act, A will kill one of A’s own\nchildren, under such circumstances that the killing would be believed to render Z an object\nof Divine displeasure. A has committed the offence defined in this section.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "354",
+        "offense": "which that person is not legally bound to do, or to omit to "
+      },
+      {
+        "section": "Section 97",
+        "title": "of taking dishonestly any movable property from the person of such child, shall be punished",
+        "punishment": "with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.Death caused by act done with intent to cause miscarriage. Act done with intent to prevent child being born alive or to cause to die after birth. Causing death of quick unborn child by act amounting to culpable homicide. Exposure and abandonment of child under twelve years of age, by parent or person having care of it. Concealment of birth by secret disposal of dead body. Hiring, employing or engaging a child to commit an offence. Procuration of child. Kidnapping or abducting child under ten years of age with intent to steal from its person.Causing miscarriage without woman's consent.30THE GAZETTE OF INDIA EXTRAORDINARY[Part II—_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________",
+        "bail": "N/A",
+        "description": "of taking dishonestly any movable property from the person of such child, shall be punished\nwith imprisonment of either description for a term which may extend to seven years, and shall\nalso be liable to fine.Death caused\nby act done\nwith intent to\ncause\nmiscarriage.\nAct done with\nintent to\nprevent child\nbeing born\nalive or to\ncause to die\nafter birth.\nCausing death\nof quick\nunborn child\nby act\namounting to\nculpable\nhomicide.\nExposure and\nabandonment\nof child under\ntwelve years\nof age, by\nparent or\nperson having\ncare of it.\nConcealment\nof birth by\nsecret disposal\nof dead body.\nHiring,\nemploying or\nengaging a\nchild to\ncommit an\noffence.\nProcuration of\nchild.\nKidnapping or\nabducting child\nunder ten years\nof age with\nintent to steal\nfrom its\nperson.Causing\nmiscarriage\nwithout woman's\nconsent.30THE GAZETTE OF INDIA EXTRAORDINARY[Part II—_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "97",
+        "offense": "of taking dishonestly any movable property from the person o"
+      },
+      {
+        "section": "Section 105",
+        "title": "Culpable homicide",
+        "punishment": "5 years to life + fine",
+        "bail": "N/A",
+        "description": "Culpable homicide not amounting to murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "105",
+        "offense": "Culpable homicide"
+      },
+      {
+        "section": "Section 110",
+        "title": "Attempt culpable homicide",
+        "punishment": "Up to 7 years + fine",
+        "bail": "N/A",
+        "description": "Attempt to culpable homicide",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "110",
+        "offense": "Attempt culpable homicide"
+      },
+      {
+        "section": "Section 92",
+        "title": "he would be guilty of culpable homicide, and does by such act cause the death of a quick",
+        "punishment": "with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. Illustration. A, knowing that he is likely to cause the death of a pregnant woman, does an act which, if it caused the death of the woman, would amount to culpable homicide. The woman is injured, but does not die; but the death of an unborn quick child with which she is pregnant is thereby caused. A is guilty of the offence defined in this section. Of offences against child",
+        "bail": "N/A",
+        "description": "he would be guilty of culpable homicide, and does by such act cause the death of a quick\nunborn child, shall be punished with imprisonment of either description for a term which may\nextend to ten years, and shall also be liable to fine.\nIllustration.\nA, knowing that he is likely to cause the death of a pregnant woman, does an act\nwhich, if it caused the death of the woman, would amount to culpable homicide. The woman\nis injured, but does not die; but the death of an unborn quick child with which she is\npregnant is thereby caused. A is guilty of the offence defined in this section.\nOf offences against child",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "92",
+        "offense": "he would be guilty of culpable homicide, and does by such ac"
+      },
+      {
+        "section": "Section 93",
+        "title": "having the care of such child, shall expose or leave such child in any place with the intention",
+        "punishment": "with imprisonment of either description for a term which may extend to seven years, or with fine, or with both. Explanation.—This section is not intended to prevent the trial of the offender for murder or culpable homicide, as the case may be, if the child die in consequence of the exposure.",
+        "bail": "N/A",
+        "description": "having the care of such child, shall expose or leave such child in any place with the intention\nof wholly abandoning such child, shall be punished with imprisonment of either description\nfor a term which may extend to seven years, or with fine, or with both.\nExplanation.—This section is not intended to prevent the trial of the offender for\nmurder or culpable homicide, as the case may be, if the child die in consequence of the\nexposure.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "93",
+        "offense": "having the care of such child, shall expose or leave such ch"
+      },
+      {
+        "section": "Section 102",
+        "title": "death, commits culpable homicide by causing the death of any person, whose death he",
+        "punishment": "See description for details",
+        "bail": "N/A",
+        "description": "death, commits culpable homicide by causing the death of any person, whose death he\nneither intends nor knows himself to be likely to cause, the culpable homicide committed by\nthe offender is of the description of which it would have been if he had caused the death of\nthe person whose death he intended or knew himself to be likely to cause.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "102",
+        "offense": "death, commits culpable homicide by causing the death of any"
+      },
+      {
+        "section": "Section 176",
+        "title": "Inquiry by Magistrate into cause of death",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Inquiry by Magistrate into cause of death.\nCHAPTER XIII\nJURISDICTION OF THE CRIMINAL  COURTS IN INQUIRIES AND TRIALS",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "176",
+        "offense": "Inquiry by Magistrate into cause of death"
+      },
+      {
+        "section": "Section 256",
+        "title": "Non-appearance or death of complainant",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Non-appearance or death of complainant.",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "256",
+        "offense": "Non-appearance or death of complainant"
+      },
+      {
+        "section": "Section 365",
+        "title": "Court  of Session to send copy of finding and sentence to District Magistrate",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Court  of Session to send copy of finding and sentence to District Magistrate.\nCHAPTER XXVIII\nSUBMISSION OF DEATH SENTENCES FOR CONFIRMATION",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "365",
+        "offense": "Court  of Session to send copy of finding and sentence to Di"
+      },
+      {
+        "section": "Section 366",
+        "title": "Sentence of death to be submitted by Court of Session for confirmation",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Sentence of death to be submitted by Court of Session for confirmation.",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "366",
+        "offense": "Sentence of death to be submitted by Court of Session for co"
+      },
+      {
+        "section": "Section 412",
+        "title": "Reasons to be recorded",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Reasons to be recorded.\nCHAPTER XXXII\nEXECUTION, SUSPENSION, REMISSION AND COMMUTATION OF SENTENCES\nA.–Death Sentences",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "412",
+        "offense": "Reasons to be recorded"
+      },
+      {
+        "section": "Section 414",
+        "title": "Execution of sentence of death passed by High Court",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Execution of sentence of death passed by High Court.",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "414",
+        "offense": "Execution of sentence of death passed by High Court"
+      },
+      {
+        "section": "Section 415",
+        "title": "Postponeme nt of execution of sentence of death in case of appeal to Supreme Court",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Postponeme nt of execution of sentence of death in case of appeal to Supreme Court.",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "415",
+        "offense": "Postponeme nt of execution of sentence of death in case of a"
+      },
+      {
+        "section": "Section 434",
+        "title": "Concurrent power of Central Government in case of death sentences",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Concurrent power of Central Government in case of death sentences.",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "434",
+        "offense": "Concurrent power of Central Government in case of death sent"
+      },
+      {
+        "section": "Section 447",
+        "title": "Procedure in case of insolvency of death of surety or when a bond is forfeited",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Procedure in case of insolvency of death of surety or when a bond is forfeited.",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "447",
+        "offense": "Procedure in case of insolvency of death of surety or when a"
+      },
+      {
+        "section": "Section 484",
+        "title": "Repeal and savings",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Repeal and savings.\nTHE FIRST SCHEDULE. –CLASSIFICATION OF OFFENCES.\nTHE SECOND SCHEDULE. –FORMS.\nFORM NO. 1. —Summons to an accused person .\nFORM NO. 2 .—Warrant of arrest .\nFORM NO. 3 .—Bond and bail -bond after arrest under a warrant .\nFORM NO. 4 .—Proclamation requiring the appearance of a person accused .\nFORM NO. 5 .—Proclamation requiring the attendance of a witness .\nFORM NO. 6 .—Order of attachment to compel the attendance of a witness .\nFORM NO. 7 .—Order of attachment to compel the appearance of a person accused .\nFORM NO. 8 .—Order authorising an attachment by the District Magistrate or Collector .\nFORM NO. 9 .—Warrant in the first instance to bring up a witness .\nFORM NO. 10 .—Warr ant to search after information of a particular offence .\nFORM NO. 11 .—Warrant to search suspected place of deposit.\n19\nFORM NO. 12 .—Bond to keep the peace.\nFORM NO. 13 .—Bond for good behaviour.\nFORM NO. 14 .—Summons on information of a probable breach of the p eace.\nFORM NO. 15 .—Warrant of commitment on failure to find security to keep the peace.\nFORM NO. 16 .—Warrant of commitment on failure to find security  for good behaviour.\nFORM NO. 17 .—Warrant to discharge a person imprisoned on failure to give security.\nFORM NO. 18 .—Warrant of imprisonment on failure to pay maintenance.\nFORM NO. 19 .—Warrant to enforce the payment of maintenance by attachment and sale.\nFORM NO. 20 .—Order for the removal of nuisances.\nFORM NO. 21 .—Magistrate’s notice and peremptory order.\nFOR M NO. 22 .—Injunction to provide against imminent danger pending inquiry.\nFORM NO. 23 .—Magistrate’s order prohibiting the repetition, etc., of a nuisance.\nFORM NO. 24 .—Magistrate’s order to prevent obstruction, riot, etc.\nFORM NO. 25 .—Magistrate’s order dec laring party entitled to retain possession of land,\netc., in dispute.\nFORM NO. 26 .—Warrant of attachment in the case of a dispute as to the possession of\nland, etc.\nFORM NO. 27 .—Magistrate’s order prohibiting the doing of anything on land or water.\nFORM NO . 28.—Bond and bail -bond on a preliminary inquiry before a Police Officer.\nFORM NO. 29 .—Bond to prosecute or give evidence.\nFORM NO. 30 .—Special summons to a person accused of a petty offence.\nFORM NO. 31 .—Notice of commitment by Magistrate to Public Prosecutor.\nFORM NO. 32 .—Charges.\nI. Charges with one -head.\nII. Charges with two or more heads.\nIII. Charges for theft after previous conviction.\nFORM NO. 33 .—Summons to witness.\nFORM NO. 34 .—Warrant of commitment on a sentence of imprisonment or fine if passed\nby a Court.\nFORM NO. 35 .—Warrant of imprisonment on failure to pay compensation.\nFORM NO. 36 .—Order requiring production in Court of person in prison for answering to\ncharge of offence.\nFORM NO.  37.—Order requiring production in Court of person in prison for giving\nevidence.\nFORM NO. 38 .—Warrant of commitment in certain cases of co ntempt when a fine is\nimposed.\nFORM NO. 39 .—Magistrate’s or Judge’s warrant of commitment of witness refusing to\nanswer or to produce document.\nFORM NO. 40 .—Warrant of commitment  under sentence of death.\nFORM NO. 41 .—Warrant after a commutation of a sentence.\nFORM NO. 42 .—Warrant of execution of a sentence of death.\n20\nFORM NO. 43 .—Warrant to levy a fine by attachment and Sale.\nFORM NO. 44 .—Warrant for recovery of fine.\nFORM NO. 44A .—Bond for appearance of offender released pending realis ation of fine.\nFORM NO. 45 .—Bond and bail -bond for attendance before officer in charge of police\nstation or Court.\nFORM NO. 46 .—Warrant to discharge a person imprisoned on failure to give security.\nFORM NO. 47 .—Warrant of attachment to enforce a bond.\nFORM NO. 48 .—Notice to surety on breach of a bond.\nFORM NO. 49 .—Notice to surety of forfeiture of bond for good behavio ur.\nFORM NO. 50 .—Warrant of attachment against a surety.\nFORM NO. 51 .—Warrant of comm itment of the surety of an accused person admitted to\nbail.\nFORM NO. 52 .—Notice to the principal of forfeiture of bond to keep the peace.\nFORM NO. 53 .—Warrant to attach the property of the principal on breach of a bond to\nkeep the peace.\nFORM NO. 54 .—Warra nt of imprisonment on breach of a bond to keep the peace .\nFORM NO. 55 .—Warrant of attachment and sale on forfeiture of bond for good behaviour.\nFORM NO. 56 .—Warrant of imprisonment on forfeiture of bond for good behavio ur.\nAPPENDIX I. —[Extracts from the Co de of  Criminal Procedure (Amendment) Act, 2005  (25 of",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "484",
+        "offense": "Repeal and savings"
+      },
+      {
+        "section": "Section 111(1)",
+        "title": "Terrorism (death)",
+        "punishment": "Death or life + fine ?5 lakh",
+        "bail": "N/A",
+        "description": "Terrorist act causing death",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "111(1)",
+        "offense": "Terrorism (death)"
+      }
+    ],
+    "ml_prediction": null,
+    "ml_enabled": false,
+    "chatgpt_enabled": false
+  }
+}

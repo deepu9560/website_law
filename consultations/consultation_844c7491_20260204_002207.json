@@ -1,0 +1,197 @@
+{
+  "id": "844c7491",
+  "timestamp": "2026-02-04T00:22:07.253476",
+  "query": "murder",
+  "analysis": {
+    "summary": "murder",
+    "applicable_laws": [
+      {
+        "category": "criminal_law",
+        "name": "Indian Penal Code (IPC) 1860",
+        "sections": [
+          "Section 302 - Murder / हत्या (सजा: मृत्युदंड या आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 376 - Rape / बलात्कार (सजा: 7 साल से आजीवन कारावास) | जमानत: कठिन",
+          "Section 420 - Cheating / धोखाधड़ी (सजा: 7 साल तक कारावास + जुर्माना) | जमानत: मिल सकती है",
+          "Section 379 - Theft / चोरी (सजा: 3 साल तक कारावास + जुर्माना) | जमानत: आसानी से मिलती है",
+          "Section 380 - Theft in dwelling house / घर में चोरी (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 323 - Voluntarily causing hurt / जानबूझकर चोट (सजा: 1 साल तक + जुर्माना) | जमानत: तुरंत मिलती है",
+          "Section 325 - Grievous hurt / गंभीर चोट (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 506 - Criminal intimidation / आपराधिक धमकी (सजा: 2 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 354 - Assault on woman / महिला पर हमला (सजा: 2 साल तक कारावास) | जमानत: कठिन",
+          "Section 354A - Sexual harassment / यौन उत्पीड़न (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 498A - Cruelty by husband / पति द्वारा क्रूरता (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 406 - Criminal breach of trust / विश्वासघात (सजा: 3 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 417 - Cheating / छल-कपट (सजा: 1 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 504 - Intentional insult / जानबूझकर अपमान (सजा: 2 साल तक कारावास) | जमानत: तुरंत मिलती है",
+          "Section 509 - Word or gesture to insult woman / महिला का अपमान (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 363 - Kidnapping / अपहरण (सजा: 7 साल तक कारावास) | जमानत: कठिन",
+          "Section 366 - Kidnapping woman / महिला अपहरण (सजा: 10 साल तक कारावास) | जमानत: नहीं मिलती",
+          "Section 304B - Dowry death / दहेज हत्या (सजा: 7 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 307 - Attempt to murder / हत्या का प्रयास (सजा: 10 साल तक कारावास) | जमानत: कठिन",
+          "Section 395 - Dacoity / डकैती (सजा: 10 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 392 - Robbery / लूट (सजा: 10 साल तक कारावास) | जमानत: कठिन"
+        ],
+        "description": "Main criminal law of India / भारत का मुख्य आपराधिक कानून"
+      }
+    ],
+    "rights": [
+      "Right to legal representation",
+      "Right to be heard and present evidence",
+      "Right to approach courts for justice (Article 32)",
+      "Right to legal aid if unable to afford lawyer",
+      "Right to fair trial and due process",
+      "Right to file FIR"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Criminal",
+    "legal_concepts": [
+      "criminal"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 103(1)",
+        "title": "Murder",
+        "punishment": "Death or life imprisonment + fine",
+        "bail": "N/A",
+        "description": "Murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "103(1)",
+        "offense": "Murder"
+      },
+      {
+        "section": "Section 103(2)",
+        "title": "Murder by life-convict",
+        "punishment": "Death or life imprisonment",
+        "bail": "N/A",
+        "description": "Murder by life-convict",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "103(2)",
+        "offense": "Murder by life-convict"
+      },
+      {
+        "section": "Section 109(1)",
+        "title": "Attempt to murder",
+        "punishment": "Up to 10 years + fine",
+        "bail": "N/A",
+        "description": "Attempt to murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "109(1)",
+        "offense": "Attempt to murder"
+      },
+      {
+        "section": "Section 109(2)",
+        "title": "Attempt to murder (hurt)",
+        "punishment": "Life imprisonment + fine",
+        "bail": "N/A",
+        "description": "Attempt to murder causing hurt",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "109(2)",
+        "offense": "Attempt to murder (hurt)"
+      },
+      {
+        "section": "Section 308(5)",
+        "title": "Dacoity with murder",
+        "punishment": "Death or life + fine",
+        "bail": "N/A",
+        "description": "Dacoity with murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "308(5)",
+        "offense": "Dacoity with murder"
+      },
+      {
+        "section": "Section 137",
+        "title": "Kidnapping for murder",
+        "punishment": "Life or ?7 years + fine",
+        "bail": "N/A",
+        "description": "Kidnapping for murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "137",
+        "offense": "Kidnapping for murder"
+      },
+      {
+        "section": "Section 105",
+        "title": "Culpable homicide",
+        "punishment": "5 years to life + fine",
+        "bail": "N/A",
+        "description": "Culpable homicide not amounting to murder",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "105",
+        "offense": "Culpable homicide"
+      },
+      {
+        "section": "Section 5",
+        "title": "(a) any citizen of India in any place without and beyond India;",
+        "punishment": "See description for details",
+        "bail": "N/A",
+        "description": "(a) any citizen of India in any place without and beyond India;\n(b) any person on any ship or aircraft registered in India wherever it may be;\n(c) any person in any place without and beyond India committing offence targeting\na computer resource located in India.\nExplanation.—In this section, the word “offence” includes every act committed outside\nIndia which, if committed in India, would be punishable under this Sanhita.\nIllustration.\nA, who is a citizen of India, commits a murder in any place without and beyond India.\nHe can be tried and convicted of murder in any place in India in which he may be found.\n(",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "5",
+        "offense": "(a) any citizen of India in any place without and beyond Ind"
+      },
+      {
+        "section": "Section 44",
+        "title": "causes the apprehension of death, the defender be so situated that he cannot effectuallyWhen such",
+        "punishment": "See description for details",
+        "bail": "N/A",
+        "description": "causes the apprehension of death, the defender be so situated that he cannot effectuallyWhen such\nright extends\nto causing any\nharm other\nthan death.\nCommencement\nand\ncontinuance of\nright of private\ndefence of\nbody.\nWhen right of\nprivate\ndefence of\nproperty\nextends to\ncausing death.\nWhen such\nright extends\nto causing any\nharm other\nthan death.\nCommencement\nand\ncontinuance\nof right of\nprivate\ndefence of\nproperty.\nRight of private\ndefence against\ndeadly assault\nwhen there is\nrisk of harm to\ninnocent person.16THE GAZETTE OF INDIA EXTRAORDINARY[Part II—_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________\nexercise that right without risk of harm to an innocent person, his right of private defence\nextends to the running of that risk.\nIllustration.\nA is attacked by a mob who attempt to murder him. He cannot effectually exercise his\nright of private defence without firing on the mob, and he cannot fire without risk of harming\nyoung children who are mingled with the mob. Acommits no offence if by so firing he harms\nany of the children.\nCHAPTERIV\nOF ABETMENT ,CRIMINAL CONSPIRACY AND A TTEMPT\nof abetment",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "44",
+        "offense": "causes the apprehension of death, the defender be so situate"
+      },
+      {
+        "section": "Section 47",
+        "title": "the commission of any act without and beyond India which would constitute an offence if",
+        "punishment": "See description for details",
+        "bail": "N/A",
+        "description": "the commission of any act without and beyond India which would constitute an offence if\ncommitted in India.\nIllustration.\nA, in India, instigates B, a foreigner in country X, to commit a murder in that country,\nA is guilty of abetting murder.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "47",
+        "offense": "the commission of any act without and beyond India which wou"
+      }
+    ],
+    "ml_prediction": null,
+    "ml_enabled": false,
+    "chatgpt_enabled": true
+  }
+}

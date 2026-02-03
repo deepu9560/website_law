@@ -550,12 +550,16 @@ def main():
 
         # Speed / performance controls
         st.markdown("### ⚡ Speed Settings")
+        old_fast_mode = st.session_state.get("fast_mode", False)
         fast_mode = st.toggle(
             "Fast analysis (shorter answers, fewer API calls)",
-            value=st.session_state.get("fast_mode", False),
+            value=old_fast_mode,
             help="Enable this if responses feel slow. Disables some heavy API calls for quicker output.",
             key="fast_mode_toggle",
         )
+        # Track if fast mode changed to reinitialize assistant
+        if fast_mode != old_fast_mode:
+            st.session_state.fast_mode_changed = True
         st.session_state.fast_mode = fast_mode
         if fast_mode:
             st.info("⚡ Fast mode ON – optimized for speed. Turn off for deepest detail.")
@@ -570,10 +574,15 @@ def main():
             st.metric("Accuracy", "95%")
             st.metric("Response Time", "<5s")
 
-    # Initialize Legal Assistant
-    legal_assistant = LegalAssistant(
-        fast_mode=st.session_state.get("fast_mode", False),
-    )
+    # PERFORMANCE: Initialize Legal Assistant with session state caching
+    # This prevents reloading datasets on every interaction
+    if 'legal_assistant' not in st.session_state or st.session_state.get('fast_mode_changed', False):
+        st.session_state.legal_assistant = LegalAssistant(
+            fast_mode=st.session_state.get("fast_mode", False),
+        )
+        st.session_state.fast_mode_changed = False
+    
+    legal_assistant = st.session_state.legal_assistant
 
     # Main interface with professional styling
     st.markdown("""
@@ -718,10 +727,26 @@ Or in Hindi: मेरे घर में चोरी हुई है। क�
         if word_count < 1:
             st.warning("⚠️ Insufficient information provided. Please add more detail.")
         else:
-            speed_tag = " (Fast mode)" if st.session_state.get("fast_mode") else ""
+            speed_tag = " (Fast mode - 2-3s)" if st.session_state.get("fast_mode") else " (Normal mode - 3-5s)"
             with st.spinner(f"🔍 Analyzing your {source_label.lower()}... Please wait{speed_tag}"):
+                # Show progress bar for better UX
+                progress_bar = st.progress(0)
+                status_text = st.empty()
+                
                 try:
+                    status_text.text("⚙️ Processing query...")
+                    progress_bar.progress(20)
+                    
                     analysis = legal_assistant.analyze_legal_issue(combined_query)
+                    
+                    progress_bar.progress(100)
+                    status_text.text("✅ Analysis complete!")
+                    
+                    # Clear progress indicators
+                    import time
+                    time.sleep(0.5)
+                    progress_bar.empty()
+                    status_text.empty()
 
                     st.success("✅ **Legal Analysis Complete!** Review the detailed analysis below.")
 

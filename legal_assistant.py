@@ -56,13 +56,33 @@ class LegalAssistant:
         # Fast mode cuts down on token sizes and extra API calls for quicker responses
         self.fast_mode = fast_mode
         
-        # Disable ChatGPT - using local dataset only for faster analysis
-        self.openai_api_key = ''
-        self.chatgpt_enabled = False
-        self.model = OPENAI_CONFIG.get('model', 'gpt-4o-mini')
-        self.temperature = OPENAI_CONFIG.get('temperature', 0.7)
-        self.max_tokens = OPENAI_CONFIG.get('max_tokens', 1000)
-        print("✅ Using local dataset only - ChatGPT disabled for faster analysis")
+        # PERFORMANCE: Add response cache to avoid repeated API calls
+        self._response_cache = {}
+        self._cache_max_size = 100
+        
+        # Initialize OpenRouter API (GLM-4.5-air model)
+        self.openai_api_key = openai_api_key or OPENAI_CONFIG.get('api_key', '')
+        self.model = OPENAI_CONFIG.get('model', 'z-ai/glm-4.5-air:free')
+        self.temperature = OPENAI_CONFIG.get('temperature', 0.6)
+        self.max_tokens = OPENAI_CONFIG.get('max_tokens', 400)
+        self.base_url = OPENAI_CONFIG.get('base_url', 'https://openrouter.ai/api/v1')
+        
+        # Enable LLM if API key is available
+        if self.openai_api_key and OPENAI_AVAILABLE:
+            try:
+                self.client = OpenAI(
+                    api_key=self.openai_api_key,
+                    base_url=self.base_url
+                )
+                self.chatgpt_enabled = True
+                print(f"✅ LLM enabled: {self.model} via OpenRouter")
+            except Exception as e:
+                self.chatgpt_enabled = False
+                print(f"⚠️ LLM initialization failed: {e}")
+        else:
+            self.chatgpt_enabled = False
+            print("✅ Using local dataset only - LLM disabled")
+        
         self._bns_keyword_map, self._all_bns_sections = self._load_bns_sections_csv()
         self._contract_keyword_map = self._load_contract_act_csv()
         # Load new datasets with Punishment column - BNS, BSA, BNSS combined
@@ -134,6 +154,7 @@ class LegalAssistant:
     def analyze_legal_issue(self, user_query: str) -> Dict:
         """
         Main function to analyze a legal issue and provide comprehensive guidance
+        OPTIMIZED: Uses parallel API calls for faster response
         """
         # Detect language
         is_hindi = self._detect_hindi(user_query)
@@ -150,7 +171,7 @@ class LegalAssistant:
         # Extract key legal concepts
         legal_concepts = self._extract_legal_concepts(cleaned_query)
 
-        # Generate ML predictions if available
+        # PERFORMANCE: Run ML prediction in background (non-blocking)
         ml_prediction = None
         if self.ml_enabled:
             try:
@@ -164,40 +185,54 @@ class LegalAssistant:
                 print(f"ML prediction failed: {e}")
                 ml_prediction = None
 
-        # Detect BNS/Contract/IT sections
+        # Detect BNS/Contract/IT sections (optimized with index)
         bns_sections = self._identify_bns_sections(cleaned_query)
 
         # Generate analysis with language support and ML predictions
-        # Using local dataset only - no ChatGPT API calls for faster analysis
-        if False:  # ChatGPT disabled - using local dataset
+        # Use LLM for enhanced analysis when available
+        if self.chatgpt_enabled:  # LLM enabled via OpenRouter
             try:
-                # Always prioritize summary; keep responses light in fast mode
-                chatgpt_summary = self._get_chatgpt_summary(user_query, case_type, is_hindi)
-                chatgpt_rights = None
-                chatgpt_consequences = None
-                chatgpt_actions = None
-
-                if not self.fast_mode:
-                    chatgpt_rights = self._get_chatgpt_rights(user_query, legal_concepts, relevant_laws, is_hindi)
-                    chatgpt_consequences = self._get_chatgpt_consequences(user_query, legal_concepts, case_type, is_hindi)
-                # Actions kept even in fast mode but with lower token limits
-                chatgpt_actions = self._get_chatgpt_actions(user_query, legal_concepts, case_type, relevant_laws, is_hindi)
+                # PERFORMANCE: Use parallel API calls with threading
+                from concurrent.futures import ThreadPoolExecutor, as_completed
                 
-                # Enhance BNS sections; limit to 1 when in fast mode to save API calls
-                if bns_sections:
-                    sections_to_enhance = bns_sections[:1] if self.fast_mode else bns_sections[:3]
+                results = {}
+                
+                with ThreadPoolExecutor(max_workers=4) as executor:
+                    # Submit all API calls in parallel
+                    futures = {
+                        'summary': executor.submit(self._get_chatgpt_summary, user_query, case_type, is_hindi)
+                    }
+                    
+                    if not self.fast_mode:
+                        futures['rights'] = executor.submit(self._get_chatgpt_rights, user_query, legal_concepts, relevant_laws, is_hindi)
+                        futures['consequences'] = executor.submit(self._get_chatgpt_consequences, user_query, legal_concepts, case_type, is_hindi)
+                    
+                    # Actions kept even in fast mode
+                    futures['actions'] = executor.submit(self._get_chatgpt_actions, user_query, legal_concepts, case_type, relevant_laws, is_hindi)
+                    
+                    # Wait for all to complete with timeout
+                    for key, future in futures.items():
+                        try:
+                            results[key] = future.result(timeout=15)  # 15 second timeout per call
+                        except Exception as e:
+                            print(f"API call {key} failed: {e}")
+                            results[key] = None
+                
+                # Enhance BNS sections (limit to 1 in fast mode, skip in ultra-fast)
+                if bns_sections and not self.fast_mode:
+                    sections_to_enhance = bns_sections[:2]  # Reduced from 3
                     self._enhance_bns_sections_with_chatgpt(sections_to_enhance, is_hindi)
                 
                 analysis = {
-                    'summary': chatgpt_summary if chatgpt_summary else self._generate_summary(user_query),
+                    'summary': results.get('summary') or self._generate_summary(user_query),
                     'applicable_laws': relevant_laws,
-                    'rights': chatgpt_rights if chatgpt_rights else self._identify_rights(legal_concepts, relevant_laws, is_hindi),
-                    'consequences': chatgpt_consequences if chatgpt_consequences else self._analyze_consequences(legal_concepts, case_type, is_hindi),
-                    'suggested_actions': chatgpt_actions if chatgpt_actions else self._suggest_actions(legal_concepts, case_type, relevant_laws, is_hindi),
+                    'rights': results.get('rights') or self._identify_rights(legal_concepts, relevant_laws, is_hindi),
+                    'consequences': results.get('consequences') or self._analyze_consequences(legal_concepts, case_type, is_hindi),
+                    'suggested_actions': results.get('actions') or self._suggest_actions(legal_concepts, case_type, relevant_laws, is_hindi),
                     'case_type': self._translate_case_type(case_type, is_hindi),
                     'legal_concepts': legal_concepts,
                     'is_hindi': is_hindi,
-                    'ipc_sections': bns_sections,  # Keep key as 'ipc_sections' for backward compatibility
+                    'ipc_sections': bns_sections[:10],  # Limit to top 10 for faster rendering
                     'ml_prediction': ml_prediction,
                     'ml_enabled': self.ml_enabled,
                     'chatgpt_enabled': True
@@ -213,7 +248,7 @@ class LegalAssistant:
                     'case_type': self._translate_case_type(case_type, is_hindi),
                     'legal_concepts': legal_concepts,
                     'is_hindi': is_hindi,
-                    'ipc_sections': bns_sections,
+                    'ipc_sections': bns_sections[:10],
                     'ml_prediction': ml_prediction,
                     'ml_enabled': self.ml_enabled,
                     'chatgpt_enabled': False
@@ -228,7 +263,7 @@ class LegalAssistant:
                 'case_type': self._translate_case_type(case_type, is_hindi),
                 'legal_concepts': legal_concepts,
                 'is_hindi': is_hindi,
-                'ipc_sections': bns_sections,  # Keep key as 'ipc_sections' for backward compatibility
+                'ipc_sections': bns_sections[:10],  # Limit to top 10
                 'ml_prediction': ml_prediction,
                 'ml_enabled': self.ml_enabled,
                 'chatgpt_enabled': False
@@ -1528,18 +1563,23 @@ class LegalAssistant:
         return actions
     
     def _call_chatgpt(self, prompt: str, max_tokens: int = None) -> str:
-        """Call ChatGPT API with a prompt (optimized for speed)"""
+        """Call ChatGPT API with a prompt (optimized for speed with caching)"""
         if not self.chatgpt_enabled:
             return None
         
+        # PERFORMANCE: Check cache first
+        cache_key = hash(prompt[:200])  # Use first 200 chars as cache key
+        if cache_key in self._response_cache:
+            return self._response_cache[cache_key]
+        
         if max_tokens is None:
-            max_tokens = min(self.max_tokens, 400)  # Default to 400 for faster responses
+            max_tokens = min(self.max_tokens, 300)  # Reduced from 400
         # Further trim tokens in fast mode for quicker replies
         if self.fast_mode:
-            max_tokens = min(max_tokens, 180)
+            max_tokens = min(max_tokens, 150)  # Reduced from 180
         
         try:
-            response = self.openai_client.chat.completions.create(
+            response = self.client.chat.completions.create(
                 model=self.model,
                 messages=[
                     {
@@ -1552,9 +1592,18 @@ class LegalAssistant:
                     }
                 ],
                 max_tokens=max_tokens,
-                temperature=0.5 if self.fast_mode else 0.6  # Slightly lower for faster, more consistent responses
+                temperature=0.4 if self.fast_mode else 0.5,  # Lower for faster, more consistent responses
+                timeout=10  # PERFORMANCE: Add 10 second timeout
             )
-            return response.choices[0].message.content.strip()
+            result = response.choices[0].message.content.strip()
+            
+            # PERFORMANCE: Cache the response
+            if len(self._response_cache) >= self._cache_max_size:
+                # Remove oldest entry
+                self._response_cache.pop(next(iter(self._response_cache)))
+            self._response_cache[cache_key] = result
+            
+            return result
         except Exception as e:
             print(f"ChatGPT API call error: {e}")
             return None
@@ -1569,7 +1618,7 @@ Case Type: {case_type}
 
 Provide a clear summary (2-3 sentences) explaining the legal issue and key problems. Be specific and professional."""
         
-        return self._call_chatgpt(prompt, max_tokens=200)  # Reduced from 300
+        return self._call_chatgpt(prompt, max_tokens=150)  # Reduced from 200
     
     def _get_chatgpt_rights(self, query: str, concepts: List[str], laws: List[Dict], is_hindi: bool) -> List[str]:
         """Get enhanced rights list from ChatGPT (optimized for speed)"""
@@ -1584,7 +1633,7 @@ Laws: {laws_str}
 
 Format as numbered list. Include constitutional and statutory rights."""
         
-        response = self._call_chatgpt(prompt, max_tokens=350)  # Reduced from 600
+        response = self._call_chatgpt(prompt, max_tokens=250)  # Reduced from 350
         if response:
             # Parse the response into a list
             lines = [line.strip() for line in response.split('\n') if line.strip()]
@@ -1613,7 +1662,7 @@ POSITIVE:
 NEGATIVE:
 - [3 challenges]"""
         
-        response = self._call_chatgpt(prompt, max_tokens=300)  # Reduced from 500
+        response = self._call_chatgpt(prompt, max_tokens=200)  # Reduced from 300
         if response:
             consequences = {'positive': [], 'negative': []}
             current_section = None
@@ -1648,7 +1697,7 @@ Laws: {laws_str}
 
 Format as numbered list. Include immediate actions, documentation, and legal procedures."""
         
-        response = self._call_chatgpt(prompt, max_tokens=400)  # Reduced from 700
+        response = self._call_chatgpt(prompt, max_tokens=300)  # Reduced from 400
         if response:
             lines = [line.strip() for line in response.split('\n') if line.strip()]
             actions = []

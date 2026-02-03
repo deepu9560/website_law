@@ -177,10 +177,11 @@ APP_CONFIG = {
     '''
 }
 
-# OpenAI API Configuration (Disabled - using local dataset)
+# OpenRouter API Configuration (GLM-4.5-air model)
 OPENAI_CONFIG = {
-    'api_key': '',  # API key removed - using local dataset only
-    'model': 'gpt-4o-mini',
+    'api_key': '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',
+    'model': 'z-ai/glm-4.5-air:free',
+    'base_url': 'https://openrouter.ai/api/v1',
     'temperature': 0.6,
     'max_tokens': 400
 }

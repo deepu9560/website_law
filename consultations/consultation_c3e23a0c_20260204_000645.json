@@ -1,0 +1,67 @@
+{
+  "id": "c3e23a0c",
+  "timestamp": "2026-02-04T00:06:45.395722",
+  "query": "abuse",
+  "analysis": {
+    "summary": "abuse",
+    "applicable_laws": [],
+    "rights": [
+      "Right to legal aid if unable to afford lawyer",
+      "Right to be heard and present evidence",
+      "Right to approach courts for justice (Article 32)"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Civil/Criminal (Mixed)",
+    "legal_concepts": [],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 87",
+        "title": "knowing it to be likely that she will be compelled, to marry any person against her will, or in",
+        "punishment": "with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine; and whoever, by means of criminal intimidation as defined in this Sanhita or of abuse of authority or any other method of compulsion, induces any woman to go from any place with intent that she may be, or knowing that it is likely that she will be, forced or seduced to illicit intercourse with another person shall also be punishable as aforesaid. Of causing miscarriage, etc.",
+        "bail": "N/A",
+        "description": "knowing it to be likely that she will be compelled, to marry any person against her will, or in\norder that she may be forced or seduced to illicit intercourse, or knowing it to be likely that\nshe will be forced or seduced to illicit intercourse, shall be punished with imprisonment of\neither description for a term which may extend to ten years, and shall also be liable to fine;\nand whoever, by means of criminal intimidation as defined in this Sanhita or of abuse of\nauthority or any other method of compulsion, induces any woman to go from any place with\nintent that she may be, or knowing that it is likely that she will be, forced or seduced to illicit\nintercourse with another person shall also be punishable as aforesaid.\nOf causing miscarriage, etc.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "87",
+        "offense": "knowing it to be likely that she will be compelled, to marry"
+      },
+      {
+        "section": "Section 151 + Contempt Act",
+        "title": "Malicious prosecution etc.",
+        "punishment": "Punishable under inherent powers + Contempt Act",
+        "bail": "N/A",
+        "description": "Abuse of process of court",
+        "fir_type": "Non-Cognizable",
+        "law_name": "Code of Civil Procedure (CPC), 1908",
+        "chapter": "Civil Procedure",
+        "section_num": "151 + Contempt Act",
+        "offense": "Malicious prosecution etc."
+      }
+    ],
+    "ml_prediction": null,
+    "ml_enabled": false,
+    "chatgpt_enabled": true
+  }
+}
