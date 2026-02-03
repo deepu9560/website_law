@@ -1,0 +1,76 @@
+{
+  "id": "da33c9ed",
+  "timestamp": "2026-02-03T23:50:37.113493",
+  "query": "dowry",
+  "analysis": {
+    "summary": "dowry",
+    "applicable_laws": [
+      {
+        "category": "criminal_law",
+        "name": "Protection of Women from Domestic Violence Act 2005",
+        "sections": [
+          "Section 3 - Definition of domestic violence",
+          "Section 12 - Protection orders",
+          "Section 18 - Residence orders",
+          "Section 20 - Monetary reliefs"
+        ],
+        "description": "Protection against domestic violence"
+      }
+    ],
+    "rights": [
+      "Right to approach courts for justice (Article 32)",
+      "Right to maintenance and support",
+      "Right to file FIR",
+      "Right to fair division of assets",
+      "Right to be heard and present evidence",
+      "Right to legal representation",
+      "Right to custody of children (best interest principle)",
+      "Right to legal aid if unable to afford lawyer",
+      "Right to fair trial and due process"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Criminal",
+    "legal_concepts": [
+      "family",
+      "criminal"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 80",
+        "title": "Dowry death",
+        "punishment": "7 years to life imprisonment",
+        "bail": "N/A",
+        "description": "Dowry death",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "80",
+        "offense": "Dowry death"
+      }
+    ],
+    "ml_prediction": null,
+    "ml_enabled": false,
+    "chatgpt_enabled": false
+  }
+}

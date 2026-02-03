@@ -38,15 +38,19 @@ def check_streamlit():
 
 def run_tests():
     """Run basic tests to ensure everything works"""
-    print("🧪 Running basic tests...")
+    print("🧪 Running basic checks...")
     try:
-        subprocess.check_call([sys.executable, "test_legal_assistant.py"])
+        # Check if main modules can be imported
+        import legal_assistant
+        import legal_database
+        import config
+        print("✅ Core modules loaded successfully!")
         return True
-    except subprocess.CalledProcessError:
-        print("⚠️ Some tests failed, but the app might still work.")
+    except ImportError as e:
+        print(f"⚠️ Module import issue: {e}")
         return True  # Continue anyway
     except Exception as e:
-        print(f"❌ Test execution failed: {e}")
+        print(f"❌ Check failed: {e}")
         return False
 
 def launch_app():

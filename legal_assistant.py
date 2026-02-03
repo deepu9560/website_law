@@ -114,6 +114,10 @@ class LegalAssistant:
             self._all_bns_combined.extend(self._bns_pdf_sections)
             print(f"✅ Added {len(self._bns_pdf_sections)} BNS sections from PDF")
 
+        # Build inverted index for fast keyword lookup (PERFORMANCE OPTIMIZATION)
+        self._section_index = self._build_section_index()
+        print(f"✅ Built search index with {len(self._section_index)} keywords for fast lookup")
+
         # Initialize ML predictor if available
         if ML_AVAILABLE:
             try:
@@ -248,6 +252,60 @@ class LegalAssistant:
             'Civil/Criminal (Mixed)': 'दीवानी/आपराधिक (मिश्रित)'
         }
         return translations.get(case_type, case_type)
+
+    def _build_section_index(self) -> Dict:
+        """Build inverted index mapping keywords to sections for fast lookup.
+        
+        This is a PERFORMANCE OPTIMIZATION - instead of iterating through all 1000+ sections
+        on every query, we build an index once at startup and do O(1) keyword lookups.
+        """
+        index = {}  # keyword -> list of (section, source, preprocessed_text)
+        
+        def add_to_index(section: Dict, source: str):
+            """Add a section to the index with all its keywords."""
+            # Pre-compute lowercase text once
+            title = section.get('title', '').lower()
+            desc = section.get('description', '').lower()
+            chapter = section.get('chapter', '').lower()
+            offense = section.get('offense', '').lower()
+            combined_text = f"{title} {desc} {chapter} {offense}"
+            
+            # Store preprocessed data with section
+            section_data = (section, source, combined_text)
+            
+            # Extract keywords (words > 2 chars)
+            words = set(re.findall(r'\b\w{3,}\b', combined_text))
+            
+            for word in words:
+                if word not in index:
+                    index[word] = []
+                index[word].append(section_data)
+        
+        # Index all section sources
+        for section in self._all_bns_sections:
+            add_to_index(section, 'BNS_CSV')
+        
+        for section in getattr(self, '_crpc_pdf_sections', []):
+            add_to_index(section, 'CRPC_PDF')
+        
+        for section in self._all_bns_combined:
+            add_to_index(section, 'BNS_COMBINED')
+        
+        for section in self._income_tax_sections:
+            add_to_index(section, 'INCOME_TAX')
+        
+        for section in self._cpc_sections:
+            add_to_index(section, 'CPC')
+        
+        # Contract act uses keyword map already
+        for keyword, sections in self._contract_keyword_map.items():
+            if keyword not in index:
+                index[keyword] = []
+            for section in sections:
+                combined_text = f"{section.get('title', '')} {section.get('description', '')}".lower()
+                index[keyword].append((section, 'CONTRACT', combined_text))
+        
+        return index
 
     def _load_bns_sections_csv(self):
         """Load BNS (Bharatiya Nyaya Sanhita) sections from CSV and create a keyword-to-section mapping."""
@@ -957,221 +1015,91 @@ class LegalAssistant:
         return score
     
     def _identify_bns_sections(self, query: str) -> List[Dict]:
-        """Identify specific BNS and Contract Act sections based on the query using improved matching."""
-        bns_sections = []
+        """Identify specific BNS and Contract Act sections using OPTIMIZED inverted index lookup.
+        
+        Performance: Uses pre-built index for O(k) lookup where k = number of query keywords,
+        instead of O(n) where n = 1000+ total sections.
+        """
         query_lower = query.lower()
         query_words = set(re.findall(r'\b\w+\b', query_lower))
         
-        # Expand query words with synonyms
+        # Expand query words with synonyms (limit to important words)
         expanded_words = set(query_words)
-        for word in query_words:
-            if len(word) > 3:  # Only expand meaningful words
+        for word in list(query_words)[:10]:  # Limit synonym expansion
+            if len(word) > 3:
                 synonyms = self._get_synonyms(word)
                 expanded_words.update(synonyms)
         
-        seen = set()
-        section_scores = {}  # Track scores for ranking
+        # Use inverted index to find candidate sections (FAST)
+        candidate_sections = {}  # sec_id -> (section, source, text)
+        seen_ids = set()
         
-        # BNS (Bharatiya Nyaya Sanhita) - Check all sections from the stored list
-        # Score and match BNS sections
-        for section in self._all_bns_sections:
-            sec_id = 'BNS_' + section['section']
-            if sec_id not in seen:
-                # Check if section matches query
-                section_title = section.get('title', '').lower()
-                section_desc = section.get('description', '').lower()
-                section_chapter = section.get('chapter', '').lower()
-                section_text = f"{section_title} {section_desc} {section_chapter}"
-                
-                # Calculate score first - this will help determine relevance
-                score = self._calculate_relevance_score(section, query, query_words)
-                
-                # Always check for word matches first (more flexible)
-                matches = False
-                for word in expanded_words:
-                    if len(word) > 2 and word in section_text:
-                        matches = True
-                        break
-                
-                # Also check if any query word is in section
-                if not matches:
-                    for word in query_words:
-                        if len(word) > 3 and word in section_text:
-                            matches = True
-                            break
-                
-                # If score is good enough, include even without direct word match (semantic match)
-                if not matches and score >= 8.0:
-                    matches = True
-                
-                if matches and score >= 1.0:  # Lower threshold to include more relevant sections
-                    section_scores[sec_id] = (section, score)
-                    seen.add(sec_id)
-        
-        # CrPC sections from PDF
-        for section in getattr(self, '_crpc_pdf_sections', []):
-            law_prefix = section.get('law_name', 'CrPC').replace(' ', '_').replace('(', '').replace(')', '').replace(',', '')
-            sec_id = f'{law_prefix}_{section["section"]}'
-            if sec_id not in seen:
-                section_title = section.get('title', '').lower()
-                section_desc = section.get('description', '').lower()
-                section_text = f"{section_title} {section_desc}"
-                
-                score = self._calculate_relevance_score(section, query, query_words)
-                matches = False
-                for word in expanded_words:
-                    if len(word) > 2 and word in section_text:
-                        matches = True
-                        break
-                
-                if not matches:
-                    for word in query_words:
-                        if len(word) > 2 and word in section_text:
-                            matches = True
-                            break
-                
-                if not matches and score >= 5.0:
-                    matches = True
-                
-                if matches and score >= 0.5:
-                    section_scores[sec_id] = (section, score)
-                    seen.add(sec_id)
-        
-        # Combined BNS/BSA/BNSS datasets (with Punishment column) - Unified Search
-        # This is the main source for BNS sections (Ritik dataset)
-        for section in self._all_bns_combined:
-            # Use law_name to create unique ID
-            law_prefix = section.get('law_name', 'BNS').replace(' ', '_').replace('(', '').replace(')', '').replace(',', '')
-            sec_id = f'{law_prefix}_{section["section"]}'
-            if sec_id not in seen:
-                # Check if section matches query
-                section_title = section.get('title', '').lower()
-                section_desc = section.get('description', '').lower()
-                section_chapter = section.get('chapter', '').lower()
-                section_offense = section.get('offense', '').lower()
-                section_text = f"{section_title} {section_desc} {section_chapter} {section_offense}"
-                
-                # Calculate score first - this will help determine relevance
-                score = self._calculate_relevance_score(section, query, query_words)
-                
-                # More lenient matching - check for any word match
-                matches = False
-                for word in expanded_words:
-                    if len(word) > 2 and word in section_text:
-                        matches = True
-                        break
-                
-                # Also check if any query word is in section
-                if not matches:
-                    for word in query_words:
-                        if len(word) > 2 and word in section_text:  # Changed from 3 to 2 for more matches
-                            matches = True
-                            break
-                
-                # If score is good enough, include even without direct word match (semantic match)
-                if not matches and score >= 5.0:  # Lowered threshold from 8.0 to 5.0
-                    matches = True
-                
-                # Lower threshold to include more sections
-                if matches and score >= 0.5:  # Changed from 1.0 to 0.5
-                    section_scores[sec_id] = (section, score)
-                    seen.add(sec_id)
-        
-        # Income Tax Act sections
-        for section in self._income_tax_sections:
-            sec_id = 'IT_' + section['section']
-            if sec_id not in seen:
-                section_title = section.get('title', '').lower()
-                section_desc = section.get('description', '').lower()
-                section_text = f"{section_title} {section_desc}"
-                
-                score = self._calculate_relevance_score(section, query, query_words)
-                matches = False
-                for word in expanded_words:
-                    if len(word) > 2 and word in section_text:
-                        matches = True
-                        break
-                
-                if not matches:
-                    for word in query_words:
-                        if len(word) > 3 and word in section_text:
-                            matches = True
-                            break
-                
-                if not matches and score >= 8.0:
-                    matches = True
-                
-                if matches and score >= 1.0:
-                    section_scores[sec_id] = (section, score)
-                    seen.add(sec_id)
-        
-        # CPC sections
-        for section in self._cpc_sections:
-            sec_id = 'CPC_' + section['section']
-            if sec_id not in seen:
-                section_title = section.get('title', '').lower()
-                section_desc = section.get('description', '').lower()
-                section_text = f"{section_title} {section_desc}"
-                
-                score = self._calculate_relevance_score(section, query, query_words)
-                matches = False
-                for word in expanded_words:
-                    if len(word) > 2 and word in section_text:
-                        matches = True
-                        break
-                
-                if not matches:
-                    for word in query_words:
-                        if len(word) > 3 and word in section_text:
-                            matches = True
-                            break
-                
-                if not matches and score >= 8.0:
-                    matches = True
-                
-                if matches and score >= 1.0:
-                    section_scores[sec_id] = (section, score)
-                    seen.add(sec_id)
-        
-        # Contract Act sections
         for word in expanded_words:
-            for section in self._contract_keyword_map.get(word, []):
-                sec_id = 'CONTRACT_' + section['section']
-                if sec_id not in seen:
-                    score = self._calculate_relevance_score(section, query, query_words)
-                    section_scores[sec_id] = (section, score)
-                    seen.add(sec_id)
+            if len(word) > 2 and word in self._section_index:
+                for section_data in self._section_index[word]:
+                    section, source, combined_text = section_data
+                    # Create unique ID
+                    law_name = section.get('law_name', source)
+                    sec_num = section.get('section', 'unknown')
+                    sec_id = f"{source}_{sec_num}"
+                    
+                    if sec_id not in seen_ids:
+                        candidate_sections[sec_id] = (section, combined_text)
+                        seen_ids.add(sec_id)
         
-        # Sort by score (highest first) and return
+        # Score only the candidate sections (much smaller set)
+        section_scores = {}
+        for sec_id, (section, combined_text) in candidate_sections.items():
+            score = self._calculate_relevance_score_fast(section, query_lower, query_words, combined_text)
+            if score >= 0.5:
+                section_scores[sec_id] = (section, score)
+        
+        # Sort by score and return top results
         sorted_sections = sorted(section_scores.items(), key=lambda x: x[1][1], reverse=True)
         bns_sections = [section for _, (section, _) in sorted_sections]
         
-        # If no sections found with expanded search, try searching in combined dataset with even more lenient criteria
-        if not bns_sections:
-            print("⚠️ No BNS sections found with standard search, trying lenient search...")
-            for section in self._all_bns_combined:
-                section_text = f"{section.get('title', '')} {section.get('description', '')} {section.get('offense', '')}".lower()
-                # Check if ANY word from query appears in section
-                for word in query_words:
-                    if len(word) > 2 and word in section_text:
-                        sec_id = f"BNS_LENIENT_{section['section']}"
-                        if sec_id not in seen:
-                            bns_sections.append(section)
-                            seen.add(sec_id)
-                            break
-        
-        # If still no sections, try keyword map (old method)
+        # Fallback: if no results, try keyword map
         if not bns_sections:
             for word in query_words:
-                if len(word) > 2:  # Changed from 3 to 2
+                if len(word) > 2:
                     for section in self._bns_keyword_map.get(word, []):
-                        sec_id = 'BNS_' + section['section']
-                        if sec_id not in seen:
+                        if section not in bns_sections:
                             bns_sections.append(section)
-                            seen.add(sec_id)
+                            if len(bns_sections) >= 10:
+                                break
+                if len(bns_sections) >= 10:
+                    break
         
         print(f"✅ Found {len(bns_sections)} BNS sections for query")
         return bns_sections[:20]  # Return top 20 most relevant sections
+    
+    def _calculate_relevance_score_fast(self, section: Dict, query_lower: str, query_words: set, combined_text: str) -> float:
+        """Fast relevance score calculation using pre-computed text."""
+        score = 0.0
+        title = section.get('title', '').lower()
+        
+        for word in query_words:
+            if len(word) > 3:
+                if word in title:
+                    score += 12.0
+                elif word in combined_text:
+                    score += 3.0
+        
+        # Crime keyword boost
+        crime_keywords = {
+            'theft': ['theft', 'steal', 'stolen', 'robbery', 'burglary'],
+            'murder': ['murder', 'kill', 'death', 'homicide'],
+            'fraud': ['fraud', 'cheat', 'scam', 'deception'],
+            'assault': ['assault', 'attack', 'hurt', 'violence', 'beat'],
+        }
+        
+        for crime, keywords in crime_keywords.items():
+            if any(kw in query_lower for kw in keywords):
+                if any(kw in combined_text for kw in keywords):
+                    score += 8.0
+                    break
+        
+        return score
     
     def _preprocess_query(self, query: str) -> str:
         """Clean and preprocess the user query with Hindi support"""

@@ -1,0 +1,317 @@
+{
+  "id": "3ff052ac",
+  "timestamp": "2026-02-03T23:40:01.277599",
+  "query": "theft",
+  "analysis": {
+    "summary": "theft",
+    "applicable_laws": [
+      {
+        "category": "criminal_law",
+        "name": "Indian Penal Code (IPC) 1860",
+        "sections": [
+          "Section 302 - Murder / हत्या (सजा: मृत्युदंड या आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 376 - Rape / बलात्कार (सजा: 7 साल से आजीवन कारावास) | जमानत: कठिन",
+          "Section 420 - Cheating / धोखाधड़ी (सजा: 7 साल तक कारावास + जुर्माना) | जमानत: मिल सकती है",
+          "Section 379 - Theft / चोरी (सजा: 3 साल तक कारावास + जुर्माना) | जमानत: आसानी से मिलती है",
+          "Section 380 - Theft in dwelling house / घर में चोरी (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 323 - Voluntarily causing hurt / जानबूझकर चोट (सजा: 1 साल तक + जुर्माना) | जमानत: तुरंत मिलती है",
+          "Section 325 - Grievous hurt / गंभीर चोट (सजा: 7 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 506 - Criminal intimidation / आपराधिक धमकी (सजा: 2 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 354 - Assault on woman / महिला पर हमला (सजा: 2 साल तक कारावास) | जमानत: कठिन",
+          "Section 354A - Sexual harassment / यौन उत्पीड़न (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 498A - Cruelty by husband / पति द्वारा क्रूरता (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 406 - Criminal breach of trust / विश्वासघात (सजा: 3 साल तक कारावास) | जमानत: मिल सकती है",
+          "Section 417 - Cheating / छल-कपट (सजा: 1 साल तक कारावास) | जमानत: आसानी से मिलती है",
+          "Section 504 - Intentional insult / जानबूझकर अपमान (सजा: 2 साल तक कारावास) | जमानत: तुरंत मिलती है",
+          "Section 509 - Word or gesture to insult woman / महिला का अपमान (सजा: 3 साल तक कारावास) | जमानत: कठिन",
+          "Section 363 - Kidnapping / अपहरण (सजा: 7 साल तक कारावास) | जमानत: कठिन",
+          "Section 366 - Kidnapping woman / महिला अपहरण (सजा: 10 साल तक कारावास) | जमानत: नहीं मिलती",
+          "Section 304B - Dowry death / दहेज हत्या (सजा: 7 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 307 - Attempt to murder / हत्या का प्रयास (सजा: 10 साल तक कारावास) | जमानत: कठिन",
+          "Section 395 - Dacoity / डकैती (सजा: 10 साल से आजीवन कारावास) | जमानत: नहीं मिलती",
+          "Section 392 - Robbery / लूट (सजा: 10 साल तक कारावास) | जमानत: कठिन"
+        ],
+        "description": "Main criminal law of India / भारत का मुख्य आपराधिक कानून"
+      }
+    ],
+    "rights": [
+      "Right to legal representation",
+      "Right to legal aid if unable to afford lawyer",
+      "Right to approach courts for justice (Article 32)",
+      "Right to be heard and present evidence",
+      "Right to file FIR",
+      "Right to fair trial and due process"
+    ],
+    "consequences": {
+      "positive": [
+        "Justice through proper legal channels",
+        "Compensation/restitution if applicable",
+        "Prevention of future crimes",
+        "Legal precedent for similar cases"
+      ],
+      "negative": [
+        "Time-consuming legal process",
+        "Emotional stress during proceedings",
+        "Potential costs for legal representation",
+        "Uncertain outcome depending on evidence"
+      ]
+    },
+    "suggested_actions": [
+      "File an FIR at the nearest police station immediately",
+      "Gather and preserve all evidence (documents, photos, witnesses)",
+      "Consult a criminal lawyer for legal representation",
+      "Keep copies of all documents and correspondence",
+      "Follow up regularly on the case progress"
+    ],
+    "case_type": "Criminal",
+    "legal_concepts": [
+      "criminal"
+    ],
+    "is_hindi": false,
+    "ipc_sections": [
+      {
+        "section": "Section 328",
+        "title": "theft of any property contained therein or to dishonestly misappropriate any such property,",
+        "punishment": "imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine. Of criminal trespass",
+        "bail": "N/A",
+        "description": "theft of any property contained therein or to dishonestly misappropriate any such property,\nor with intent that such theft or misappropriation of property may be committed, shall be\npunished with imprisonment of either description for a term which may extend to ten years,\nand shall also be liable to fine.\nOf criminal trespass",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "328",
+        "offense": "theft of any property contained therein or to dishonestly mi"
+      },
+      {
+        "section": "Section 301",
+        "title": "Theft",
+        "punishment": "Up to 3 years or fine or both",
+        "bail": "N/A",
+        "description": "Theft",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "301",
+        "offense": "Theft"
+      },
+      {
+        "section": "Section 42",
+        "title": "the exercise of the right of private defence, be theft, mischief, or criminal trespass, not of any",
+        "punishment": "See description for details",
+        "bail": "N/A",
+        "description": "the exercise of the right of private defence, be theft, mischief, or criminal trespass, not of any\nof the descriptions specified in section 41, that right does not extend to the voluntary\ncausing of death, but does extend, subject to the restrictions specified in section 37, to the\nvoluntary causing to the wrong-doer of any harm other than death.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "42",
+        "offense": "the exercise of the right of private defence, be theft, misc"
+      },
+      {
+        "section": "Section 134",
+        "title": "theft on any property which that person is then wearing or carrying, shall be punished with",
+        "punishment": "with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+        "bail": "N/A",
+        "description": "theft on any property which that person is then wearing or carrying, shall be punished with\nimprisonment of either description for a term which may extend to two years, or with fine, or\nwith both.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "134",
+        "offense": "theft on any property which that person is then wearing or c"
+      },
+      {
+        "section": "Section 306",
+        "title": "servant, commits theft in respect of any property in the possession of his master or employer,",
+        "punishment": "with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+        "bail": "N/A",
+        "description": "servant, commits theft in respect of any property in the possession of his master or employer,\nshall be punished with imprisonment of either description for a term which may extend to\nseven years, and shall also be liable to fine.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "306",
+        "offense": "servant, commits theft in respect of any property in the pos"
+      },
+      {
+        "section": "Section 313",
+        "title": "theft or robbery, and not being a gang of dacoits, shall be punished with rigorous imprisonment",
+        "punishment": "with rigorous imprisonment for a term which may extend to seven years, and shall also be liable to fine. Of criminal misappropriation of property",
+        "bail": "N/A",
+        "description": "theft or robbery, and not being a gang of dacoits, shall be punished with rigorous imprisonment\nfor a term which may extend to seven years, and shall also be liable to fine.\nOf criminal misappropriation of property",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "313",
+        "offense": "theft or robbery, and not being a gang of dacoits, shall be "
+      },
+      {
+        "section": "Section 307",
+        "title": "restraint, or fear of death, or of hurt, or of restraint, to any person, in order to the committing",
+        "punishment": "with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine. Illustrations. (a)A commits theft on property in Z’s possession; and while committing this theft, he has a loaded pistol under his garment, having provided this pistol for the purpose of hurting Z in case Z should resist. A has committed the offence defined in this section. (b)Apicks Z’s pocket, having posted several of his companions near him, in order that they may restrain Z, if Z should perceive what is passing and should resist, or should attempt to apprehend A. A has committed the offence defined in this section. Of extortion",
+        "bail": "N/A",
+        "description": "restraint, or fear of death, or of hurt, or of restraint, to any person, in order to the committing\nof such theft, or in order to the effecting of his escape after the committing of such theft, or\nin order to the retaining of property taken by such theft, shall be punished with rigorous\nimprisonment for a term which may extend to ten years, and shall also be liable to fine.\nIllustrations.\n(a)A commits theft on property in Z’s possession; and while committing this theft, he\nhas a loaded pistol under his garment, having provided this pistol for the purpose of hurting\nZ in case Z should resist. A has committed the offence defined in this section.\n(b)Apicks Z’s pocket, having posted several of his companions near him, in order that\nthey may restrain Z, if Z should perceive what is passing and should resist, or should attempt\nto apprehend A. A has committed the offence defined in this section.\nOf extortion",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "307",
+        "offense": "restraint, or fear of death, or of hurt, or of restraint, to"
+      },
+      {
+        "section": "Section 51",
+        "title": "done, in the same manner and to the same extent as if he had directly abetted it:",
+        "punishment": "provided for murder.",
+        "bail": "N/A",
+        "description": "done, in the same manner and to the same extent as if he had directly abetted it:\nProvided that the act done was a probable consequence of the abetment, and was\ncommitted under the influence of the instigation, or with the aid or in pursuance of the\nconspiracy which constituted the abetment.\nIllustrations.\n(a) A instigates a child to put poison into the food of Z, and gives him poison for that\npurpose. The child, in consequence of the instigation, by mistake puts the poison into the\nfood of Y, which is by the side of that of Z. Here, if the child was acting under the influence\nof A’s instigation, and the act done was under the circumstances a probable consequence of\nthe abetment,A is liable in the same manner and to the same extent as if he had instigated the\nchild to put the poison into the food of Y.\n(b) A instigates B to burn Z’s house, B sets fire to the house and at the same time\ncommits theft of property there. A, though guilty of abetting the burning of the house, is not\nguilty of abetting the theft; for the theft was a distinct act, and not a probable consequence\nof the burning.\n(c)A instigates B and C to break into an inhabited house at midnight for the purpose of\nrobbery, and provides them with arms for that purpose. B and C break into the house, and\nbeing resisted by Z, one of the inmates, murder Z. Here, if that murder was the probable\nconsequence of the abetment, A is liable to the punishment provided for murder.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "51",
+        "offense": "done, in the same manner and to the same extent as if he had"
+      },
+      {
+        "section": "Section 314",
+        "title": "property, shall be punished with imprisonment of either description for a term which shall not",
+        "punishment": "with imprisonment of either description for a term which shall not be less than six months but which may extend to two years and with fine. Illustrations. (a) A takes property belonging to Z out of Z’s possession, in good faith believing at the time when he takes it, that the property belongs to himself. A is not guilty of theft; but if A, after discovering his mistake, dishonestly appropriates the property to his own use, he is guilty of an offence under this section. (b) A, being on friendly terms with Z, goes into Z’s library in Z’s absence, and takes away a book without Z’s express consent. Here, if Awas under the impression that he had Z’s implied consent to take the book for the purpose of reading it, Ahas not committed theft. But, ifA afterwards sells the book for his own benefit, he is guilty of an offence under this section. (c) A and B, being, joint owners of a horse. A takes the horse out of B’s possession, intending to use it. Here, as A has a right to use the horse, he does not dishonestly misappropriate it. But, if A sells the horse and appropriates the whole proceeds to his own use, he is guilty of an offence under this section. Explanation",
+        "bail": "N/A",
+        "description": "property, shall be punished with imprisonment of either description for a term which shall not\nbe less than six months but which may extend to two years and with fine.\nIllustrations.\n(a) A takes property belonging to Z out of Z’s possession, in good faith believing at\nthe time when he takes it, that the property belongs to himself. A is not guilty of theft; but if\nA, after discovering his mistake, dishonestly appropriates the property to his own use, he is\nguilty of an offence under this section.\n(b) A, being on friendly terms with Z, goes into Z’s library in Z’s absence, and takes\naway a book without Z’s express consent. Here, if Awas under the impression that he had Z’s\nimplied consent to take the book for the purpose of reading it, Ahas not committed theft. But,\nifA afterwards sells the book for his own benefit, he is guilty of an offence under this section.\n(c) A and B, being, joint owners of a horse. A takes the horse out of B’s possession,\nintending to use it. Here, as A has a right to use the horse, he does not dishonestly\nmisappropriate it. But, if A sells the horse and appropriates the whole proceeds to his own\nuse, he is guilty of an offence under this section.\nExplanation",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "314",
+        "offense": "property, shall be punished with imprisonment of either desc"
+      },
+      {
+        "section": "Section 484",
+        "title": "Repeal and savings",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Repeal and savings.\nTHE FIRST SCHEDULE. –CLASSIFICATION OF OFFENCES.\nTHE SECOND SCHEDULE. –FORMS.\nFORM NO. 1. —Summons to an accused person .\nFORM NO. 2 .—Warrant of arrest .\nFORM NO. 3 .—Bond and bail -bond after arrest under a warrant .\nFORM NO. 4 .—Proclamation requiring the appearance of a person accused .\nFORM NO. 5 .—Proclamation requiring the attendance of a witness .\nFORM NO. 6 .—Order of attachment to compel the attendance of a witness .\nFORM NO. 7 .—Order of attachment to compel the appearance of a person accused .\nFORM NO. 8 .—Order authorising an attachment by the District Magistrate or Collector .\nFORM NO. 9 .—Warrant in the first instance to bring up a witness .\nFORM NO. 10 .—Warr ant to search after information of a particular offence .\nFORM NO. 11 .—Warrant to search suspected place of deposit.\n19\nFORM NO. 12 .—Bond to keep the peace.\nFORM NO. 13 .—Bond for good behaviour.\nFORM NO. 14 .—Summons on information of a probable breach of the p eace.\nFORM NO. 15 .—Warrant of commitment on failure to find security to keep the peace.\nFORM NO. 16 .—Warrant of commitment on failure to find security  for good behaviour.\nFORM NO. 17 .—Warrant to discharge a person imprisoned on failure to give security.\nFORM NO. 18 .—Warrant of imprisonment on failure to pay maintenance.\nFORM NO. 19 .—Warrant to enforce the payment of maintenance by attachment and sale.\nFORM NO. 20 .—Order for the removal of nuisances.\nFORM NO. 21 .—Magistrate’s notice and peremptory order.\nFOR M NO. 22 .—Injunction to provide against imminent danger pending inquiry.\nFORM NO. 23 .—Magistrate’s order prohibiting the repetition, etc., of a nuisance.\nFORM NO. 24 .—Magistrate’s order to prevent obstruction, riot, etc.\nFORM NO. 25 .—Magistrate’s order dec laring party entitled to retain possession of land,\netc., in dispute.\nFORM NO. 26 .—Warrant of attachment in the case of a dispute as to the possession of\nland, etc.\nFORM NO. 27 .—Magistrate’s order prohibiting the doing of anything on land or water.\nFORM NO . 28.—Bond and bail -bond on a preliminary inquiry before a Police Officer.\nFORM NO. 29 .—Bond to prosecute or give evidence.\nFORM NO. 30 .—Special summons to a person accused of a petty offence.\nFORM NO. 31 .—Notice of commitment by Magistrate to Public Prosecutor.\nFORM NO. 32 .—Charges.\nI. Charges with one -head.\nII. Charges with two or more heads.\nIII. Charges for theft after previous conviction.\nFORM NO. 33 .—Summons to witness.\nFORM NO. 34 .—Warrant of commitment on a sentence of imprisonment or fine if passed\nby a Court.\nFORM NO. 35 .—Warrant of imprisonment on failure to pay compensation.\nFORM NO. 36 .—Order requiring production in Court of person in prison for answering to\ncharge of offence.\nFORM NO.  37.—Order requiring production in Court of person in prison for giving\nevidence.\nFORM NO. 38 .—Warrant of commitment in certain cases of co ntempt when a fine is\nimposed.\nFORM NO. 39 .—Magistrate’s or Judge’s warrant of commitment of witness refusing to\nanswer or to produce document.\nFORM NO. 40 .—Warrant of commitment  under sentence of death.\nFORM NO. 41 .—Warrant after a commutation of a sentence.\nFORM NO. 42 .—Warrant of execution of a sentence of death.\n20\nFORM NO. 43 .—Warrant to levy a fine by attachment and Sale.\nFORM NO. 44 .—Warrant for recovery of fine.\nFORM NO. 44A .—Bond for appearance of offender released pending realis ation of fine.\nFORM NO. 45 .—Bond and bail -bond for attendance before officer in charge of police\nstation or Court.\nFORM NO. 46 .—Warrant to discharge a person imprisoned on failure to give security.\nFORM NO. 47 .—Warrant of attachment to enforce a bond.\nFORM NO. 48 .—Notice to surety on breach of a bond.\nFORM NO. 49 .—Notice to surety of forfeiture of bond for good behavio ur.\nFORM NO. 50 .—Warrant of attachment against a surety.\nFORM NO. 51 .—Warrant of comm itment of the surety of an accused person admitted to\nbail.\nFORM NO. 52 .—Notice to the principal of forfeiture of bond to keep the peace.\nFORM NO. 53 .—Warrant to attach the property of the principal on breach of a bond to\nkeep the peace.\nFORM NO. 54 .—Warra nt of imprisonment on breach of a bond to keep the peace .\nFORM NO. 55 .—Warrant of attachment and sale on forfeiture of bond for good behaviour.\nFORM NO. 56 .—Warrant of imprisonment on forfeiture of bond for good behavio ur.\nAPPENDIX I. —[Extracts from the Co de of  Criminal Procedure (Amendment) Act, 2005  (25 of",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "484",
+        "offense": "Repeal and savings"
+      },
+      {
+        "section": "Section 41",
+        "title": "section 37, to the voluntary causing of death or of any other harm to the wrong-doer, if the",
+        "punishment": "See description for details",
+        "bail": "N/A",
+        "description": "section 37, to the voluntary causing of death or of any other harm to the wrong-doer, if the\noffence, the committing of which, or the attempting to commit which, occasions the exercise\nof the right, be an offence of any of the descriptions hereinafter enumerated, namely:—\n(a) robbery;\n(b) house-breaking after sunset and before sunrise;\n(c) mischief by fire or any explosive substance committed on any building, tent\nor vessel, which building, tent or vessel is used as a human dwelling, or as a place for\nthe custody of property;\n(d) theft, mischief, or house-trespass, under such circumstances as may\nreasonably cause apprehension that death or grievous hurt will be the consequence,\nif such right of private defence is not exercised.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "41",
+        "offense": "section 37, to the voluntary causing of death or of any othe"
+      },
+      {
+        "section": "Section 43",
+        "title": "(a) commences when a reasonable apprehension of danger to the property",
+        "punishment": "See description for details",
+        "bail": "N/A",
+        "description": "(a) commences when a reasonable apprehension of danger to the property\ncommences;\n(b) against theft continues till the offender has effected his retreat with the\nproperty or either the assistance of the public authorities is obtained, or the property\nhas been recovered;\n(c) against robbery continues as long as the offender causes or attempts to\ncause to any person death or hurt or wrongful restraint or as long as the fear of instant\ndeath or of instant hurt or of instant personal restraint continues;\n(d) against criminal trespass or mischief continues as long as the offender\ncontinues in the commission of criminal trespass or mischief;\n(e) against house-breaking after sunset and before sunrise continues as long as\nthe house-trespass which has been begun by such house-breaking continues.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "43",
+        "offense": "(a) commences when a reasonable apprehension of danger to th"
+      },
+      {
+        "section": "Section 62",
+        "title": "imprisonment for life or imprisonment, or to cause such an offence to be committed, and in",
+        "punishment": "of such attempt, be punished with imprisonment of any description provided for the offence, for a term which may extend to one-half of the imprisonment for life or, as the case may be, one-half of the longest term of imprisonment provided for that offence, or with such fine as is provided for the offence, or with both. Illustrations. (a)A makes an attempt to steal some jewels by breaking open a box, and finds after so opening the box, that there is no jewel in it. He has done an act towards the commission of theft, and therefore is guilty under this section. (b)A makes an attempt to pick the pocket of Z by thrusting his hand into Z’s pocket.A fails in the attempt in consequence of Z’s having nothing in his pocket. Ais guilty under this",
+        "bail": "N/A",
+        "description": "imprisonment for life or imprisonment, or to cause such an offence to be committed, and in\nsuch attempt does any act towards the commission of the offence, shall, where no express\nprovision is made by this Sanhita for the punishment of such attempt, be punished with\nimprisonment of any description provided for the offence, for a term which may extend to\none-half of the imprisonment for life or, as the case may be, one-half of the longest term of\nimprisonment provided for that offence, or with such fine as is provided for the offence, or\nwith both.\nIllustrations.\n(a)A makes an attempt to steal some jewels by breaking open a box, and finds after so\nopening the box, that there is no jewel in it. He has done an act towards the commission of\ntheft, and therefore is guilty under this section.\n(b)A makes an attempt to pick the pocket of Z by thrusting his hand into Z’s pocket.A\nfails in the attempt in consequence of Z’s having nothing in his pocket. Ais guilty under this\nsection.Concealing\ndesign to\ncommit\noffence\npunishable\nwith\nimprisonment.\nCriminal\nconspiracy.\nPunishment for\nattempting to\ncommit\noffences\npunishable with\nimprisonment\nfor life or\nother\nimprisonment.22THE GAZETTE OF INDIA EXTRAORDINARY[Part II—_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________\nCHAPTERV\nOF OFFENCES AGAINST WOMAN AND CHILD\nOf sexual offences",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "62",
+        "offense": "imprisonment for life or imprisonment, or to cause such an o"
+      },
+      {
+        "section": "Section 135",
+        "title": "to confine that person, shall be punished with imprisonment of either description for a term",
+        "punishment": "for assault or criminal force otherwise than on grave provocation. Assault or criminal force to deter public servant from discharge of his duty. Assault or criminal force with intent to dishonour person, otherwise than on grave provocation. Assault or criminal force in attempt to commit theft of property carried by a person. Assault or criminal force in attempt to wrongfully confine a person.44THE GAZETTE OF INDIA EXTRAORDINARY[Part II—_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________",
+        "bail": "N/A",
+        "description": "to confine that person, shall be punished with imprisonment of either description for a term\nwhich may extend to one year, or with fine which may extend to five thousand rupees, or with\nboth.Punishment\nfor assault or\ncriminal force\notherwise than\non grave\nprovocation.\nAssault or\ncriminal force\nto deter public\nservant from\ndischarge of\nhis duty.\nAssault or\ncriminal force\nwith intent to\ndishonour\nperson,\notherwise than\non grave\nprovocation.\nAssault or\ncriminal force\nin attempt to\ncommit theft\nof property\ncarried by a\nperson.\nAssault or\ncriminal force\nin attempt to\nwrongfully\nconfine a\nperson.44THE GAZETTE OF INDIA EXTRAORDINARY[Part II—_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "135",
+        "offense": "to confine that person, shall be punished with imprisonment "
+      },
+      {
+        "section": "Section 228",
+        "title": "book or record, or electronic record or makes any document or electronic record containing",
+        "punishment": "See description for details",
+        "bail": "N/A",
+        "description": "book or record, or electronic record or makes any document or electronic record containing\na false statement, intending that such circumstance, false entry or false statement may\nappear in evidence in a judicial proceeding, or in a proceeding taken by law before a public\nservant as such, or before an arbitrator, and that such circumstance, false entry or false\nstatement, so appearing in evidence, may cause any person who in such proceeding is to\nform an opinion upon the evidence, to entertain an erroneous opinion touching any point\nmaterial to the result of such proceeding is said “to fabricate false evidence”.\nIllustrations.\n(a) A puts jewels into a box belonging to Z, with the intention that they may be\nfound in that box, and that this circumstance may cause Z to be convicted of theft. A has\nfabricated false evidence.\n(b) A makes a false entry in his shop-book for the purpose of using it as corroborative\nevidence in a Court. A has fabricated false evidence.\n(c) A, with the intention of causing Z to be convicted of a criminal conspiracy, writes\na letter in imitation of Z’s handwriting, purporting to be addressed to an accomplice in\nsuch criminal conspiracy, and puts the letter in a place which he knows that the officers of\nthe police are likely to search. A has fabricated false evidence.",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "228",
+        "offense": "book or record, or electronic record or makes any document o"
+      },
+      {
+        "section": "Section 302",
+        "title": "person, utters any word or makes any sound in the hearing of that person or makes any",
+        "punishment": "imprisonment of either description for a term which may extend to one year, or with fine, or with both. CHAPTER XVII OF OFFENCES AGAINST PROPERTY Of theft",
+        "bail": "N/A",
+        "description": "person, utters any word or makes any sound in the hearing of that person or makes any\ngesture in the sight of that person or places any object in the sight of that person, shall be\npunished with imprisonment of either description for a term which may extend to one year, or\nwith fine, or with both.\nCHAPTER XVII\nOF OFFENCES AGAINST PROPERTY\nOf theft",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "302",
+        "offense": "person, utters any word or makes any sound in the hearing of"
+      },
+      {
+        "section": "Section 94",
+        "title": "Search of place suspected to contain stolen property, forged documents, etc",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Search of place suspected to contain stolen property, forged documents, etc.",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "94",
+        "offense": "Search of place suspected to contain stolen property, forged"
+      },
+      {
+        "section": "Section 360",
+        "title": "Order to release on probation of good conduct or after admonition",
+        "punishment": "N/A",
+        "bail": "N/A",
+        "description": "Order to release on probation of good conduct or after admonition.",
+        "fir_type": "N/A",
+        "law_name": "Code of Criminal Procedure (CrPC), 1973",
+        "chapter": "General",
+        "section_num": "360",
+        "offense": "Order to release on probation of good conduct or after admon"
+      },
+      {
+        "section": "Section 305",
+        "title": "Robbery",
+        "punishment": "7-14 years + fine",
+        "bail": "N/A",
+        "description": "Robbery",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "305",
+        "offense": "Robbery"
+      },
+      {
+        "section": "Section 308",
+        "title": "Dacoity",
+        "punishment": "?7 years to life + fine",
+        "bail": "N/A",
+        "description": "Dacoity",
+        "fir_type": "Cognizable",
+        "law_name": "Bharatiya Nyaya Sanhita (BNS) 2023",
+        "chapter": "General",
+        "section_num": "308",
+        "offense": "Dacoity"
+      }
+    ],
+    "ml_prediction": null,
+    "ml_enabled": false,
+    "chatgpt_enabled": false
+  }
+}
